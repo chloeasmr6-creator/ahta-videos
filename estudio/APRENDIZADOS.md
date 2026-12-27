@@ -12,6 +12,7 @@ Leia antes de escolher o tema e escrever o roteiro. Atualize depois de cada aná
 - Tempo médio = minutos x 60 / visualizações. Parte assistida = tempo médio / duração do vídeo (ffprobe em videos/).
 - Vazio não é zero: o YouTube entrega com atraso. Só compare vídeos com pelo menos 3 dias no ar.
 - A leitura pública (API) fica atrás do YouTube Studio nas primeiras horas ou dias. Se o dono mandar foto do Studio, ela vale mais.
+- Números do Studio que o dono informou ficam no Escritório (db_get, artifact 06d501e0-b560-461c-b711-953155f3b2ed, documento estado/studio). Se ele mandar foto nova, atualize ali: {"v": {"<id do vídeo>": {"ver": N, "h": "<ISO>"}}}, mantendo os outros vídeos.
 - Compare longo com longo e Short com Short, na mesma idade.
 - Com menos de 100 visualizações no vídeo, é só pista, nunca conclusão.
 - O Metricool não mostra o clique na capa nem o segundo em que a pessoa sai. Isso só existe no YouTube Studio: se o dono mandar uma foto da tela, use.
