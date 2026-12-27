@@ -18,6 +18,7 @@ Canal de YouTube em português do Brasil, conteúdo geral (tecnologia, corpo hum
 
 ## Shorts (até 60 s)
 `python3 short.py <projeto> <longo.mp4> <frase_ini> <frase_fim> <saida.mp4> "TITULO|LINHA 2" "#cor"`
+De um vídeo pronto, sem as cenas em código: `python3 short_video.py <config.json> <saida.mp4>` (modelo em `energia/short.json`).
 Escolher trechos que se entendem sozinhos. Títulos diferentes entre si.
 
 ## Publicação
