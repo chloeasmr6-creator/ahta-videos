@@ -20,6 +20,7 @@ Canal de YouTube em português do Brasil, conteúdo geral (tecnologia, corpo hum
 `python3 short.py <projeto> <longo.mp4> <frase_ini> <frase_fim> <saida.mp4> "TITULO|LINHA 2" "#cor"`
 De um vídeo pronto, sem as cenas em código: `python3 short_video.py <config.json> <saida.mp4>` (modelo em `energia/short.json`).
 Escolher trechos que se entendem sozinhos. Títulos diferentes entre si.
+O Short de cada dia sai sempre do vídeo longo publicado no mesmo dia, e cada dia tem um tema diferente.
 
 ## Publicação
 - Vídeos em `videos/`, thumbnails em `thumbs/` deste repositório (público). Link: https://raw.githubusercontent.com/chloeasmr6-creator/ahta-videos/main/...
