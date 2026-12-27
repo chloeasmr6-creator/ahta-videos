@@ -52,6 +52,9 @@ h3{font:900 19px/1.2 Archivo,system-ui,sans-serif;margin:24px 0 10px}
 .dias{display:flex;gap:2px;height:150px;border-bottom:2px solid var(--ink)}.dias span{flex:1;display:flex;align-items:flex-end}.dias i{flex:1;background:var(--red);opacity:.55;border-radius:3px 3px 0 0}.dias .on i{opacity:1}.pontas{display:flex;justify-content:space-between;font-size:13px;margin-top:4px}
 .metas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}.meta{background:var(--leve);border-radius:16px;padding:16px}h4{margin:0 0 2px;font:900 17px/1.2 Archivo,system-ui,sans-serif}
 .bn{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 12px;margin-top:10px}.bn>b{font-variant-numeric:tabular-nums;align-self:end}.bn>i{grid-column:1/-1;height:12px;border-radius:6px;background:color-mix(in srgb,var(--ink) 14%,transparent);overflow:hidden}.bn i i{display:block;height:100%;background:var(--red);border-radius:6px}.bn small{grid-column:1/-1;margin:0}.rank .bn{margin-top:16px}
+.vivoh{display:flex;justify-content:space-between;align-items:center;gap:10px}.vivoh h3{margin:6px 0 10px}.vivoh h3::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#e23d26;margin-right:8px;animation:pul 1.4s infinite}
+.coment{border-top:1.5px solid var(--leve);padding:12px 0}.coment p{margin:3px 0;overflow-wrap:anywhere}.coment small{margin:0}
+#festa{position:absolute;left:50%;top:190px;margin:0;padding:12px 20px;border-radius:24px;background:#ffc42e;color:#0d1424;border:3px solid #0d1424;font:900 19px/1 Archivo,system-ui,sans-serif;white-space:nowrap;z-index:7;transform:translateX(-50%);pointer-events:none}#festa.vai{animation:pop 4.2s both}@keyframes pop{0%{transform:translate(-50%,24px) scale(.6);opacity:0}8%{transform:translate(-50%,0) scale(1.08);opacity:1}14%,85%{transform:translate(-50%,0) scale(1);opacity:1}100%{transform:translate(-50%,-24px);opacity:0}}
 #acao{padding:14px 0 0}#acao p{font-size:17px}.dupla{display:flex;gap:10px;flex-wrap:wrap}.dupla button:last-child{height:50px;padding:0 20px;border-radius:16px;background:var(--leve)}
 .desc{white-space:pre-line;overflow-wrap:anywhere}#folha a{color:var(--red);font-weight:700}
 @media(orientation:landscape) and (min-width:700px){#topo{right:auto;width:460px;padding:18px 20px}#acoes{position:fixed;right:20px;top:18px}#cartao{left:20px;right:auto;bottom:20px;width:400px}#abas{left:auto;right:20px;bottom:20px;width:400px;border-radius:20px;padding:6px;box-shadow:var(--sb)}#folha{inset:16px 20px 108px auto;width:min(460px,46vw);border-radius:22px;box-shadow:var(--sb)}#folha:not([hidden])~#abas{width:min(460px,46vw)}}
@@ -62,6 +65,7 @@ h3{font:900 19px/1.2 Archivo,system-ui,sans-serif;margin:24px 0 10px}
 <header id="topo"><h1>Ah, tá!</h1><div id="acoes"><button id="pass" type="button" aria-label="Passeio pelas mesas"></button><button id="hora" type="button"></button></div><p id="chip"></p><div id="faixa"></div></header>
 <section id="cartao" aria-live="polite"></section>
 <div id="folha" role="region" aria-label="Detalhes" hidden><div id="folhaIn"></div></div>
+<p id="festa" role="status" hidden></p>
 <nav id="abas" aria-label="Partes do aplicativo"></nav>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 <script>
@@ -102,13 +106,13 @@ const CAT={// título no Metricool: arquivo do vídeo dentro do escritório
  'O que acontece depois que você faz um Pix?':'depois_do_pix','De onde vem a energia da sua tomada?':'o_caminho_da_energia','Por que dá sono depois do almoço?':'sono_depois_do_almoco','Por que o avião não cai quando o motor para?':'aviao_sem_motor',
  'Onde fica o dinheiro do Pix?':'short_cofre','Dá para cancelar um Pix?':'short_cancelar','Por que dá sono às 2 da tarde?':'short_sono_2_da_tarde','Os motores param: o avião cai?':'short_motores_param','19 minutos no ar sem motor':'short_19_minutos','Cochilo: 20 minutos ou 1 hora?':'short_cochilo','A hélice escondida do avião':'short_helice_escondida'};
 const SRV='Metricool Social Media Management',MARCA='9323238',FUSO='America/Sao_Paulo';
-let mcp=null,reserva=[],posts=null,nums=null,estado='Ligando ao Metricool…',falhou=false,aberto=null,jaOk=new Set(),desliga=[];
+let ligou=0,mcp=null,reserva=[],posts=null,nums=null,estado='Ligando ao Metricool…',falhou=false,aberto=null,jaOk=new Set(),desliga=[];
 const dia=(n,fim)=>{const d=new Date(Date.now()+n*864e5).toLocaleDateString('en-CA',{timeZone:FUSO});return d+(fim?'T23:59:59-03:00':'T00:00:00-03:00')};
 const ler=r=>{let p=r?.payload;if(p==null)p=r?.content?.find(c=>c.type=='text')?.text;if(typeof p=='string')p=JSON.parse(p);return p};
 const quando=p=>new Date(p.publicationDate.dateTime+'-03:00'),rotulo=p=>{const[a,h]=p.publicationDate.dateTime.split('T'),[,m,d]=a.split('-'),[H,M]=h.split(':');return`${d}/${m}, ${+H}h${M=='00'?'':M}`};
 const titulo=p=>p.youtubeData?.title||'Sem título',curto=p=>p.youtubeData?.type=='short',saiu=p=>p.providers?.some(q=>q.status=='PUBLISHED'),errou=p=>p.providers?.some(q=>/ERROR|FAIL/.test(q.status||''));
 const espera=()=>(posts||[]).filter(p=>p.draft),marcados=()=>(posts||[]).filter(p=>!p.draft&&!saiu(p)&&!errou(p)&&quando(p)>Date.now()-36e5),prontos=()=>(posts||[]).filter(saiu);
-const args=()=>({brandId:MARCA,fromDate:dia(-21),toDate:dia(45,1),timezone:FUSO});
+const args=()=>({brandId:MARCA,fromDate:dia(-27),toDate:dia(45,1),timezone:FUSO});
 const RES=()=>({brandId:MARCA,fromDate:dia(180),toDate:dia(420,1),timezone:FUSO}),naReserva=p=>quando(p)>Date.now()+150*864e5;
 function guardar(d){posts=(d?.data||[]).filter(p=>p.providers?.some(q=>q.network=='youtube')).sort((a,b)=>quando(a)-quando(b))}
 const motivo=e=>({server_not_connected:'O Metricool não está conectado nesta conta do Claude.',permission_denied:'Falta permitir que esta página use o Metricool.',consent_denied:'Falta permitir que esta página use o Metricool.',selection_required:'Escolha qual conta do Metricool usar.',rate_limited:'Muitas consultas seguidas. Espere um minuto.'}[e?.code]||'Não consegui falar com o Metricool agora.');
@@ -117,7 +121,7 @@ async function ligar(){desliga.forEach(f=>f());desliga=[];maisLigado=modo=='nume
  try{mcp=await window.claude?.use?.('mcp')??null}catch{mcp=null}
  if(!mcp){estado='Abra esta página dentro do Claude para ver a agenda ao vivo.';falhou=true;return atualizar()}
  desliga.push(mcp.watchTool(SRV,'getScheduledPosts',args(),ev=>{
-  if(ev.type=='data'){try{guardar(ler(ev.result));const h=new Date(ev.result.cache?.storedAt||Date.now());estado='Ao vivo do Metricool, conferido às '+h.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}).replace(':','h')+'.';falhou=false}catch{estado='O Metricool respondeu de um jeito que não entendi.';falhou=true}}
+  if(ev.type=='data'){try{guardar(ler(ev.result));const h=new Date(ev.result.cache?.storedAt||Date.now());estado='Ao vivo do Metricool, conferido às '+h.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}).replace(':','h')+'.';falhou=false;if(!ligou){ligou=1;ligarVivo()}}catch{estado='O Metricool respondeu de um jeito que não entendi.';falhou=true}}
   else if(ev.type=='error'){estado=motivo(ev.error||ev);falhou=true;if(/denied|not_connected/.test((ev.error||ev).code||''))posts=null}
   atualizar()},{refetchInterval:120000}));
  desliga.push(mcp.watchTool(SRV,'getScheduledPosts',RES(),ev=>{if(ev.type!='data')return;try{reserva=(ler(ev.result)?.data||[]).filter(p=>p.draft&&p.providers?.some(q=>q.network=='youtube'))}catch{}atualizar()},{refetchInterval:600000}));
@@ -163,7 +167,7 @@ const NF=new Intl.NumberFormat('pt-BR'),pl=(n,a,b)=>NF.format(n)+' '+(n==1?a:b),
 const tab=(r)=>{const d=ler(r);let k=0;const o=[];(d?.headers||[]).forEach(h=>{for(let i=0;i<h.rowCount;i++,k++)o.push(Object.fromEntries(h.columns.map((c,j)=>[c,d.rows[k]?.[j]])))});return o};
 const isoD=n=>dia(n).slice(0,10),br=i=>i.slice(8)+'/'+i.slice(5,7);
 function lerEvo(r){evo={};tab(r).forEach(l=>{const d=String(l.evdate||'');if(d.length==8)evo[`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`]={ins:nr(l.YTEV01),ver:nr(l.YTEV02),gan:nr(l.YTEV05),per:nr(l.YTEV06),cur:nr(l.YTEV14),com:nr(l.YTEV16),env:nr(l.YTEV18)}});
- const ds=Object.keys(evo).sort(),u=[...ds].reverse().find(d=>evo[d].ins!=null);nums=u?{ins:evo[u].ins,ver:soma('ver',28)??0}:null}
+ const ds=Object.keys(evo).sort(),u=[...ds].reverse().find(d=>evo[d].ins!=null);if(!av)nums=u?{ins:evo[u].ins,ver:soma('ver',28)??0}:null}
 const soma=(c,n,pula=0)=>{let s=0,t=0;for(let i=pula;i<pula+n;i++){const v=evo?.[isoD(-i)]?.[c];if(v!=null){s+=v;t=1}}return t?s:null};
 function vigiaEvo(){desliga.push(mcp.watchTool(SRV,'getAnalyticsDataByMetrics',{brandId:MARCA,from:dia(-179),to:dia(0,1),metrics:['YTEV01','YTEV02','YTEV05','YTEV06','YTEV14','YTEV16','YTEV18']},ev=>{
  if(ev.type=='data'){try{lerEvo(ev.result);numErro='';numHora=new Date(ev.result.cache?.storedAt||Date.now()).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}).replace(':','h')}catch{numErro='O Metricool respondeu de um jeito que não entendi.'}}else if(ev.type=='error')numErro=motivo(ev.error||ev);atualizar()},{refetchInterval:600000}));
@@ -176,15 +180,16 @@ function abrirNumeros(){pararPasseio();parar();aberto=null;modo='numeros';$('fol
 const ehShort=v=>/\/shorts\//.test(v.u||'')||posts?.some(p=>titulo(p)==v.t&&curto(p))||(CAT[v.t]||'').startsWith('short');
 const ORI={YT_SEARCH:'Busca do YouTube',SHORTS:'Tela de Shorts',SUBSCRIBER:'Página inicial e inscritos',RELATED_VIDEO:'Vídeos sugeridos',YT_CHANNEL:'Página do canal',EXT_URL:'Sites e apps de fora',NO_LINK_OTHER:'Direto ou desconhecido',NO_LINK_EMBEDDED:'Vídeo dentro de sites',YT_OTHER_PAGE:'Outras páginas do YouTube',PLAYLIST:'Playlists',NOTIFICATION:'Notificações',END_SCREEN:'Tela final',HASHTAGS:'Hashtags',ADVERTISING:'Anúncios'};
 const barraN=(r,v,m,tx)=>{const d=el('div');d.className='bn';const a=el('span',r),b=el('b',tx),c=el('i'),f=el('i');f.style.width=(m?Math.max(v>0?1:0,Math.min(100,v/m*100)):0)+'%';c.append(f);d.append(a,b,c);return d};
-function numeros(){const F=$('folha'),y=F.scrollTop,s=[],n=periodo;const sit=el('p',numErro||(evo?`Números do Metricool, conferidos às ${numHora}. O YouTube entrega com atraso, então os de hoje e ontem costumam faltar.`:estado));sit.className='sit';
- const b=el('button',numErro||!mcp?'Tentar de novo':'Atualizar');b.className='mini';b.onclick=async()=>{b.disabled=true;b.textContent='Atualizando…';try{await mcp?.invalidate?.(SRV,'getAnalyticsDataByMetrics')}catch{}ligar()};if(evo||numErro||falhou)sit.append(' ',b);s.push(sit);
+function numeros(){const F=$('folha'),y=F.scrollTop,s=blocoVivo(),n=periodo;
  if(evo){
+  if(licao?.resumo){const d=el('div');d.className='meta';d.append(el('h4','O que a Análise descobriu'),el('p',licao.resumo));if(licao.mudar)d.append(el('h4','O que muda nos próximos vídeos'),el('p',licao.mudar));const q=new Date(licao.quando);if(!isNaN(q))d.append(el('small','Escrito em '+q.toLocaleDateString('pt-BR',{timeZone:FUSO,day:'2-digit',month:'2-digit'})+'.'));d.style.marginBottom='16px';s.push(d)}
+  s.push(el('h3','Por período'));
   const pe=el('div');pe.className='per';pe.setAttribute('role','group');[7,28,90].forEach(k=>{const q=el('button',k+' dias');q.setAttribute('aria-pressed',k==n);q.onclick=()=>{periodo=k;numeros()};pe.append(q)});s.push(pe);
   const ver=soma('ver',n),ant=soma('ver',n,n),gan=soma('gan',n),per=soma('per',n),cur=soma('cur',n),com=soma('com',n),env=soma('env',n),g=el('div');g.className='figs';
   const fig=(v,r,x)=>{const d=el('div');d.append(el('strong',v==null?'–':NF.format(v)),el('span',r));if(x)d.append(el('small',x));g.append(d)};
-  fig(nums?.ins,nums?.ins==1?'inscrito':'inscritos',gan||per?`${gan>0?'+'+NF.format(gan):'0'} e −${NF.format(per||0)} no período`:'');
+  fig(gan==null?null:gan-(per||0),'inscritos ganhos');
   fig(ver,ver==1?'visualização':'visualizações',ver!=null&&ant?`${ver>=ant?'+':'−'}${NF.format(Math.abs(Math.round((ver-ant)/ant*100)))}% que nos ${n} dias antes`:'');
-  fig(cur,cur==1?'curtida':'curtidas');fig(com,com==1?'comentário':'comentários');fig(env,env==1?'compartilhamento':'compartilhamentos');s.push(g);
+  fig(cur,cur==1?'curtida':'curtidas');fig(com,com==1?'comentário':'comentários');fig(env,env==1?'compartilhamento':'compartilhamentos');s.push(g);const at=el('p',numErro||`Do Metricool, às ${numHora}. Estes chegam com atraso: hoje e ontem costumam faltar.`);at.className='sit';s.push(at);
   /* visualizações por dia */
   s.push(el('h3','Visualizações por dia'));const D=[...Array(n)].map((_,i)=>{const d=isoD(i-n+1);return[d,evo[d]?.ver??null]}),mx=Math.max(0,...D.map(d=>d[1]||0));
   if(!mx)s.push(el('p','Ainda não chegou nenhuma visualização contada neste período. O gráfico aparece aqui quando os primeiros números chegarem.'));
@@ -193,17 +198,43 @@ function numeros(){const F=$('folha'),y=F.scrollTop,s=[],n=periodo;const sit=el(
   const hs=vids?vids.filter(v=>!ehShort(v)).reduce((a,v)=>a+v.min,0)/60:null,ins=nums?.ins||0,h=hs==null?null:Math.floor(hs*10)/10,meta=(t,q,a,b)=>{const d=el('div');d.className='meta';d.append(el('h4',t),el('p',q),barraN('Inscritos',ins,a,`${NF.format(ins)} de ${NF.format(a)}`),barraN('Horas assistidas em vídeos longos',h||0,b,h==null?'carregando':`${NF.format(h)} de ${NF.format(b)}`));return d};
   s.push(el('h3','Quanto falta para ganhar dinheiro'));const mm=el('div');mm.className='metas';mm.append(meta('Primeira etapa','Libera apoio dos fãs, como o Valeu Demais.',500,3000),meta('Segunda etapa','Libera o dinheiro dos anúncios.',1000,8000));s.push(mm);
   s.push(Object.assign(el('small','As horas valem para os últimos 12 meses e Shorts não contam. Outro caminho é por Shorts em 90 dias: 3 milhões de visualizações na primeira etapa e 20 milhões na segunda. São as regras do YouTube que valem a partir de 1/2/2027. As horas daqui são uma estimativa. O número oficial fica no YouTube Studio, na aba Ganhar.')));
-  /* vídeos */
-  s.push(el('h3','Vídeos mais vistos'));
-  if(!vids)s.push(el('p','Carregando os vídeos…'));else if(!vids.length)s.push(el('p',`Os números por vídeo ainda não chegaram.${prontos().length?' Já publicados: '+prontos().map(titulo).join(' e '):''}`));
-  else{const o=[...vids].sort((a,b)=>b.ver-a.ver),m=o[0].ver;const l=el('div');l.className='rank';o.slice(0,20).forEach(v=>{const med=v.ver?Math.round(v.min*60/v.ver):0,d=barraN(v.t,v.ver,m,pl(v.ver,'visualização','visualizações'));d.append(el('small',`${ehShort(v)?'Short':'Vídeo longo'}. Em média, assistem ${med>59?Math.floor(med/60)+'min':''}${med%60}s. ${pl(v.cur,'curtida','curtidas')} e ${pl(v.com,'comentário','comentários')}.`));l.append(d)});s.push(l)}
   if(orig?.length){s.push(el('h3','De onde vem quem assiste'));const l=el('div'),t=orig.reduce((a,v)=>a+v.q,0);l.className='rank';orig.slice(0,8).forEach(v=>l.append(barraN(ORI[v.n]||String(v.n),v.q,orig[0].q,Math.round(v.q/t*100)+'%')));s.push(l)}
  }
  folha('Números do canal',...s);F.scrollTop=y}
 
+/* ---- placar ao vivo, direto do YouTube pelo Zapier ---- */
+const ZAP='Zapier',CANAL='UC4a7SOMS9GeQVCPqXMdwKvQ',PAGO=Date.parse('2027-01-05T17:00:00Z'),TETO=200;
+let av=null,avIns=null,avHora=0,avErro='',avIni=null,avRod=0,avOcup=false,avCom=null,avComN=-1;
+const guarda=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
+const gasto=()=>{const d=new Date().toISOString().slice(0,10),g=guarda('zap');return g&&g.d==d?g:{d,n:0}};
+const economico=()=>Date.now()>PAGO,livre=()=>economico()?gasto().n<1:gasto().n<TETO;
+async function zap(action,tool,params){const r=await mcp.callTool(ZAP,'execute_zapier_read_action',{selected_api:'YouTubeV4CLIAPI',action,tool_name:tool,params},{cache:{refresh:true}});const g=gasto();g.n++;guarda('zap',g);const d=ler(r),x=d?.results;if(!Array.isArray(x))throw{message:'forma'};return x}
+const yt=async(rec,q)=>{const x=(await zap('_zap_raw_request','youtube_make_api_get_request',{fail_on_errors:'true',url:'https://www.googleapis.com/youtube/v3/'+rec,querystring:q}))[0];const b=typeof x?.body=='string'?JSON.parse(x.body):x?.body;if(x?.status!=200||!b)throw{message:'status'};return b};
+const tot=k=>(av||[]).reduce((s,v)=>s+v[k],0);
+async function aoVivo(mao){if(avOcup||!mcp||(!mao&&(document.hidden||!livre())))return;const ids=prontos().map(p=>p.providers.find(q=>q.id)?.id).filter(Boolean).slice(-50);if(!ids.length)return;avOcup=true;
+ try{const b=await yt('videos',{part:'statistics,snippet,status',id:ids.join(','),fields:'items(id,statistics,snippet(title,publishedAt),status(privacyStatus))'}),a=av?tot('ver'):null;
+  av=(b.items||[]).map(v=>({id:v.id,t:v.snippet?.title||'Sem título',em:v.snippet?.publishedAt,pub:v.status?.privacyStatus=='public',ver:+v.statistics?.viewCount||0,cur:+v.statistics?.likeCount||0,com:+v.statistics?.commentCount||0}));avHora=Date.now();avErro='';
+  if(!economico()&&avRod%10==0||mao&&!economico()||avIns==null&&!economico()){const c=(await zap('find_channel','youtube_find_channel',{channel_ids:[CANAL],parts:['statistics']}))[0]?.statistics;if(c){const n=+c.subscriberCount;if(avIns!=null&&n>avIns)festa(`+${pl(n-avIns,'inscrito','inscritos')}`);avIns=n}}
+  avRod++;avIni??={ver:tot('ver'),h:Date.now()};if(a!=null&&tot('ver')>a)festa(`+${pl(tot('ver')-a,'visualização','visualizações')}`);
+  const n=tot('com');if(n!=avComN){if(n>0){const c=await yt('commentThreads',{part:'snippet',allThreadsRelatedToChannelId:CANAL,maxResults:'50',order:'time',textFormat:'plainText'}),s=new Set(av.map(v=>v.id));avCom=(c.items||[]).map(i=>({id:i.id,v:i.snippet?.videoId,...i.snippet?.topLevelComment?.snippet})).filter(c=>s.has(c.v)).slice(0,10);if(avComN>=0&&n>avComN)festa(`+${pl(n-avComN,'comentário','comentários')}`)}else avCom=[];avComN=n}
+  nums={ins:avIns??nums?.ins??0,ver:tot('ver')}
+ }catch(e){avErro=/denied|not_connected|selection/.test(e?.code||'')?'Falta permitir que esta página use o Zapier. Toque em “Atualizar agora”.':'O YouTube não respondeu agora. Tento de novo em instantes.'}
+ avOcup=false;atualizar()}
+let avT=0;function ligarVivo(){clearInterval(avT);avT=setInterval(()=>aoVivo(),60000);aoVivo()}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-avHora>55000)aoVivo()});
+function festa(t){const f=$('festa');f.textContent=t;f.hidden=false;f.classList.remove('vai');void f.offsetWidth;f.classList.add('vai');clearTimeout(festa.t);festa.t=setTimeout(()=>f.hidden=true,4200)}
+const faz=h=>{const s=Math.round((Date.now()-h)/1e3);return s<60?'agora há pouco':s<3600?`há ${Math.floor(s/60)} min`:s<86400?`há ${Math.floor(s/3600)}h`:`há ${pl(Math.floor(s/86400),'dia','dias')}`};
+function blocoVivo(){const s=[],h=el('div');h.className='vivoh';h.append(el('h3','Ao vivo no YouTube'));const b=el('button',avOcup?'Lendo…':'Atualizar agora');b.className='mini';b.disabled=avOcup;b.onclick=()=>{b.textContent='Lendo…';b.disabled=true;aoVivo(true)};h.append(b);s.push(h);
+ if(!av){s.push(el('p',avErro||(posts&&!prontos().length?'Nenhum vídeo publicado ainda.':economico()?'Toque em “Atualizar agora” para ler os números.':'Lendo os números no YouTube…')));return s}
+ const g=el('div');g.className='figs';const fig=(v,r,x)=>{const d=el('div');d.append(el('strong',v==null?'–':NF.format(v)),el('span',r));if(x)d.append(el('small',x));g.append(d)};const V=tot('ver'),C=tot('cur'),M=tot('com'),I=avIns??nums?.ins,d=V-(avIni?.ver??V);
+ fig(I,I==1?'inscrito':'inscritos');fig(V,V==1?'visualização':'visualizações',d>0?`+${NF.format(d)} desde que você abriu`:'');fig(C,C==1?'curtida':'curtidas');fig(M,M==1?'comentário':'comentários');s.push(g);
+ const p=el('p',avErro||`Lido ${faz(avHora)}. ${economico()?'Atualiza sozinho 1 vez por dia, ou quando você tocar no botão.':livre()?'Atualiza sozinho a cada minuto com esta tela aberta.':'O limite de leituras de hoje acabou. O botão ainda pode funcionar.'}`);p.className='sit';s.push(p);
+ const l=el('div');l.className='rank';const o=[...av].sort((a,b)=>b.ver-a.ver),m=o[0]?.ver||0;o.slice(0,20).forEach(v=>{const x=barraN(v.t,v.ver,m,pl(v.ver,'visualização','visualizações')),q=vids?.find(k=>k.t==v.t),med=q?.ver?Math.round(q.min*60/q.ver):0;x.append(el('small',`${ehShort({t:v.t})?'Short':'Vídeo longo'}, publicado ${faz(Date.parse(v.em))}. ${pl(v.cur,'curtida','curtidas')} e ${pl(v.com,'comentário','comentários')}.${med?` Em média, assistem ${med>59?Math.floor(med/60)+'min':''}${med%60}s.`:''}${v.pub?'':' Este vídeo não está público.'}`));l.append(x)});s.push(l);
+ if(avCom?.length){s.push(el('h3','Últimos comentários'));avCom.forEach(c=>{const d=el('div');d.className='coment';d.append(el('b',c.authorDisplayName||'Alguém'),el('p',c.textOriginal||c.textDisplay||''));const q=el('small',(av.find(v=>v.id==c.v)?.t||'')+', '+faz(Date.parse(c.publishedAt))+'. ');if(/^[\w-]+$/.test(c.v)&&/^[\w.-]+$/.test(c.id))q.append(elo(`https://www.youtube.com/watch?v=${c.v}&lc=${c.id}`,'Responder no YouTube'));d.append(q);s.push(d)})}
+ return s}
 /* ---- produção real: a tarefa diária escreve em que etapa está ---- */
-let vivo=null;const PROD=[5,41];
-async function ligarDb(){try{const d=await window.claude?.use?.('db');if(!d)return;d.doc('estado/producao').onSnapshot(s=>{vivo=s.exists?s.data():null;painel()},()=>{})}catch{}}
+let vivo=null,licao=null;const PROD=[5,41];
+async function ligarDb(){try{const d=await window.claude?.use?.('db');if(!d)return;d.doc('estado/analise').onSnapshot(s=>{licao=s.exists?s.data():null;painel();if(modo=='numeros'&&!$('folha').hidden)numeros()},()=>{});d.doc('estado/producao').onSnapshot(s=>{vivo=s.exists?s.data():null;painel()},()=>{})}catch{}}
 const emCurso=()=>vivo&&vivo.etapa&&vivo.etapa!='fim'&&Date.now()-Date.parse(vivo.quando)<5400e3?EQUIPE.find(e=>e.id==vivo.etapa):null;ouvir.agora=emCurso;
 /* ---- cara de aplicativo ---- */
 const sv=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`,IC={casa:sv('<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>'),video:sv('<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.2v5.6l4.6-2.8z" fill="currentColor"/>'),agenda:sv('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M8 14.5h3M8 17.5h7"/>'),num:sv('<path d="M4 20V11M10 20V5M16 20v-7M21 20H3"/>'),lua:sv('<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>'),sol:sv('<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/>'),play:sv('<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>'),para:sv('<path d="M8 6v12M16 6v12" stroke-width="3.6"/>')};
@@ -227,7 +258,7 @@ function painel(){const n=espera().length,l=marcados(),ab=!$('folha').hidden,at=
  const ps=$('pass');ps.innerHTML=relog?IC.para:IC.play;ps.classList.toggle('on',!!relog);ps.ariaLabel=relog?'Parar o passeio':'Passeio pelas mesas';ps.onclick=()=>{if(relog){pararPasseio();ir(-1)}else{if(ab)fechar();passear();painel()}};
  EQUIPE.forEach(e=>e.tag?.classList.toggle('agora',e===ec));
  /* cartão */
- const c=$('cartao'),p=l[0],k=JSON.stringify([sel,ec?.id,n,p?.uuid,p&&falta(p),estado,falhou,nums?.ins,nums?.ver]);c.hidden=ab&&innerWidth<innerHeight;if(k==assin)return;assin=k;c.replaceChildren();
+ const c=$('cartao'),p=l[0],k=JSON.stringify([sel,ec?.id,n,p?.uuid,p&&falta(p),licao?.mudar,estado,falhou,nums?.ins,nums?.ver]);c.hidden=ab&&innerWidth<innerHeight;if(k==assin)return;assin=k;c.replaceChildren();
  if(sel<0){
   if(p){const b=el('button'),x=el('span');b.className='prox';x.append(el('small','Próximo no ar, em '+falta(p)),el('b',titulo(p)),el('i',(curto(p)?'Short':'Vídeo longo')+', '+rotulo(p)));b.append(capa(p),x);b.onclick=()=>abrirVideo(p);c.append(b)}
   else if(posts)c.append(el('p','Nada marcado para ir ao ar no momento.'));else c.append(situacao());
@@ -235,8 +266,9 @@ function painel(){const n=espera().length,l=marcados(),ab=!$('folha').hidden,at=
   if(n){const b=el('button',n==1?'1 vídeo espera o seu ok':`${n} vídeos esperam o seu ok`);b.className='largo';b.onclick=abrir;c.append(b)}
   if(posts&&falhou)c.append(situacao());return}
  const e=EQUIPE[sel],h=el('div');h.className='quem';h.append(el('h2',e.n),el('span',e===ec?'Trabalhando agora':e.id=='voce'?'Você':`${sel+1} de ${EQUIPE.length-1}`));
- let agora=e.agora;const mc=l.length;if(posts&&e.id=='publicacao')agora=`${mc} ${mc==1?'marcado':'marcados'} para ir ao ar e ${n} esperando o seu ok.`;if(posts&&e.id=='voce')agora=n?`${n} ${n==1?'vídeo espera':'vídeos esperam'} o seu ok.`:'Nenhum vídeo esperando agora.';if(nums&&e.id=='analise')agora=`O canal tem ${pl(nums.ins,'inscrito','inscritos')} e ${pl(nums.ver,'visualização','visualizações')} em 28 dias.`;
+ let agora=e.agora;const mc=l.length;if(posts&&e.id=='publicacao')agora=`${mc} ${mc==1?'marcado':'marcados'} para ir ao ar e ${n} esperando o seu ok.`;if(posts&&e.id=='voce')agora=n?`${n} ${n==1?'vídeo espera':'vídeos esperam'} o seu ok.`:'Nenhum vídeo esperando agora.';if(nums&&e.id=='analise')agora=`O canal tem ${pl(nums.ins,'inscrito','inscritos')} e ${pl(nums.ver,'visualização','visualizações')} no total.`;
  c.append(h,el('p',e.faz));if(agora)c.append(el('p',agora));
+ if(e.id=='analise'&&licao?.mudar)c.append(el('p','Próximos vídeos: '+licao.mudar));
  const at2={voce:['Abrir os vídeos',abrir],publicacao:['Abrir a agenda',abrirAgenda],analise:['Abrir os números',abrirNumeros],shorts:['Abrir os vídeos',abrir]}[e.id];if(at2){const b=el('button',at2[0]);b.className='largo';b.onclick=at2[1];c.append(b)}
  const q=el('div');q.className='setas';[['Anterior',()=>pular((sel+EQUIPE.length-1)%EQUIPE.length)],['Ver tudo',()=>pular(-1)],['Próxima',()=>pular((sel+1)%EQUIPE.length),1]].forEach(([t,f,i])=>{const b=el('button',t);if(i)b.className='ir';b.onclick=f;q.append(b)});c.append(q)}
 globalThis.irMesa=k=>ir(k);
