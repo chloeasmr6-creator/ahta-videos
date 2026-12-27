@@ -53,12 +53,12 @@ for n in range(1,len(R)):
     if R[n][0]!=R[n-1][0]:
         g=max(0,1.05-(S[n][0]-S[n-1][1]))
         if g>0:ins.append((S[n][0]-.05,g))
-LEAD=.7
+LEAD=.7;CAUDA=7
 mp=lambda t:t+LEAD+sum(g for p,g in ins if p<=t)
 o=[np.zeros(int(LEAD*sr))];last=0
 for p,g in ins:
     z=x[int(last*sr):int(p*sr)].copy();z[-200:]*=np.linspace(1,0,200);o+=[z,np.zeros(int(g*sr))];last=p
-o+=[x[int(last*sr):],np.zeros(int(5*sr))];o=np.concatenate(o)
+o+=[x[int(last*sr):],np.zeros(int(CAUDA*sr))];o=np.concatenate(o)
 f=wave.open(P+'/voz.wav','wb');f.setparams((1,2,sr,0,'NONE',''));f.writeframes((np.clip(o,-1,1)*32767).astype('<i2').tobytes())
 json.dump({'T':[(R[n][0],R[n][1],round(mp(S[n][0]),3),round(mp(S[n][1]),3)) for n in range(len(R))],'fim':len(o)/sr},open(P+'/tempos.json','w'),ensure_ascii=False)
 # palavras p/ legenda, com números em algarismos

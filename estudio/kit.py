@@ -144,3 +144,24 @@ def quadro(c,t,F,extra=None,leg=True):
     if leg:legenda(c,t)
     f=P(t,FIM-.6,.55) if leg else 0
     if f:rect(c,-5,-5,W+10,H+10,(0,0,0),f)
+def troca(c,t,partes,tipo='x',d=.55):
+    """partes=[(inicio,funcao)]: troca de quadro dentro da cena. tipo: x, -x, y, -y ou iris"""
+    i=max([j for j,p in enumerate(partes) if t>=p[0]] or [0]);u=cl((t-partes[i][0])/d);f=partes[i][1]
+    if i==0 or u>=1:c.save();f(c,t);c.restore();return
+    k=u*u*(3-2*u);tp=partes[i][2] if len(partes[i])>2 else tipo;c.save();partes[i-1][1](c,t);c.restore();c.save()
+    if tp=='iris':c.new_path();c.arc(960,480,1250*k+.1,0,7);c.clip()
+    else:
+        dx,dy={'x':(W,0),'-x':(-W,0),'y':(0,H),'-y':(0,-H)}[tp];ox,oy=dx*(1-k),dy*(1-k);c.rectangle(ox,oy,W,H);c.clip();c.translate(ox,oy)
+    f(c,t);c.restore()
+def oval(c,x,y,rx,ry,col,a=1,lw=0,rot=0):
+    c.save();c.translate(x,y);c.rotate(rot);c.scale(max(rx,.01),max(ry,.01));c.new_path();c.arc(0,0,1,0,7);c.restore();c.set_source_rgba(*col,a)
+    if lw:c.set_line_width(lw);c.stroke()
+    else:c.fill()
+def curva(c,pts,col,lw=10,a=1,fecha=False):
+    """linha suave que passa pelos pontos"""
+    c.new_path();c.move_to(*pts[0]);n=len(pts);g=lambda i:pts[max(0,min(n-1,i))]
+    for i in range(n-1):
+        p0,p1,p2,p3=g(i-1),g(i),g(i+1),g(i+2);c.curve_to(p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6,p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6,*p2)
+    c.set_source_rgba(*col,a);c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_cap(C.LINE_CAP_ROUND)
+    if fecha:c.close_path();c.fill()
+    else:c.set_line_width(lw);c.stroke()

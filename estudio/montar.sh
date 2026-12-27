@@ -1,3 +1,4 @@
+set -e
 # montar.sh <projeto> <saida.mp4>
 P=$1; cd /home/claude/estudio; python3 trilha.py $P; N=$(python3 -c "import json;print(int(json.load(open('$P/tempos.json'))['fim']*30))"); M=$((N/2)); rm -f $P/p?.mp4
 python3 render.py $P 0 $M p0 & python3 render.py $P $M $N p1 & wait

@@ -9,8 +9,9 @@ Canal de YouTube em português do Brasil, conteúdo geral (tecnologia, corpo hum
 3. **Roteiro**: `pix/roteiro.py` é o modelo (`cena|frase`, números por extenso, `SUB` para mostrar algarismos na legenda).
    Abrir com uma situação comum + quebra de expectativa + "Como funciona isso?". Fechar com "Ah, tá!".
 4. **Voz**: Zapier, app Google AI Studio (Gemini), ação generate_audio, modelo `gemini-3.8-flash-tts`, voz **Charon**, texto inteiro de uma vez (parágrafo por cena). Baixar com curl para `<projeto>/narracao.wav`.
-5. **Sincronizar**: `python3 sinc.py /home/claude/estudio/<projeto>` (gera voz.wav, tempos.json, palavras.json). Conferir a transcrição: se alguma palavra saiu errada, refazer a voz.
+5. **Sincronizar**: `python3 sinc.py /home/claude/estudio/<projeto>` (gera voz.wav, tempos.json, palavras.json). Conferir a transcrição: se alguma palavra saiu errada, refazer a voz. Conferir também o fim do áudio: às vezes o último "Ah, tá!" vem cortado (dá para emendar o de outra gravação da mesma voz).
 6. **Cenas**: criar `<projeto>/cenas.py` com `from kit import *`. Usar `pix/cenas.py` como referência de qualidade: cada cena com cor e composição próprias, objetos desenhados, movimento preso às palavras com `Q(n,'palavra')`, `S[n]`, `E_[n]`. Desenhos NOVOS para cada tema, nunca só trocar textos. Deixar y 890-985 livre para a legenda. Final: marca + "no próximo vídeo". Definir `F`, `extra` (opcional) e `SONS`.
+   Para trocar de quadro dentro da mesma cena, usar `troca(c,t,[(inicio,funcao,'iris'),...])` do kit. `sono/cenas.py` e `aviao/cenas.py` também servem de referência.
 7. **Amostras**: `python3 folha.py <projeto> a.jpg "S[0]+1" ...` e OLHAR antes de renderizar (texto cortado, sobreposição, legenda ilegível).
 8. **Montar**: `bash montar.sh <projeto> <nome>.mp4`. Olhar quadros do resultado.
 9. **Thumbnail** 1920x1080 jpg menor que 2 MB: modelo `pix/thumb.py`. No máximo 4 palavras enormes, um objeto central, cor de fundo diferente do vídeo anterior, canto inferior direito livre.

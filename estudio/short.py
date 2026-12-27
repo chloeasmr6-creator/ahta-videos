@@ -4,6 +4,8 @@ import sys,subprocess
 PJ,LONGO,A,B,SAI,TIT=sys.argv[1:7];COR=sys.argv[7] if len(sys.argv)>7 else '#E8432A'
 sys.path.insert(0,PJ);from kit import *;import cenas
 A=int(A);B=int(B);t0=S[A]-.15;t1=E_[B]+.9;VW,VH=1080,1920;L=TIT.split('|');cor=hexc(COR)
+i=ORD.index(T[A][0])
+if INI[T[A][0]]==S[A]:CUT[i]=-99  # comeca direto na cena, sem sobra da anterior
 def tam(c,tx,mx,mz):
     c.select_font_face(BLACK);c.set_font_size(100);return min(mz,100*mx/c.text_extents(tx)[4])
 def leg(c,t):
@@ -15,12 +17,12 @@ def leg(c,t):
         l=c.text_extents(w[0])[4]
         if larg+l>960 and lin[-1]:lin.append([]);larg=0
         lin[-1].append((w,l));larg+=l+sp
-    at=max([k for k,w in enumerate(g) if t>=w[1]-.04] or [0]);k=0;y=1390 if len(lin)==1 else 1345
+    at=max([k for k,w in enumerate(g) if t>=w[1]-.04] or [0]);k=0;y=[1390,1345,1305][min(len(lin),3)-1]
     for ln in lin:
         x=540-(sum(l for w,l in ln)+sp*(len(ln)-1))/2
         for w,l in ln:
             z=1+.1*(1-P(t,w[1]+.05,.2)) if k==at else 1;c.save();c.translate(x+l/2,y-32);c.scale(z,z);c.translate(-l/2,32);c.select_font_face(BLACK);c.set_font_size(92);c.set_line_join(C.LINE_JOIN_ROUND);c.new_path();c.move_to(0,0);c.text_path(w[0]);c.set_source_rgb(*OUT);c.set_line_width(24);c.stroke_preserve();c.set_source_rgb(*(AMB if k==at else WHITE));c.fill();c.restore();x+=l+sp;k+=1
-        y+=112
+        y+=112 if len(lin)<3 else 100
 def q(c,t):
     rect(c,0,0,VW,VH,cor);raios(c,540,860,1700,mix(cor,WHITE,.1),24,t*.04)
     y=330
