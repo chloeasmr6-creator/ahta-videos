@@ -31,6 +31,6 @@ def q(c,t):
 if __name__=='__main__':
     if SAI.endswith('.png'):
         s,c=surf(VW,VH);q(c,(t0+t1)/2);s.write_to_png(SAI);raise SystemExit
-    n=int((t1-t0)*30);p=subprocess.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt bgr0 -s 1080x1920 -r 30 -i - -ss {t0} -t {n/30} -i {LONGO} -map 0:v -map 1:a -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -af afade=t=out:st={n/30-.4}:d=.4 -c:v libx264 -crf 19 -preset veryfast -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 192k -movflags +faststart {SAI}'.split(),stdin=subprocess.PIPE)
+    n=int((t1-t0)*30);p=subprocess.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt bgr0 -s 1080x1920 -r 30 -i - -ss {t0} -t {n/30} -i {LONGO} -map 0:v -map 1:a -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -af afade=t=out:st={n/30-0.4:.3f}:d=0.4 -c:v libx264 -crf 19 -preset veryfast -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 192k -movflags +faststart {SAI}'.split(),stdin=subprocess.PIPE)
     for i in range(n):s,c=surf(VW,VH);q(c,t0+i/30);p.stdin.write(s.get_data())
     p.stdin.close();print(p.wait(),n/30,'s')
