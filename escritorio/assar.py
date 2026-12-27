@@ -7,10 +7,10 @@ with sync_playwright() as p:
     g.route('**/three.min.js',lambda r:r.fulfill(body=lib,content_type='text/javascript')); g.route('**/fonts.g*',lambda r:r.abort()); g.route('**/ao*',lambda r:r.abort())
     g.goto('http://127.0.0.1:8123/index.html'); g.wait_for_timeout(5000); t,q=g.evaluate('assar()')
 t=np.frombuffer(base64.b64decode(t),'f4'); q=np.frombuffer(base64.b64decode(q),'f4').reshape(-1,6)
-X,Z0,Z1,A=7.4,-10.8,20,5.2
-W,H=444,924; x=(np.arange(W)+.5)/W*2*X-X; z=(np.arange(H)+.5)/H*(Z1-Z0)+Z0; xx,zz=np.meshgrid(x,z)
+X,Z0,Z1,A=9.9,-10.8,19.6,5.2
+W,H=594,912; x=(np.arange(W)+.5)/W*2*X-X; z=(np.arange(H)+.5)/H*(Z1-Z0)+Z0; xx,zz=np.meshgrid(x,z)
 piso=np.stack([xx,np.full_like(xx,.012),zz,0*xx,0*xx+1,0*xx],-1).reshape(-1,6)
-W2,H2=370,130; x=(np.arange(W2)+.5)/W2*2*X-X; y=A-(np.arange(H2)+.5)/H2*A; xx,yy=np.meshgrid(x,y)
+W2,H2=495,130; x=(np.arange(W2)+.5)/W2*2*X-X; y=A-(np.arange(H2)+.5)/H2*A; xx,yy=np.meshgrid(x,y)
 par=np.stack([xx,yy,0*xx+Z0+.004,0*xx,0*xx,0*xx+1],-1).reshape(-1,6)
 t.astype('f4').tofile('/tmp/t.bin'); np.concatenate([q,piso,par]).astype('f4').tofile('/tmp/p.bin')
 print(subprocess.run(['./ao','/tmp/t.bin','/tmp/p.bin','/tmp/o.bin','80'],capture_output=True,text=True).stdout)
