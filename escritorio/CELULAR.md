@@ -4,3 +4,6 @@
 - f/<sala>_{n,d}.mp4 e .jpg: cada sala de perto. `GIRO` em base.html: posição de cada sala em cada ângulo.
 - Computador usa o 3D ao vivo. Se o cenário mudar, refazer com filma.py (fotos, geral, geralgiro, geralgirofilmes, perto) a partir de fonte_3d_para_filmar.html (lá chamado index_v13.html).
 - Para mudar só vídeos, textos ou números, basta editar base.html e rodar montar.py; os filmes não mudam.
+- 27/12: o giro agora fica em f/g0..7{n,d}.json (o .bin era recusado com erro 415 no visualizador). 3d.js só é baixado no computador e precisa ser enviado junto com index.html se mudar.
+- Testar SEMPRE com real.py (visualizador real, via skill artifact-emulator), não só com servidor local.
+- O aplicativo grava em estado/abertura (db) os tempos reais e os erros do celular do dono: ler antes de mexer em desempenho.
