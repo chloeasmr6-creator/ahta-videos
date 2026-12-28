@@ -30,8 +30,7 @@ O mesmo Short completo do dia sai também como Reel no @ahtacanal, às 6h da man
 - Legenda própria: gancho com 1 emoji, 1 ou 2 frases que explicam, uma pergunta para comentar, "Narração feita com voz de IA." e 5 hashtags. Tema de corpo ou saúde: acrescentar "Vídeo informativo, não substitui orientação médica."
 - Limite grátis do Metricool: 20 publicações por mês, e cada rede conta uma. Com 3 por dia, acaba em uns 6 dias de cada mês. Contar as do mês antes de agendar e avisar o dono quando faltarem 6.
 
-## Segundo Reel do dia, às 19h (pedido do dono em 28/12/2026; 21h no sábado e no domingo)
-- Mesmo tema do dia, mas OUTRA curiosidade do vídeo longo: outros trechos e outro título, completo, de 50 a 75 segundos. Não repetir o gancho do Reel das 6h. Só no Instagram.
-- Trechos em estudio/3d/<projeto>/short2.json. Para gerar: copiar a pasta do projeto com outro nome, pôr o short2.json como short.json, copiar o mix.wav e rodar rende.py -v e monta.py -v.
-- No Metricool, quarto rascunho do dia (REEL), que sai com o mesmo ok. Conta no limite de 20 por mês.
-- Comparar 6h x 19h depois de umas duas semanas.
+## Segundo Reel do dia (19h): SUSPENSO pelo dono em 28/12/2026
+- Só 1 Reel por dia no Metricool, o das 6h, para não gastar o limite. Não produzir segundo Reel.
+- Prontos e guardados em rascunho para as 19h de 29, 30 e 31/12: não liberar pelo Metricool. O dono quer testar o Zapier para o Instagram.
+- Para montar outro Reel do mesmo vídeo: trechos em short2.json; copiar a pasta do projeto com outro nome, usar como short.json, copiar o mix.wav, rende.py -v e monta.py -v.
