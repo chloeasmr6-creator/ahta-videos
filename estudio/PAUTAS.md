@@ -7,7 +7,7 @@
 # Fila (nesta ordem; a tela final de cada vídeo anuncia o seguinte)
 O material de cada um já está em estudio/pautas_prontas/<pasta>/: roteiro.py, texto_voz.txt, fontes.md, e quase todos com cenas.md (storyboard) e short.md. Conferir o roteiro antes de gravar a voz.
 1. Quem decidiu que a semana tem 7 dias? (31/12) - pasta semana; falta voz e cenas 3D
-2. Como o micro-ondas esquenta a comida sem fogo? (1/1) - PRONTO, já em rascunho no Metricool; não refazer
+2. Como o micro-ondas esquenta a comida sem fogo? (1/1) - PRONTO e aprovado, já agendado; não refazer
 3. Como o GPS sabe onde você está? (2/1) - pasta gps
 4. Por que a gente boceja? - pasta bocejo
 5. Como o código de barras funciona? - pasta codigobarras
@@ -21,3 +21,9 @@ O material de cada um já está em estudio/pautas_prontas/<pasta>/: roteiro.py, 
 
 # Short (pedido do dono em 27/12/2026)
 Todo Short é COMPLETO: 60 a 80 segundos, com começo, explicação inteira e conclusão, para funcionar sozinho também no Instagram. Nada de "veja no canal" dentro do vídeo. Vários trechos do vídeo longo em short.json. Entregar ao dono o arquivo em 1080x1920.
+
+# Instagram (pedido do dono em 28/12/2026)
+O mesmo Short completo do dia sai também como Reel no @ahtacanal, às 6h da manhã, no mesmo dia do vídeo.
+- Ao criar o longo e o Short no Metricool, criar junto um terceiro rascunho: providers [{"network":"instagram"}], instagramData {"type":"REEL","showReelOnFeed":true}, videoCoverMilliseconds num quadro bonito, sem youtubeData. Sai do rascunho com o mesmo ok do dono.
+- Legenda própria: gancho com 1 emoji, 1 ou 2 frases que explicam, uma pergunta para comentar, "Narração feita com voz de IA." e 5 hashtags. Tema de corpo ou saúde: acrescentar "Vídeo informativo, não substitui orientação médica."
+- Limite grátis do Metricool: 20 publicações por mês, e cada rede conta uma. Com 3 por dia, acaba em uns 6 dias de cada mês. Contar as do mês antes de agendar e avisar o dono quando faltarem 6.
