@@ -1,0 +1,406 @@
+sandbox image: sherpa_onnx has loaded rewritten copies of small-encoder.int8.onnx and small-decoder.int8.onnx. They gave the same results as the originals on a test clip in this sandbox, and should use less CPU. No action is needed. To turn this off, set SANDBOX_SHERPA_ONNX_WHISPER_FILES=0 in the environment before sherpa_onnx is imported.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (10 tokens for 1.80 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+0 0.01 1.68 Você põe o prato no microond
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (6 tokens for 1.07 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+1 1.91 2.78 Aperta o botão
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+2 3.04 4.97 E em dois minutos a comida tá f...
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+3 5.17 5.97 fumegando.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+4 6.57 8.01 Só que lá dentro não tem fogo.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+5 8.38 10.64 Nenhuma chama, nenhuma brasa.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+6 11.14 12.79 Então, quem esquentou a comida?
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+7 13.33 14.56 Como funciona isso?
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+8 15.13 17.07 O segredo é uma onda invisível.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+9 17.65 19.59 escondida atrás da parede do aparelho?
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+10 19.89 21.96 Existe uma peça chamada Magnetron.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+11 22.67 25.44 Ela usa a eletricidade para criar microondas.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+12 25.79 27.77 parentes das ondas do rádio e da luz.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+13 28.35 30.39 Essas ondas batem no metal das paredes,
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+14 30.72 31.26 e voltam.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (11 tokens for 1.97 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+15 31.84 33.61 Elas atravessam o vidro do prato
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+16 34.29 35.72 Mas quando chegam na comida...
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+17 36.0 36.85 são absorvidas.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+18 37.55 39.31 E é aí que entra a água.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+19 40.21 41.85 Quase toda comida tem água.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+20 42.42 45.29 E cada molécula de água tem um lado positivo.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+21 45.57 46.53 e um lado negativo.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+22 47.31 51.43 A onda puxa esses lados pra cá e pra lá bilhões de vezes por segundo.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+23 52.08 53.78 as moléculas tentam acompanhar
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+24 54.09 55.64 Esbarram umas nas outras,
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+25 55.96 58.04 e essa agitação vira calor.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (6 tokens for 1.16 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+26 58.98 59.94 Só que tem um mito
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+27 60.54 63.27 O microondas não cozinha de dentro para fora.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+28 63.87 66.51 As ondas perdem força logo nos primeiros centímetros.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+29 67.08 69.75 O meio de um pedaço grosso esquenta depois.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+30 70.1 71.48 com o calor que vem das bordas.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+31 72.1 74.47 Por isso, a lasanha sai fervendo por fora.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (1 tokens for 0.31 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+32 74.76 74.87 E
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (4 tokens for 0.76 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+33 75.08 75.64 fria no meio
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (8 tokens for 1.42 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+34 76.6 77.82 E por que o prato gira
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+35 78.59 80.27 porque as ondas se cruzam lá dentro.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+36 80.5 82.47 e criam pontos fortes e pontos fracos.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+37 82.93 83.43 Girando.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+38 83.63 84.9 A comida passa pelos dois.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+39 85.13 86.29 e esquentar mais por igual.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+40 87.22 88.42 Agora uma surpresa.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+41 88.9 89.48 O gelo
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+42 89.7 91.4 quase não absorve essas ondas.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+43 91.95 95.8 Nele, as moléculas ficam presas no lugar e quase não conseguem balançar.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+44 96.44 99.18 Por isso, a função descongelar liga e desliga.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (10 tokens for 1.78 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+45 99.59 101.17 ela dá tempo para o calor se espalhar
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+46 102.02 102.54 e a porta.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (7 tokens for 1.27 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+47 102.96 104.03 Você enxerga lá dentro
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+48 104.23 105.51 Mas as ondas não saem.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+49 106.22 107.64 Repare na telinha de metal.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+50 107.86 108.67 Cheia de furinhos.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+51 109.24 111.14 A onda tem uns 12 centímetros.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+52 111.5 112.28 e cada furinho.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+53 112.54 113.83 cerca de 1 mm.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+54 114.38 115.1 A luz passa.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+55 115.41 116.28 a microondas.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+56 117.19 119.76 E tudo começou por acaso, nos anos 40.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+57 120.24 124.37 O engenheiro estava perto de um radar ligado e o doce no bolso dele derreteu.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+58 125.0 126.04 ele testou com milho
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (5 tokens for 0.99 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+59 126.45 127.24 e virou pipoca
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+60 127.85 130.96 Um dos primeiros fornos pesava mais de 300 kg.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+61 131.63 132.94 Hoje ele cabe na cozinha.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+62 133.19 134.62 mas pede dois cuidados.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+63 135.05 137.71 Panela de metal e papel alumínio ficam de fora.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+64 138.2 140.53 e não esquente água além do tempo indicado.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+65 141.15 143.8 Ela pode passar do ponto de fervura sem borbulhar.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+66 144.12 146.49 e espirrar com força quando você pega o copo.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+67 147.43 148.95 Então, não tem fogo nenhum.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+68 149.39 152.8 tem uma onda invisível agitando a água da sua comida.
+/project/sherpa-onnx/csrc/offline-stream.cc:AcceptWaveformImpl:170 Creating a resampler:
+   in_sample_rate: 24000
+   output_sample_rate: 16000
+
+/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (3 tokens for 0.57 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens.
+69 153.6 154.08 Ah, tá
+---
+0 inicio 0.71 6.79 Você põe o prato no micro-ondas, aperta o botão, e em dois m
+1 inicio 7.27 8.83 Só que lá dentro não tem fogo.
+2 inicio 9.08 11.46 Nenhuma chama, nenhuma brasa.
+3 inicio 11.84 13.61 Então, quem esquentou a comida?
+4 inicio 14.03 15.38 Como funciona isso?
+5 onda 16.43 18.49 O segredo é uma onda invisível.
+6 onda 18.95 23.38 Escondida atrás da parede do aparelho, existe uma peça chama
+7 onda 23.97 29.19 Ela usa a eletricidade para criar micro-ondas, parentes das 
+8 onda 29.65 32.68 Essas ondas batem no metal das paredes, e voltam.
+9 onda 33.14 35.03 Elas atravessam o vidro do prato.
+10 onda 35.59 38.27 Mas, quando chegam na comida, são absorvidas.
+11 agua 39.32 41.2 E é aí que entra a água.
+12 agua 41.98 43.74 Quase toda comida tem água.
+13 agua 44.19 48.42 E cada molécula de água tem um lado positivo e um lado negat
+14 agua 49.08 53.32 A onda puxa esses lados para cá e para lá, bilhões de vezes 
+15 agua 53.85 59.93 As moléculas tentam acompanhar, esbarram umas nas outras, e 
+16 mito 60.98 62.06 Só que tem um mito aí.
+17 mito 62.54 65.39 O micro-ondas não cozinha de dentro para fora.
+18 mito 65.87 68.63 As ondas perdem força logo nos primeiros centímetros.
+19 mito 69.08 73.6 O meio de um pedaço grosso esquenta depois, com o calor que 
+20 mito 74.1 77.76 Por isso a lasanha sai fervendo por fora, e fria no meio.
+21 prato 78.81 80.15 E por que o prato gira?
+22 prato 80.8 84.8 Porque as ondas se cruzam lá dentro, e criam pontos fortes e
+23 prato 85.14 88.62 Girando, a comida passa pelos dois, e esquenta mais por igua
+24 gelo 89.67 93.97 Agora, uma surpresa: o gelo quase não absorve essas ondas.
+25 gelo 94.4 98.37 Nele, as moléculas ficam presas no lugar, e quase não conseg
+26 gelo 98.89 103.74 Por isso a função descongelar liga e desliga: ela dá tempo p
+27 porta 104.79 108.4 E a porta? Você enxerga lá dentro, mas as ondas não saem.
+28 porta 108.99 111.56 Repare na telinha de metal, cheia de furinhos.
+29 porta 112.01 116.72 A onda tem uns doze centímetros, e cada furinho, cerca de um
+30 porta 117.15 119.17 A luz passa. A micro-onda, não.
+31 historia 120.22 122.91 E tudo começou por acaso, nos anos quarenta.
+32 historia 123.27 127.52 Um engenheiro estava perto de um radar ligado, e o doce no b
+33 historia 128.03 130.39 Ele testou com milho, e virou pipoca.
+34 historia 130.88 134.11 Um dos primeiros fornos pesava mais de trezentos quilos.
+35 cuidado 135.16 138.27 Hoje ele cabe na cozinha, mas pede dois cuidados.
+36 cuidado 138.58 141.36 Panela de metal e papel-alumínio ficam de fora.
+37 cuidado 141.73 144.18 E não esquente água além do tempo indicado.
+38 cuidado 144.68 150.14 Ela pode passar do ponto de fervura sem borbulhar, e espirra
+39 fim 151.19 152.83 Então, não tem fogo nenhum.
+40 fim 153.15 156.68 Tem uma onda invisível, agitando a água da sua comida.
+41 fim 157.36 157.96 Ah, tá!
+162.84991666666667
