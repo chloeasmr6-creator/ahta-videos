@@ -2,9 +2,9 @@
 import sys,glob,subprocess,json,os
 pj,sai=sys.argv[1:3];v='-v' in sys.argv;d=f"{pj}/seg{'v' if v else ''}"
 L=sorted(glob.glob(d+'/[0-9]*.mp4'));
-if v:  # trechos fora de ordem: a imagem segue a ordem dos trechos do short.json, como o som
+if v and (lambda t:t!=sorted(t))(json.load(open(pj+'/short.json'))['trechos']):  # trechos fora de ordem: a imagem segue a ordem dos trechos do short.json, como o som
     import re
-    C=[(float(a),float(b)) for a,b in re.findall(r'^(?:cena|fim)\(([\d.]+),([\d.]+)',open(pj+'/cenas.js').read(),re.M)];T0=json.load(open(pj+'/short.json'))['trechos']
+    C=[(float(a),float(b)) for a,b in re.findall(r'(?:^|;)\s*(?:cena|fim)\(([\d.]+),([\d.]+)',open(pj+'/cenas.js').read(),re.M)];T0=json.load(open(pj+'/short.json'))['trechos']
     P=[(k,max(a,x),min(b,y)) for a,b in C for k,(x,y) in enumerate(T0) if min(b,y)-max(a,x)>.03]  # mesma conta do rende.py
     assert len(P)==len(L),(len(P),len(L))
     for q,f in zip(P,L):
