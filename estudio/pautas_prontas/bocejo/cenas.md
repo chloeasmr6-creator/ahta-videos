@@ -1,0 +1,50 @@
+# Storyboard 3D: Por que a gente boceja?
+Estilo do estúdio 3D. Bonecos genéricos, sem marca em nenhum objeto. O bocejo é sempre desenhado em três tempos: abre devagar, segura, fecha rápido.
+Cores que contam a história: laranja = sangue quente, azul = ar fresco, verde-água = bocejo pegando.
+Frase com mais de 5 s: trocar o ângulo da câmera no meio (frases 21, 23, 26 e 34).
+
+| Nº | Frase | O que aparece em 3D | O que se move | Letreiro | No quadro vertical |
+|---|---|---|---|---|---|
+| 1 | Alguém boceja do seu lado, e pronto: a sua boca já quer abrir também. | ônibus em corte, passageiro ao lado do personagem abre um bocejo enorme | o bocejo do vizinho solta uma onda verde-água que atravessa até o personagem; a boca dele treme e começa a abrir | - | perto dos dois rostos, um acima do outro |
+| 2 | Só de falar nisso, talvez você boceje antes do fim do vídeo. | personagem olha para a câmera e aponta | a câmera chega perto; ele segura o bocejo com as bochechas inchadas; contador "0" gira | BOCEJOS: 0 | rosto grande no centro |
+| 3 | Mas para que serve abrir a boca desse jeito? | boca gigante de desenho, porta de caverna com língua de tapete | a boca abre e a câmera quase entra nela; ponto de interrogação sai de dentro | PARA QUÊ? | boca ocupa a largura toda |
+| 4 | Como funciona isso? | personagem com a faísca do canal | faísca gira em volta da cabeça e acende o letreiro | COMO FUNCIONA ISSO? | personagem embaixo, letreiro em cima |
+| 5 | Você já deve ter ouvido que é falta de oxigênio. | balão de fala com bolinhas azuis de oxigênio sobre dois amigos num banco | bolinhas caem do balão e o medidor em forma de pulmão desce | FALTA DE OXIGÊNIO? | balão em cima, amigos embaixo |
+| 6 | Cientistas testaram isso há mais de trinta anos. | laboratório de brinquedo com calendário antigo na parede | folhas do calendário voam para trás; luzes do laboratório acendem em sequência | HÁ MAIS DE 30 ANOS | calendário no alto |
+| 7 | Eles deram para as pessoas um ar com oxigênio extra. | três voluntários bonecos com máscara ligada a um cilindro | bolinhas azuis correm pela mangueira e enchem as máscaras; ponteiro do cilindro sobe | + OXIGÊNIO | cilindro em pé, um voluntário em destaque |
+| 8 | E elas bocejaram a mesma coisa. | os mesmos voluntários, dois placares lado a lado | os três bocejam em sequência; as duas colunas sobem e param na mesma altura | IGUAL | placares empilhados |
+| 9 | Depois veio o exercício: a respiração dobrou, e o bocejo não mudou. | voluntário em bicicleta parada, com dois mostradores | pernas pedalam rápido, peito infla; o mostrador do ar dobra e o do bocejo fica parado | RESPIRAÇÃO 2x | bicicleta embaixo, mostradores em cima |
+| 10 | Ou seja, essa explicação caiu. | letreiro 3D OXIGÊNIO em pé sobre o chão | o letreiro balança, tomba e levanta poeira; o personagem pula para trás | CAIU | letras empilhadas em duas linhas |
+| 11 | Hoje, a ideia mais forte é outra: o bocejo ajuda a esfriar o cérebro. | cérebro personagem, corado, abanando-se com um leque | gotinhas de suor pulam; a cor vai do vermelho ao rosa | ESFRIAR O CÉREBRO | cérebro inteiro no centro |
+| 12 | O cérebro trabalha sem parar, e isso gera calor. | dentro do cérebro: oficina com engrenagens e luzinhas | engrenagens giram, faíscas correm, termômetro sobe devagar | CALOR | oficina em dois andares |
+| 13 | Quem leva esse calor embora é o sangue. | vasos como tubos transparentes em volta do cérebro | bolinhas de sangue chegam vermelho-escuras, pegam brilho laranja e saem | - | tubos descem até o pescoço |
+| 14 | Aí vem o bocejo, em três passos. | cabeça transparente de perfil, cérebro e vasos visíveis | a cabeça gira de frente para o perfil; três luzes 1, 2, 3 acendem | 3 PASSOS | perfil no centro, luzes em cima |
+| 15 | Primeiro, a boca abre bem, e a mandíbula estica. | mesmo perfil, mandíbula destacada em verde-água | a mandíbula desce e a pele do pescoço estica; seta acompanha | 1. ABRE | mais perto da boca |
+| 16 | Esse movimento empurra o sangue quente para fora da cabeça. | vasos da cabeça de perto | onda de aperto percorre os vasos; bolinhas laranja descem pelo pescoço | SANGUE QUENTE SAI | fluxo de cima para baixo |
+| 17 | Segundo, entra um monte de ar mais fresco. | boca aberta de frente, corrente de ar com fitas azuis | fitas azuis e floquinhos entram em espiral; peito infla | 2. AR FRESCO ENTRA | fitas vêm da base do quadro |
+| 18 | Esse ar esfria o sangue que vai para o cérebro. | vaso em corte ao lado da passagem de ar | bolinhas laranja passam perto do azul e mudam de cor antes de subir | - | tubo subindo pelo quadro |
+| 19 | Terceiro, a boca fecha, e chega sangue mais fresco lá em cima. | perfil inteiro de novo | mandíbula fecha, sopro sai; bolinhas claras banham o cérebro, que sorri | 3. FECHA | perfil no centro |
+| 20 | É tipo a ventoinha do computador, que liga quando ele esquenta. | computador aberto com o cérebro no lugar do processador | a ventoinha acelera, o vapor some, o termômetro desce um risco | VENTOINHA | gabinete em pé |
+| 21 | Em ratos, os cientistas mediram: a temperatura do cérebro subia um pouquinho, vinha o bocejo, e ela caía. | ratinho de desenho numa almofada, gráfico 3D como trilho atrás | bolinha sobe o trilho, o ratinho boceja no topo, a bolinha desce | SOBE, BOCEJA, CAI | gráfico em cima, ratinho embaixo; sem fios nem aparelhos no animal |
+| 22 | E tem uma pista na rua. | calçada ensolarada com cactos e pedestres bonecos | a câmera desliza junto dos pedestres; lupa salta na mão do personagem | UMA PISTA | rua em profundidade |
+| 23 | Numa cidade quente dos Estados Unidos, mais gente bocejou com vinte e dois graus do que com trinta e sete. | a mesma rua em duas metades, inverno ameno e verão | na metade amena vários bocejam em onda; na quente poucos bocejam; termômetros sobem | 22 °C x 37 °C | metades empilhadas, não lado a lado |
+| 24 | Faz sentido: ar muito quente não refresca ninguém. | personagem diante de um secador soprando ar laranja | cabelo voa para trás, sorvete na mão derrete | - | secador em cima, rosto embaixo |
+| 25 | Agora, uma surpresa: o tamanho do cérebro também conta. | fila de três cérebros, pequeno, médio e grande | cada um pula no lugar e cresce; o maior faz o chão tremer | TAMANHO CONTA | fila em diagonal |
+| 26 | Pesquisadores filmaram animais em zoológicos, e juntaram mais de mil e duzentos bocejos. | leão, girafa e coruja de desenho diante de câmera no tripé | cada bicho boceja na sua vez; o contador dispara | + DE 1.200 BOCEJOS | girafa usa a altura do quadro |
+| 27 | Em geral, quanto maior o cérebro da espécie, mais comprido o bocejo. | pista de corrida: cada bicho estica uma faixa colorida ao bocejar | faixas crescem; a do cérebro maior passa das outras | MAIOR CÉREBRO, BOCEJO MAIOR | faixas viram colunas em pé |
+| 28 | E por que ele aparece junto com o sono? | quarto de noite, personagem na cama com bocejo escapando | a lua sobe na janela; cobertor sobe e desce | E O SONO? | cama embaixo, janela em cima |
+| 29 | A gente boceja mais antes de dormir, e logo depois de acordar. | o mesmo quarto gira como disco: metade noite, metade manhã | o disco gira, a luz troca de azul para dourado, ele boceja nos dois lados | ANTES E DEPOIS | metades em cima e embaixo |
+| 30 | O bocejo seria uma tentativa de manter o cérebro alerta. | cérebro sonolento numa cadeira de controle | cabeceia, boceja, os olhos abrem e as luzes do painel acendem | ALERTA | painel em cima, cérebro embaixo |
+| 31 | Só falta o mais estranho: por que ele pega? | fileira de bonecos como dominós | um bocejo corre a fila de ponta a ponta e chega na câmera | POR QUE PEGA? | fila vem do fundo para a frente |
+| 32 | Em testes, mais ou menos metade das pessoas bocejou ao ver outra bocejar. | plateia de dez bonecos olhando uma tela com um bocejo | cinco bocejam e ficam verde-água; cinco ficam parados | METADE | tela em cima, plateia em cinco linhas de dois |
+| 33 | E segurar não ajuda: a vontade até aumenta. | personagem apertando a boca com as duas mãos | bochechas incham, medidor de vontade sobe até tremer, o bocejo escapa | VONTADE | rosto grande, medidor em pé ao lado |
+| 34 | Até cachorro pega: num estudo, vinte e um de vinte e nove bocejaram depois de ver uma pessoa. | cachorros de desenho sentados olhando o personagem | ele boceja; os cachorros bocejam em onda; placar conta | 21 DE 29 | cachorros em arquibancada |
+| 35 | Talvez isso ajude o grupo a agir junto. | bando de pássaros num fio ao amanhecer | um boceja, os outros também, e todos levantam voo juntos | TALVEZ | fio no meio, voo para o alto |
+| 36 | Talvez tenha a ver com sentir o que o outro sente. | dois personagens frente a frente com um fio de luz entre eles | a luz vai e volta, os rostos se imitam | TALVEZ | um acima do outro na diagonal |
+| 37 | A ciência ainda não bateu o martelo. | martelo de brinquedo parado no ar sobre a mesa | o martelo desce e freia antes de encostar, ponto de interrogação pula | AINDA EM ESTUDO | martelo no alto, mesa embaixo |
+| 38 | E tem outro mistério: o bebê já boceja dentro da barriga. | bebê de desenho flutuando em bolha rosada | ele gira devagar, abre um bocejo lento, a bolha balança | ANTES DE NASCER | bolha no centro |
+| 39 | Lá dentro, não tem ar nenhum para refrescar a cabeça. | a mesma bolha; fitas de ar azul do lado de fora | as fitas batem na bolha e desviam; o cérebro personagem coça a cabeça | SEM AR | cérebro embaixo, bolha em cima |
+| 40 | Então, bocejar não é falta de ar. | personagem diante das letras OXIGÊNIO caídas | ele passa por cima delas e o balão azul murcha | - | corpo inteiro |
+| 41 | Pode ser só o seu cérebro ligando a ventoinha. | cabeça do personagem abre como tampa, ventoinha dentro | a ventoinha gira, o cabelo cacheado balança, o cérebro suspira de alívio | VENTOINHA LIGADA | cabeça grande no centro |
+| 42 | E aí, já bocejou? | personagem encara a câmera; contador do começo volta | o contador vai de 0 a 1 e ele boceja | BOCEJOS: 1 | rosto grande |
+| 43 | Ah, tá! | tela final do canal | faísca explode, personagem abre os braços, marca entra | AH, TÁ! | marca em cima, personagem embaixo |

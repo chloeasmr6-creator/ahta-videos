@@ -1,0 +1,17 @@
+Você se perde num bairro novo, abre o mapa, e lá está você, na rua certa. Parece que alguém lá em cima está te vendo. Só que os satélites do GPS nem sabem que você existe. Então, quem descobriu onde você está? Como funciona isso?
+
+Lá no alto, cerca de trinta satélites do GPS dão voltas na Terra. Eles ficam a vinte mil quilômetros daqui, e cada um dá duas voltas por dia. De quase qualquer lugar do planeta, dá para captar pelo menos quatro. E todos repetem a mesma mensagem: eu estou aqui, e agora são tantas horas.
+
+O GPS do seu celular só escuta, como um radinho. O sinal desce, e nada sobe de volta. Quem faz a conta é o aparelho na sua mão.
+
+E a conta começa com o tempo. O sinal viaja na velocidade da luz: trezentos mil quilômetros por segundo. Mesmo assim, ele demora um pouquinho: menos de um décimo de segundo. O celular compara a hora da saída do sinal com a hora da chegada. Esse atraso vira distância. É como contar os segundos entre o relâmpago e o trovão.
+
+Sabendo a distância de um satélite, você está em algum ponto de uma bola gigante em volta dele. Com o segundo satélite, as duas bolas se cruzam, e sobra um círculo. Com o terceiro, sobram só dois pontos. Só um deles fica na Terra: é você. O quarto satélite ajuda a corrigir os erros da conta.
+
+E por que tanto cuidado com a hora? Porque um erro de um milésimo de segundo vira trezentos quilômetros no mapa. Por isso, cada satélite leva relógios atômicos, precisos até os bilionésimos de segundo.
+
+Agora, uma surpresa: lá em cima, o tempo passa diferente. Os satélites correm a catorze mil quilômetros por hora, e isso atrasa o relógio. Só que, longe da Terra, a gravidade é mais fraca, e isso adianta o relógio ainda mais. Em um dia, ele adianta trinta e oito milionésimos de segundo. Parece nada, né? Mas, sem correção, o erro cresceria uns dez quilômetros por dia. Por isso, o relógio já sai da Terra ajustado para bater um tiquinho mais devagar. É a teoria da relatividade, trabalhando no seu bolso.
+
+E o sinal chega fraquíssimo. O satélite transmite com no máximo cinquenta watts, menos que muita lâmpada antiga. Mesmo assim, o GPS consegue te achar com uns cinco metros de erro.
+
+Então, ninguém lá em cima está te vendo. Os satélites dizem a hora, e o seu celular faz a conta. No fundo, o GPS é um monte de relógio voando. Ah, tá!

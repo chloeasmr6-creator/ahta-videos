@@ -1,17 +1,23 @@
 # Feitos
-- De onde vem a energia da sua tomada?
-- O que acontece depois que você faz um Pix?
-- Por que dá sono depois do almoço? (semana de 28/12/2026)
-- Por que o avião não cai quando o motor para? (semana de 28/12/2026)
+- O que acontece depois que você faz um Pix? (27/12/2026, no ar)
+- Por que dá sono depois do almoço? (28/12/2026, refeito em 3D)
+- De onde vem a energia da sua tomada? (29/12/2026, refeito em 3D)
+- Por que o avião não cai quando o motor para? (30/12/2026, refeito em 3D)
 
-# Fila
-1. Quem decidiu que a semana tem 7 dias?
-2. Como o micro-ondas esquenta a comida sem fogo?
-3. Como o GPS sabe onde você está?
-4. Por que a gente boceja?
-5. Como o código de barras funciona?
-6. Por que o céu é azul e o pôr do sol é laranja?
-7. Como a geladeira faz frio?
-8. Por que o mar é salgado e o rio não?
-9. Por que o dedo enruga na água?
-10. Como o cinema engana o olho com fotos paradas?
+# Fila (nesta ordem; a tela final de cada vídeo anuncia o seguinte)
+O material de cada um já está em estudio/pautas_prontas/<pasta>/: roteiro.py, texto_voz.txt, fontes.md, e quase todos com cenas.md (storyboard) e short.md. Conferir o roteiro antes de gravar a voz.
+1. Quem decidiu que a semana tem 7 dias? (31/12) - pasta semana; falta voz e cenas 3D
+2. Como o micro-ondas esquenta a comida sem fogo? (1/1) - pasta microondas; voz pronta e cenas 3D prontas em estudio/3d/microondas; falta só som.py, render e capa. O short.json dele ainda é curto: refazer com 60 a 80 s, completo
+3. Como o GPS sabe onde você está? (2/1) - pasta gps
+4. Por que a gente boceja? - pasta bocejo
+5. Como o código de barras funciona? - pasta codigobarras
+6. Por que o céu é azul e o pôr do sol é laranja? - pasta ceu
+7. Como a geladeira faz frio? - pasta geladeira
+8. Por que o mar é salgado e o rio não? - pasta mar
+9. Por que o dedo enruga na água? - pasta dedo
+10. Como o cinema engana o olho com fotos paradas? - pasta cinema (nunca piscar a tela inteira)
+11. Como o Wi-Fi atravessa a parede? - pasta wifi
+12. Por que a gente arrepia? - pasta arrepio
+
+# Short (pedido do dono em 27/12/2026)
+Todo Short é COMPLETO: 60 a 80 segundos, com começo, explicação inteira e conclusão, para funcionar sozinho também no Instagram. Nada de "veja no canal" dentro do vídeo. Vários trechos do vídeo longo em short.json. Entregar ao dono o arquivo em 1080x1920.

@@ -1,0 +1,19 @@
+O roteador está na sala, e você está no quarto, com a porta fechada. A luz da sala não chega até aí, mas o vídeo no celular continua rodando. A mesma parede que segura a luz deixa passar o Wi-Fi. Como funciona isso?
+
+Primeira surpresa: o Wi-Fi e a luz são parentes. Os dois são ondas do mesmo tipo, só que de tamanhos diferentes. Uma onda de Wi-Fi pode ter uns doze centímetros, quase uma caneta. A da luz não chega a um milésimo de milímetro.
+
+Só que o tamanho não explica tudo. O que manda é o encontro da onda com o material. A parede é feita de átomos, e neles existem elétrons. A luz chega em pacotinhos de energia. E eles têm força para fazer os elétrons da parede pularem de nível. Nesse pulo, a luz é engolida, e não chega do outro lado.
+
+Já o pacotinho do Wi-Fi é mais de cinquenta mil vezes mais fraco. Ele não consegue fazer esses elétrons pularem. Então, boa parte da onda segue viagem.
+
+Mas atravessar tem um preço. A cada parede, o sinal sai mais fraco. Num teste com ondas parecidas, uma tábua de um centímetro deixou passar cerca de metade. Já uma placa de concreto de quatro centímetros deixou passar menos de cinco por cento. Por isso o vídeo trava lá no quarto do fundo.
+
+E tem coisa pior que concreto. No metal, a onda empurra os elétrons soltos, e quase nada passa. A água também atrapalha. Sim, até o aquário pode roubar o seu sinal.
+
+Agora, outra surpresa: a onda também bate nas coisas e volta, como um eco. Esse eco era um problemão para criar redes rápidas sem fio. Na Austrália, cientistas usaram o que sabiam de ondas de rádio do espaço, e muita matemática, para limpar o sinal. E tem quem use o eco a favor. Nos Estados Unidos, pesquisadores usaram ondas de Wi-Fi para perceber pessoas andando atrás de uma parede. Não sai uma foto, só o movimento.
+
+E por que o roteador pode ter duas redes? A de dois ponto quatro costuma chegar mais longe. A de cinco costuma ser mais rápida, só que cobre menos.
+
+Quer dar uma força para o sinal? Deixe o roteador no meio da casa, fora do chão, longe de metal e de aquário.
+
+Então, o Wi-Fi não fura a parede. Para a luz, a parede é um muro. Para o Wi-Fi, é uma janela meio embaçada. Ah, tá!

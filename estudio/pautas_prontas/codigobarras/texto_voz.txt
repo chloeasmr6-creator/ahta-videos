@@ -1,0 +1,17 @@
+Você passa o pacote de arroz no caixa, e bipe! Na mesma hora, aparecem o nome e o preço. Só que ali só tem uns risquinhos. E o preço nem está escrito neles. Como funciona isso?
+
+Tudo começa com a luz. Em muitos caixas, um espelho que se mexe faz um raio laser varrer as listras. O branco devolve muita luz. O preto engole quase tudo. Um sensor sente esse claro e escuro, e transforma em sinal elétrico. Ou seja: o leitor também lê os espaços em branco.
+
+Mas como um risco vira número? Imagine o código cortado em noventa e cinco fatias, todas da mesma largura. Cada fatia é preta ou branca. E cada número desenhado ocupa sete fatias. Um dos desenhos do sete é assim: uma preta, três brancas, uma preta, duas brancas. Quando fatias pretas ficam juntas, a gente vê uma barra grossa.
+
+Agora, conte os números embaixo das barras. No código mais comum, são treze. Só que nas barras tem apenas doze desenhados. O primeiro está escondido! Ele aparece no jeito de desenhar os seis números da esquerda.
+
+E se o pacote passar de cabeça para baixo? Sem problema. A metade esquerda e a direita seguem padrões diferentes. Assim, o computador percebe de que lado começou.
+
+E se ele ler um número errado? É para isso que serve o último número: ele é um fiscal. O computador faz uma conta com os outros doze, e o resultado tem que bater com ele. Se um único número estiver trocado, a conta não fecha.
+
+E o preço, cadê? Nos produtos que já vêm embalados de fábrica, o código funciona como um nome em números. O computador da loja procura esse nome numa lista, e encontra o produto e o preço. E tem mais uma pegadinha. Os primeiros números não garantem o país onde o produto foi feito. Em geral, eles mostram em qual entidade a empresa se registrou.
+
+E essa ideia nasceu na praia! Em mil novecentos e quarenta e nove, um inventor pensava no código Morse, feito de pontos e traços. Ele puxou os dedos pela areia, e viu linhas finas e grossas. A estreia no supermercado só veio em mil novecentos e setenta e quatro, com um pacote de chiclete.
+
+Então, o risquinho não guarda o preço. Ele guarda um número, escrito em preto e branco. A luz lê, o computador procura, e a loja responde. Ah, tá!
