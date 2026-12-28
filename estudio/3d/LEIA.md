@@ -8,3 +8,9 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - `python3 som.py <projeto> <video ou áudio com narração e música>`: acrescenta sons de ambiente (escrever os do tema novo dentro de som.py) e gera mix.wav. `python3 monta.py <projeto> saida.mp4 [-v]`: junta tudo, abaixo de 95 MB.
 - `capa.py` e capa/cenas.js: capas em 3D.
 - Nada de Math.random nem estado que dependa do quadro anterior: cada cena pode ser gerada por um trabalhador diferente.
+
+# Trabalho em equipe (pedido do dono em 27/12/2026: todos no MESMO vídeo, para sair mais rápido)
+- Depois da voz e do palavras.json, dividir as frases em 4 a 6 partes e criar um agente para cada parte. Cada um escreve só `<projeto>/partes/N.js` (as cenas do seu trecho, com as mesmas cores, personagem e tempos) e confere as fotos do seu trecho numa cópia própria do foto.py com outra porta. No fim, juntar as partes em ordem em `cenas.js` e olhar a folha inteira para o vídeo parecer um só.
+- Ao mesmo tempo, outro agente faz capa, descrição e textos do Short, e outro faz os sons (som.py).
+- Render: dois trabalhadores por máquina de 2 núcleos (`nproc`). Mais que isso não acelera. Enquanto a máquina renderiza, não rodar fotos.
+- Letreiros na vertical já são puxados para dentro do quadro pelo kit3d.js. Conferir mesmo assim com `fotov.py <projeto> -v t1 t2 ...`.
