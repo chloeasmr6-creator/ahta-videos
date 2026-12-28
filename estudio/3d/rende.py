@@ -73,6 +73,7 @@ def enc(o,W,H): return subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f',
 if __name__=='__main__':
     pj,tr=sys.argv[1],int(sys.argv[2]);v=0;fx=None;tit=None
     so=[int(x) for x in sys.argv[sys.argv.index('--so')+1].split('-')] if '--so' in sys.argv else None  # --so 0-11: só estas cenas
+    fat=[int(x) for x in sys.argv[sys.argv.index('--fatia')+1].split('/')] if '--fatia' in sys.argv else None  # --fatia 3/16: cenas i%16==3 (várias máquinas)
     if '-v' in sys.argv: v=1;cf=json.load(open(pj+'/short.json'));fx=cf['trechos'];tit=cf['titulo'].split('|')
     d=f"{pj}/seg{'v' if v else ''}";os.makedirs(d,exist_ok=True)
     with sync_playwright() as p:
@@ -83,6 +84,7 @@ if __name__=='__main__':
             else:T.append((a,b))
         for i,(a,b) in enumerate(T):
             if so and not so[0]<=i<=so[1]:continue
+            if fat and i%fat[1]!=fat[0]:continue
             o=f'{d}/{i:02d}.mp4'
             if os.path.exists(o):continue
             try:os.close(os.open(f'{d}/{i:02d}.trava',os.O_CREAT|os.O_EXCL))

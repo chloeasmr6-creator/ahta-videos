@@ -1,0 +1,57 @@
+# Gera as cenas de um vídeo em várias máquinas ao mesmo tempo.
+# Para pedir: mudar render/pedido.txt (1 linha: nome da pasta em estudio/3d) e enviar para a main.
+# Resultado: branch "prontos", pasta <projeto>/seg (deitado) e <projeto>/segv (Short), sem som.
+name: render
+on:
+  push:
+    branches: [main]
+    paths: [render/pedido.txt]
+permissions:
+  contents: read
+concurrency: render
+jobs:
+  cenas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "estudio/3d\nrender", persist-credentials: false}
+      - name: Preparar
+        run: |
+          pip install --quiet playwright==1.63.0 opencv-python-headless numpy pillow
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Gerar
+        working-directory: estudio/3d
+        env: {N: "${{ matrix.n }}"}
+        run: |
+          P=$(head -1 ../../render/pedido.txt | tr -cd 'a-z0-9_')
+          test -f "$P/cenas.js"
+          nproc
+          for M in "" "-v"; do
+            for k in $(seq 0 $(( $(nproc) - 1 ))); do python3 rende.py "$P" $k --fatia $N/16 $M & done
+            wait
+          done
+          mkdir -p ../../saida/$P/seg ../../saida/$P/segv
+          cp $P/seg/[0-9]*.mp4 ../../saida/$P/seg/ || true
+          cp $P/segv/[0-9]*.mp4 ../../saida/$P/segv/ || true
+      - uses: actions/upload-artifact@v4
+        with: {name: "p-${{ matrix.n }}", path: saida, retention-days: 1}
+  juntar:
+    needs: cenas
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: render}
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/prontos, pattern: "p-*", merge-multiple: true}
+      - run: |
+          git checkout --orphan prontos && git rm -rfq --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/prontos/. . && date -u > quando.txt
+          git config --local core.sparseCheckout false
+          git add -A && git -c user.name=render -c user.email=noreply@github.com commit -qm "Cenas prontas" && git push -f origin prontos
