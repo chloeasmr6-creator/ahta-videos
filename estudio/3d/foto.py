@@ -2,7 +2,7 @@
 import sys,time,base64,http.server,threading
 from playwright.sync_api import sync_playwright
 import cv2,numpy as np
-def abre(p,proj,w,v=0,porta=8301):
+def abre(p,proj,w,v=0,porta=int(__import__('os').environ.get('PORTA',8301))):
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--no-sandbox']); g=b.new_page()
     g.on('pageerror',lambda e:print('ERRO',e,flush=True)); g.on('console',lambda m:print(m.type,m.text[:300],flush=True) if m.type=='error' and '404' not in m.text else None)
     class Q(http.server.SimpleHTTPRequestHandler):

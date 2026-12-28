@@ -27,6 +27,28 @@ if pj=='aviao':
     motor(0,7.2,.12,4.4);vento(5,13.7,.10);vento(13.8,14.2,.01);motor(19.4,21.9,.10);vento(21.9,30.7,.09);vento(30.8,36.1,.05);vento(36.3,42.3,.07);vento(42.4,49.5,.09);vento(49.6,53.2,.045);motor(56.3,65.8,.035);motor(65.9,81,.08,78);vento(78,93.9,.09);impacto(95,.5);vento(94,99.5,.10);impacto(108.9,.3,110);vento(104,115.4,.10);motor(115.4,124.4,.08);impacto(125.6,.5);vento(127.4,133.8,.08);vento(137.3,147.7,.08);motor(139.9,144,.07)
 if pj=='microondas':
     zum(2.6,11.7,120,.05);zum(23.9,38.2,110,.04);zum(48.9,60,140,.03);agua(41.9,44,.05);zum(80.8,89,120,.045);agua(94.3,104.6,.03);vento(108.9,117,.03);zum(120.2,127.9,95,.05);faisca(128.6,130.6,.12);impacto(131.2,.4);agua(144.6,147.6,.05);agua(147.6,150.6,.13);zum(151.1,157,120,.035)
+if pj=='semana':
+    b*=1.24 # base saiu a -15.9 LUFS; +1.9 dB chega perto de -14 com pico abaixo de -1.5 dB
+    def grilos(a,z,v=.02):
+        t=np.arange(D(a,z))/sr;poe(a,z,np.sin(2*np.pi*4300*t)*np.clip(np.sin(2*np.pi*17*t),0,1)*((t%1.15)<.42),v)
+    def gente(a,z,v=.05): # murmúrio de feira ou praça: três vozes de ruído que sobem e descem
+        n=D(a,z);t=np.arange(n)/sr;poe(a,z,sum(banda(n,x,y)*(.55+.45*np.sin(t*w+f)) for x,y,w,f in((220,700,7.1,0),(500,1500,9.7,2),(900,2600,5.3,4)))*.5,v)
+    def maquina(a,z,v=.07,p=.62): # batida de fábrica
+        zum(a,z,70,v*.35)
+        for k in np.arange(a+.15,z-.35,p):impacto(k,v,85)
+    def palmas(a,z,v=.12):
+        n=D(a,z);y=np.zeros(n);q=np.exp(-np.arange(1200)/170)
+        for k in rg.integers(0,n-1300,int((z-a)*55)):y[k:k+1200]+=rg.standard_normal(1200)*q*rg.uniform(.3,1)
+        poe(a,z,np.convolve(y/np.abs(y).max(),[.5,.5],'same'),v,.15,.5)
+    grilos(0,2.95,.022);vento(0,2.9,.02);impacto(4.7,.38,60);vento(5.5,10.7,.04);vento(10.7,14.8,.025);gente(14.9,18.2,.04)
+    vento(20.1,26.6,.025);agua(26.6,29.1,.035);agua(29.1,32.3,.04);grilos(29.3,36.2,.012)
+    for k in(33.15,34.2,34.75,35.3):impacto(k,.07,150)
+    impacto(37.9,.13,120);grilos(42.9,49.7,.018);vento(45.2,49.7,.045);vento(49.7,55.4,.035);impacto(56.8,.2,90)
+    gente(57.9,62.5,.085);gente(72,77.6,.05);vento(71.95,77.7,.025);vento(91.5,98,.045);gente(104.3,105,.06);palmas(104.35,105.1,.07);vento(105,106,.03)
+    gente(109.8,111.4,.05);palmas(111.5,113,.15);faisca(111.5,111.9,.04);maquina(113.1,115.4,.07,.75);gente(115.5,120.1,.06);vento(120.2,124.4,.05)
+    maquina(124.5,134.3,.065);vento(134.4,137.8,.025);impacto(139.5,.18,100);palmas(142.6,143.8,.12)
+    for k in(141.9,142.2,142.5):impacto(k,.14,100)
+    vento(148.5,151.6,.03);gente(151.6,156.3,.045);palmas(156.9,158.4,.07)
 import scipy.signal as ss
 m=b.mean(1);env=np.sqrt(np.convolve(m[::48]**2,np.ones(300)/300,'same'));du=np.interp(np.arange(N)/48,np.arange(len(env)),1-.45*np.clip(env/.09,0,1));o*=du
 y=b+o[:,None];y=np.tanh(y*1.0/.97)*.97 if np.abs(y).max()>.97 else y
