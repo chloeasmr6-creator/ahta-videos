@@ -1,0 +1,87 @@
+0.82 2.09 Você aperta o interruptor,
+2.38 3.34 e a luz acende.
+4.0 5.3 Parece que a energia já estava ali,
+5.57 6.96 guardada na parede, esperando.
+7.83 8.31 Não estava.
+9.15 10.58 Ela acabou de ser produzida,
+11.05 11.95 talvez a 1.000 quilômetros
+11.97 12.73 da sua casa.
+13.83 14.8 Vamos fazer esse caminho inteiro,
+15.34 17.22 da usina até a sua tomada.
+18.39 18.8 No Brasil,
+19.07 20.55 a maior fonte de eletricidade
+20.57 21.7 ainda é a água dos rios.
+22.17 23.54 A barragem segura o rio
+23.85 24.74 e cria um desnível.
+25.45 26.32 Quanto maior a queda,
+26.7 27.6 maior a pressão da água.
+28.46 29.75 Ela desce por um tubo enorme
+29.77 31.28 e empurra as pás de uma turbina.
+32.25 33.37 A turbina gira um eixo.
+33.87 34.9 E na ponta do eixo
+34.92 35.86 há um ímã gigante,
+36.16 37.51 cercado por bobinas de cobre.
+38.33 39.85 Quando o ímã gira perto do cobre,
+39.95 41.14 a corrente elétrica aparece.
+41.72 43.35 É isso que chamamos de gerador.
+44.04 45.2 A energia sai dali
+45.22 46.74 com 13.800 volts.
+47.76 48.4 Parece muito,
+48.6 50.03 mas para viajar longe é pouco.
+50.97 52.7 Todo fio esquenta quando a corrente passa.
+53.16 55.03 E esse calor é energia jogada fora.
+55.55 57.03 A saída é aumentar a tensão.
+57.86 58.9 Com 10 vezes mais tensão,
+59.29 60.4 a mesma potência precisa
+60.42 61.96 de 10 vezes menos corrente.
+62.49 64.34 E a perda no fio não cai só 10 vezes:
+64.72 65.8 ela cai 100 vezes.
+66.52 68.69 Quem aumenta a tensão é o transformador.
+69.21 71.51 São duas bobinas enroladas no mesmo núcleo de ferro.
+72.22 72.94 Elas nem se encostam.
+73.64 74.75 A corrente na primeira
+74.77 75.98 cria um campo magnético que vai e volta,
+76.65 78.33 e esse campo empurra a corrente na segunda.
+79.04 80.14 Mais voltas de fio do outro lado,
+80.66 81.55 mais tensão na saída.
+82.65 83.15 Agora sim,
+83.59 84.69 a energia pega a estrada.
+85.34 86.57 Até 500 mil volts,
+87.01 87.25 ou mais.
+87.99 89.3 É quase 4.000 vezes
+89.32 91.23 a tensão de uma tomada de 127.
+92.1 93.52 Por isso as torres são tão altas,
+93.92 96.22 e os cabos ficam pendurados em isoladores compridos.
+97.22 98.9 O Brasil tem mais de 190 mil
+98.92 100.17 quilômetros dessas linhas.
+100.76 102.59 Dá para dar quase 5 voltas na Terra.
+103.6 104.9 Só que ninguém pode ligar
+104.92 106.4 uma geladeira em 500 mil volts.
+107.09 108.6 Perto da cidade, as subestações
+108.62 109.63 fazem o caminho contrário.
+110.43 111.66 Baixam a tensão em etapas:
+112.37 113.23 138 mil,
+113.88 115.51 depois 13.800,
+115.99 117.33 que é o que corre no alto dos postes.
+118.33 119.7 Sabe aquele cilindro cinza
+119.72 121.18 pendurado no poste da sua rua?
+122.33 123.68 É o último transformador da viagem.
+123.9 125.73 Ele entrega 127
+125.99 126.77 ou 220 volts,
+127.02 128.2 dependendo da cidade.
+128.78 129.04 Dali,
+129.5 130.66 o fio passa pelo medidor,
+131.03 132.65 pelo quadro de disjuntores,
+132.88 133.71 e chega à sua tomada.
+134.77 136.9 E aqui vem a parte mais estranha.
+137.13 138.72 A rede quase não guarda energia.
+139.26 141.1 O que o país consome precisa ser
+141.12 143.19 produzido praticamente no mesmo instante.
+143.51 145.32 Quando milhões de pessoas ligam o chuveiro,
+145.64 146.6 em algum lugar uma turbina
+146.62 148.27 precisa fazer mais força.
+148.65 148.85 Então,
+149.36 151.15 da próxima vez que você acender a luz,
+151.55 151.85 lembre:
+152.47 153.12 lá longe,
+153.47 155.05 um rio acabou de trabalhar para você.
