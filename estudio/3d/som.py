@@ -25,6 +25,8 @@ if pj=='sono':
     for k in(130.2,131.7,133.3):agua(k-.4,k+.5,.13)
 if pj=='aviao':
     motor(0,7.2,.12,4.4);vento(5,13.7,.10);vento(13.8,14.2,.01);motor(19.4,21.9,.10);vento(21.9,30.7,.09);vento(30.8,36.1,.05);vento(36.3,42.3,.07);vento(42.4,49.5,.09);vento(49.6,53.2,.045);motor(56.3,65.8,.035);motor(65.9,81,.08,78);vento(78,93.9,.09);impacto(95,.5);vento(94,99.5,.10);impacto(108.9,.3,110);vento(104,115.4,.10);motor(115.4,124.4,.08);impacto(125.6,.5);vento(127.4,133.8,.08);vento(137.3,147.7,.08);motor(139.9,144,.07)
+if pj=='microondas':
+    zum(2.6,11.7,120,.05);zum(23.9,38.2,110,.04);zum(48.9,60,140,.03);agua(41.9,44,.05);zum(80.8,89,120,.045);agua(94.3,104.6,.03);vento(108.9,117,.03);zum(120.2,127.9,95,.05);faisca(128.6,130.6,.12);impacto(131.2,.4);agua(144.6,147.6,.05);agua(147.6,150.6,.13);zum(151.1,157,120,.035)
 import scipy.signal as ss
 m=b.mean(1);env=np.sqrt(np.convolve(m[::48]**2,np.ones(300)/300,'same'));du=np.interp(np.arange(N)/48,np.arange(len(env)),1-.45*np.clip(env/.09,0,1));o*=du
 y=b+o[:,None];y=np.tanh(y*1.0/.97)*.97 if np.abs(y).max()>.97 else y

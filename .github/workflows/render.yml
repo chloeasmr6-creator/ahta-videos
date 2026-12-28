@@ -46,12 +46,13 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-        with: {sparse-checkout: render}
       - uses: actions/download-artifact@v4
-        with: {path: /tmp/prontos, pattern: "p-*", merge-multiple: true}
-      - run: |
-          git checkout --orphan prontos && git rm -rfq --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
-          cp -r /tmp/prontos/. . && date -u > quando.txt
-          git config --local core.sparseCheckout false
-          git add -A && git -c user.name=render -c user.email=noreply@github.com commit -qm "Cenas prontas" && git push -f origin prontos
+        with: {path: prontos, pattern: "p-*", merge-multiple: true}
+      - name: Enviar para o branch prontos
+        working-directory: prontos
+        env: {TK: "${{ github.token }}"}
+        run: |
+          date -u > quando.txt
+          git init -q -b prontos && git add -A
+          git -c user.name=render -c user.email=noreply@github.com commit -qm "Cenas prontas"
+          git push -q -f "https://x-access-token:$TK@github.com/$GITHUB_REPOSITORY" prontos
