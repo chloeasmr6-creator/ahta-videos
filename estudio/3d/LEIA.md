@@ -23,3 +23,9 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - Se passar de 45 minutos ou falhar, gerar aqui com rende.py. Se só o último passo falhar, escrever o número da geração em `render/juntar.txt` e enviar.
 - `rende.py <projeto> <k> --fatia 3/16` gera só as cenas daquela parte.
 - `capa1.py <projeto de 1 cena> saida.jpg "TEXTO;tamanho;cor;x;y"`: capa de um vídeo (modelo: capam/cenas.js).
+
+# O que ajudou no vídeo da semana (28/12/2026)
+- `confere.py <projeto> saida.jpg [-v] t1 t2 ...`: folha COM legenda, letreiros e título, como no vídeo pronto (o foto.py não mostra isso). Sem tempos, fotografa todas as cenas em dois momentos. Usar sempre antes de gerar.
+- `sobe(S,h,v)` (em semana/partes/0.js): sobe a imagem quando algo fica atrás da legenda.
+- Modelo de divisão da equipe: semana/equipe.md (regras + quadro de tempos + fala com o segundo de cada palavra) e semana/partes/0.js (peças comuns feitas antes de dividir). Quatro agentes fizeram 46 cenas em uns 13 minutos.
+- `vz` MAIOR deixa a câmera mais aberta na vertical. Cada agente usa sua própria pasta temporária.

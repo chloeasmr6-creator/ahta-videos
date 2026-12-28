@@ -27,5 +27,6 @@ Leia antes de escolher o tema e escrever o roteiro. Atualize depois de cada aná
 
 ## Diário (mais novo em cima)
 Formato: data | o que os números mostram | confiança (pista ou firme) | o que muda no próximo | resultado depois
+- 28/12/2026, 5h50 | leitura pública: Short do Pix 57 visualizações (eram 22), longo 4 (eram 2) e 1 curtida, sem comentários; Metricool ainda sem dados por vídeo | pista | formato igual; capa da semana conferida em 320x180, sem nada cortado e com o canto do tempo livre | o efeito da capa só dá para ver com foto do Studio
 - 27/12/2026, 18h11 (foto do YouTube Studio enviada pelo dono) | Short do Pix 22 visualizações, longo 2, tempo 0,0 h nos dois; a leitura pública mostrava 3 e 0 | pista | conferir capa em tamanho de celular: nada cortado na borda, nada tapando texto, o canto de baixo à direita livre por causa do tempo do vídeo | -
 - 27/12/2026 | canal começou hoje, 3 inscritos; às 17h50 o Short do Pix tinha 3 visualizações e o longo do Pix, 0 | sem conclusão | nada muda ainda | -

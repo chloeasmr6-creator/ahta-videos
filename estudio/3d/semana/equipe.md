@@ -13,7 +13,7 @@ Trabalhar em /home/claude/ahta-videos/estudio/3d. Cada agente escreve SÓ `seman
 - Cada cena com cor de fundo e composição próprias. Misturar cenários (amb dia/manha/tarde/noite) e estúdio (est). Mostrar a ideia em ação, nunca só texto. Encher bem o quadro; nada pequeno no meio do vazio.
 - Protagonista: gente() (camisa verde-água, cachos). Aparece em boa parte das cenas, com expressão mudando.
 - Legenda fica em y 890-985 de 1080 (faixa de baixo): nada importante ali. hud fica em y≈140. Letreiros curtos, poucos, em português certo, legíveis no celular (placa altura ≥ .42 com a câmera a ~8).
-- O mesmo vídeo vira Short vertical: o assunto principal perto do centro (x entre -2.6 e 2.6 quando a câmera está a ~8); S.cam aceita {vz:.5 a 1} (menor = mais aberto na vertical) e S.kv(k) para câmera própria na vertical. Conferir na vertical os trechos do Short: 0-5.5, 10.7-14.85, 18.25-29.1, 45.2-57.9, 77.7-85.1, 88.35-113.05, 146.4-158.2.
+- O mesmo vídeo vira Short vertical: o assunto principal perto do centro (x entre -2.6 e 2.6 quando a câmera está a ~8); S.cam aceita {vz:.5 a 1} (maior = mais aberto na vertical) e S.kv(k) para câmera própria na vertical. Conferir na vertical os trechos do Short: 0-5.5, 10.7-14.85, 18.25-29.1, 45.2-57.9, 77.7-85.1, 88.35-113.05, 146.4-158.2.
 - Rosto nunca tampado, letreiro nunca cortado, cena nunca escura demais, nada atravessando nada. Sem piscar a tela.
 - Desempenho: máquina sem placa de vídeo. Usar InstancedMesh para muitas cópias; no máximo 2 PointLight e uns 250 objetos por cena.
 - Religião e história com respeito e neutralidade. Nenhum símbolo político. Nenhuma pessoa real retratada.
