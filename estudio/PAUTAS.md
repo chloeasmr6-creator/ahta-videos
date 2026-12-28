@@ -7,7 +7,7 @@
 # Fila (nesta ordem; a tela final de cada vídeo anuncia o seguinte)
 O material de cada um já está em estudio/pautas_prontas/<pasta>/: roteiro.py, texto_voz.txt, fontes.md, e quase todos com cenas.md (storyboard) e short.md. Conferir o roteiro antes de gravar a voz.
 1. Quem decidiu que a semana tem 7 dias? (31/12) - pasta semana; falta voz e cenas 3D
-2. Como o micro-ondas esquenta a comida sem fogo? (1/1) - pasta microondas; voz pronta e cenas 3D prontas em estudio/3d/microondas; falta só som.py, render e capa. O short.json dele ainda é curto: refazer com 60 a 80 s, completo
+2. Como o micro-ondas esquenta a comida sem fogo? (1/1) - PRONTO, já em rascunho no Metricool; não refazer
 3. Como o GPS sabe onde você está? (2/1) - pasta gps
 4. Por que a gente boceja? - pasta bocejo
 5. Como o código de barras funciona? - pasta codigobarras

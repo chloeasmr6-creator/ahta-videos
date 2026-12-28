@@ -14,3 +14,12 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - Ao mesmo tempo, outro agente faz capa, descrição e textos do Short, e outro faz os sons (som.py).
 - Render: dois trabalhadores por máquina de 2 núcleos (`nproc`). Mais que isso não acelera. Enquanto a máquina renderiza, não rodar fotos.
 - Letreiros na vertical já são puxados para dentro do quadro pelo kit3d.js. Conferir mesmo assim com `fotov.py <projeto> -v t1 t2 ...`.
+
+# Gerar em 16 partes, em várias máquinas do GitHub (autorizado pelo dono em 27/12/2026; PREFERIR este caminho)
+1. Conferir as fotos e o short.json; enviar cenas.js, palavras.json e short.json para a main.
+2. Escrever o nome da pasta em `render/pedido.txt` e enviar para a main (commit novo). Se o conteúdo já for igual, acrescentar uma segunda linha com a data. Isso liga `.github/workflows/render.yml`: gera o vídeo longo E o Short.
+3. Fazer `git ls-remote origin prontos` a cada 15 s até o commit do branch mudar (guardar o de antes). O primeiro teste levou 25 minutos para longo + Short, porque o GitHub liberou poucas máquinas por vez. Enquanto isso: som.py, capa1.py, textos.
+4. `git fetch --depth 1 origin prontos` e `git archive FETCH_HEAD | tar x -C <pasta>`: trocar `<projeto>/seg` e `<projeto>/segv` pelos de lá. Conferir o número de cenas e rodar monta.py (longo e `-v`).
+- Se passar de 45 minutos ou falhar, gerar aqui com rende.py. Se só o último passo falhar, escrever o número da geração em `render/juntar.txt` e enviar.
+- `rende.py <projeto> <k> --fatia 3/16` gera só as cenas daquela parte.
+- `capa1.py <projeto de 1 cena> saida.jpg "TEXTO;tamanho;cor;x;y"`: capa de um vídeo (modelo: capam/cenas.js).
