@@ -17,6 +17,12 @@ Leia antes de escolher o tema e escrever o roteiro. Atualize depois de cada aná
 - Com menos de 100 visualizações no vídeo, é só pista, nunca conclusão.
 - O Metricool não mostra o clique na capa nem o segundo em que a pessoa sai. Isso só existe no YouTube Studio: se o dono mandar uma foto da tela, use.
 
+## Atenção no começo (olhar todo dia)
+- Instagram: Zernio analytics_get_analytics traz reelsSkipRate (de cada 100, quantos pularam no começo) e igReelsAvgWatchTime (ms). Parte assistida = tempo médio / videoDurationSeconds.
+- YouTube: Zernio call_tool analytics_get_you_tube_video_retention mostra em que ponto as pessoas saem. Demora 2 a 3 dias e pode vir vazio com pouca visualização.
+- Ponto de partida, Reel do sono (28/12/2026, 1.590 visualizações): 36 de cada 100 pularam; 26,1 s de 76 s assistidos (34%). Meta: pular menos e assistir mais que isso.
+- A mudança do começo entra no vídeo do GPS (2/1/2027). Comparar com o sono e com os vídeos de 29/12 a 1/1, que ainda têm o começo antigo.
+
 ## O que mudar conforme o sinal
 - Pouca parte assistida: começo mais direto, menos introdução, vídeo mais curto, troca de cena mais rápida.
 - Boa parte assistida e pouca visualização: trocar título e capa, manter o formato.
@@ -27,6 +33,7 @@ Leia antes de escolher o tema e escrever o roteiro. Atualize depois de cada aná
 
 ## Diário (mais novo em cima)
 Formato: data | o que os números mostram | confiança (pista ou firme) | o que muda no próximo | resultado depois
+- 28/12/2026, 23h20 | Reel do sono: 36% pularam no começo, 34% assistido | pista | GPS abre direto na surpresa, com o quadro 1 em movimento; o resto do formato fica igual | conferir 3 dias depois de 2/1
 - 28/12/2026, 5h50 | leitura pública: Short do Pix 57 visualizações (eram 22), longo 4 (eram 2) e 1 curtida, sem comentários; Metricool ainda sem dados por vídeo | pista | formato igual; capa da semana conferida em 320x180, sem nada cortado e com o canto do tempo livre | o efeito da capa só dá para ver com foto do Studio
 - 27/12/2026, 18h11 (foto do YouTube Studio enviada pelo dono) | Short do Pix 22 visualizações, longo 2, tempo 0,0 h nos dois; a leitura pública mostrava 3 e 0 | pista | conferir capa em tamanho de celular: nada cortado na borda, nada tapando texto, o canto de baixo à direita livre por causa do tempo do vídeo | -
 - 27/12/2026 | canal começou hoje, 3 inscritos; às 17h50 o Short do Pix tinha 3 visualizações e o longo do Pix, 0 | sem conclusão | nada muda ainda | -

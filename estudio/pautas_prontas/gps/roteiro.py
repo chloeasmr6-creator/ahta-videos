@@ -1,7 +1,7 @@
-R=[l.split('|') for l in """inicio|Você se perde num bairro novo, abre o mapa, e lá está você, na rua certa.
-inicio|Parece que alguém lá em cima está te vendo.
-inicio|Só que os satélites do GPS nem sabem que você existe.
-inicio|Então, quem descobriu onde você está?
+R=[l.split('|') for l in """inicio|Nenhum satélite do GPS sabe onde você está.
+inicio|Eles nem sabem que você existe!
+inicio|E mesmo assim, o mapa acerta a sua rua.
+inicio|O segredo é um relógio, num lugar onde o tempo corre mais rápido.
 inicio|Como funciona isso?
 ceu|Lá no alto, cerca de trinta satélites do GPS dão voltas na Terra.
 ceu|Eles ficam a vinte mil quilômetros daqui, e cada um dá duas voltas por dia.

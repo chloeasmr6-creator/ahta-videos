@@ -7,11 +7,11 @@ Celular, mapa e satélites genéricos, sem logotipo. Distâncias fora de escala.
 
 | nº | Frase | Em 3D | O que se move | Letreiro |
 |---|---|---|---|---|
-| 0 | Você se perde num bairro novo, abre o mapa, e lá está você, na rua certa. | Rua de bairro, personagem perdido na esquina com o celular; depois a tela do mapa | Ele gira a cabeça, a câmera desce até a tela e o pontinho pulsa |  |
-| 1 | Parece que alguém lá em cima está te vendo. | Câmera do espaço olhando a rua por cima, satélite com cara curiosa | O satélite se inclina e aperta os olhos | TEM ALGUÉM VENDO? |
-| 2 | Só que os satélites do GPS nem sabem que você existe. | O mesmo satélite, distraído, de costas para a rua | Ele dá de ombros e segue a órbita | NEM SABE! |
-| 3 | Então, quem descobriu onde você está? | Personagem com a mão no queixo, ponto de interrogação sobre a rua | A interrogação gira, a câmera sobe | QUEM DESCOBRIU? |
-| 4 | Como funciona isso? | A Terra inteira, com a faísca do canal | Zoom rápido da rua até o espaço | COMO FUNCIONA ISSO? |
+| 0 | Nenhum satélite do GPS sabe onde você está. | Já começa em movimento: a câmera despenca do espaço, passa rente a um satélite de olhos vendados e para no personagem, na rua | Queda rápida; o satélite vira a cabeça para o lado errado; o personagem acena e ninguém vê | NÃO SABE ONDE VOCÊ ESTÁ |
+| 1 | Eles nem sabem que você existe! | Close do satélite, distraído, lixando a antena | Ele dá de ombros e segue a órbita; corte seco | NEM SABE QUE VOCÊ EXISTE |
+| 2 | E mesmo assim, o mapa acerta a sua rua. | A tela do celular do personagem, enorme; o pontinho cai certinho na rua | O ponto despenca, quica e acerta o lugar; o personagem se assusta | E ACERTA! |
+| 3 | O segredo é um relógio, num lugar onde o tempo corre mais rápido. | Dois relógios lado a lado: um na rua, outro no satélite, com o ponteiro do espaço ganhando por pouco | Os ponteiros correm; o de cima passa na frente | LÁ O TEMPO CORRE MAIS |
+| 4 | Como funciona isso? | A Terra inteira, com a faísca do canal | Zoom rápido da rua até o espaço, no máximo 1,2 s | COMO FUNCIONA ISSO? |
 | 5 | Lá no alto, cerca de trinta satélites do GPS dão voltas na Terra. | Terra girando, enxame de satélites em volta | Satélites surgem um a um e correm nas órbitas | CERCA DE 30 |
 | 6 | Eles ficam a vinte mil quilômetros daqui, e cada um dá duas voltas por dia. | Régua luminosa da Terra ao satélite; depois a órbita vista de lado | A régua cresce, o satélite completa duas voltas | 20 MIL KM |
 | 7 | De quase qualquer lugar do planeta, dá para captar pelo menos quatro. | Personagem no topo de um morro, quatro satélites coloridos no céu | Os quatro acendem em sequência, feixes descem | PELO MENOS 4 |

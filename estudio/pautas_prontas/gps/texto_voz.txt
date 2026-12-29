@@ -1,4 +1,4 @@
-Você se perde num bairro novo, abre o mapa, e lá está você, na rua certa. Parece que alguém lá em cima está te vendo. Só que os satélites do GPS nem sabem que você existe. Então, quem descobriu onde você está? Como funciona isso?
+Nenhum satélite do GPS sabe onde você está. Eles nem sabem que você existe! E mesmo assim, o mapa acerta a sua rua. O segredo é um relógio, num lugar onde o tempo corre mais rápido. Como funciona isso?
 
 Lá no alto, cerca de trinta satélites do GPS dão voltas na Terra. Eles ficam a vinte mil quilômetros daqui, e cada um dá duas voltas por dia. De quase qualquer lugar do planeta, dá para captar pelo menos quatro. E todos repetem a mesma mensagem: eu estou aqui, e agora são tantas horas.
 
