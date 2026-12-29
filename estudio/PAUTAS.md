@@ -26,15 +26,25 @@ Todo Short é COMPLETO: 60 a 80 segundos, com começo, explicação inteira e co
 
 # Instagram (pedido do dono em 28/12/2026)
 O mesmo Short completo do dia sai também como Reel no @ahtacanal, às 6h da manhã, no mesmo dia do vídeo.
-- A partir dos vídeos de 01/01/2027 o Reel das 6h vai pelo BUFFER, não pelo Metricool (para não gastar o limite de 20/mês):
-  - organização 6b32fe16c1a982f030a128a2; canal Instagram 6b32fff4ff36e1dda21e75de; canal YouTube 6b32ff4bff36e1dda21e6e9b.
-  - upload_asset com url raw.githubusercontent do Short (ou da branch prontos); create_post com schedulingType automatic, mode customScheduled, dueAt às 06:00 -03:00, metadata.instagram {type reel, shouldShareToFeed true}, assets [{video:{id, metadata:{thumbnailOffset ms de um quadro bonito}}}].
-  - Criar com saveToDraft true e só agendar depois do ok do dono. Máximo de 10 agendados por canal ao mesmo tempo. Nunca deixar o mesmo Reel liberado também no Metricool.
-  - Se as ferramentas do Buffer não estiverem na sessão: rascunho no Metricool, como antes (instagramData REEL, showReelOnFeed, videoCoverMilliseconds), e avisar o dono.
-  - O primeiro teste é o Reel do micro-ondas, 01/01 às 6h. Se ele falhar, voltar ao Metricool e avisar.
-- YouTube pelo Buffer: em 28/12/2026 recusou longo e Short ("máximo por dia: 0"). Longos e Shorts do YouTube continuam no Metricool. Não tentar trocar sem o dono.
+- O Reel do micro-ondas (01/01/2027, 6h) está agendado no BUFFER (post 6b33008cb998d6803b0edd52), como teste. Não repetir em outro lugar.
+- Os Reels a partir de 02/01/2027 saem pelo Zernio (seção Publicação). Capa: thumbOffset em ms (quadro bonito).
 - Legenda própria: gancho com 1 emoji, 1 ou 2 frases que explicam, uma pergunta para comentar, "Narração feita com voz de IA." e 5 hashtags. Tema de corpo ou saúde: acrescentar "Vídeo informativo, não substitui orientação médica."
-- Limite grátis do Metricool: 20 publicações por mês, e cada rede conta uma. Com 3 por dia, acaba em uns 6 dias de cada mês. Contar as do mês antes de agendar e avisar o dono quando faltarem 6.
+
+# Publicação a partir de 02/01/2027: ZERNIO (decidido com o dono em 28/12/2026; nada pago)
+Grátis para 2 contas, sem limite de posts. As 2 já estão em uso: NUNCA conectar uma terceira conta (cobra) nem usar recurso pago (support_ask, anúncios, SMS etc.). Usar só para postar vídeos aprovados e conferir se saíram: não apagar posts, não responder mensagens nem comentários.
+- YouTube accountId 6b3304da2af6b81e37f182a4; Instagram accountId 6b33043aba5d8e67068b74c9.
+- Testado em 28/12/2026 com longo e Short privados: título, descrição, capa, categoria e idioma pt-BR entraram certos.
+1. ANTES do ok do dono: criar os 3 rascunhos no METRICOOL (longo 12h, Short 18h, Reel 6h; draft true). Rascunho não gasta limite e aparece no Escritório. No Zernio, nada ainda.
+2. DEPOIS do ok nesta conversa: conferir que os rascunhos do Metricool continuam draft true. Se algum já foi liberado (botão Aprovar do Escritório), ele sai pelo Metricool: não criar no Zernio.
+3. Agendar os que continuam em rascunho no Zernio: call_tool com name posts_create_post e
+   {"content": descrição, "tags": [...], "media_items": [{"type":"video","url": link raw,"thumbnail": link raw da capa (só no longo)}], "platforms": [{"platform":"youtube","accountId":"...","platformSpecificData":{"title":"...","visibility":"public","categoryId":"27","madeForKids":false,"defaultLanguage":"pt-BR","defaultAudioLanguage":"pt-BR"}}], "scheduled_for":"AAAA-MM-DDT12:00:00-03:00", "timezone":"America/Sao_Paulo", "idempotency_key":"<tema>-longo-<data>"}
+   Reel: platform instagram, platformSpecificData {"shareToFeed":true,"thumbOffset":ms}. Um post por rede; nunca juntar YouTube e Instagram no mesmo post.
+4. Conferir com posts_get (status scheduled, horário certo) e mover os rascunhos iguais do Metricool para dezembro de 2028, ainda draft true, para ninguém liberar duas vezes.
+5. No dia seguinte, conferir em posts_list/posts_list_failed se tudo saiu. Falha: posts_retry uma vez, só depois de confirmar que o vídeo não está no canal; se falhar de novo, avisar.
+6. Fila = Metricool + Zernio + Buffer. Antes de agendar, ver nos três se o tema já não está marcado.
+- Sem as ferramentas do Zernio na sessão, ou com erro nele: liberar pelo Metricool (grátis: 20 publicações por mês, cada rede conta uma) e avisar o dono.
+- O YouTube pelo Buffer recusa tudo ("máximo por dia: 0"). Zapier não é usado para postar no Instagram.
+- Escritório: ainda lê só o Metricool. O que está no Zernio não aparece lá.
 
 ## Segundo Reel do dia (19h): SUSPENSO pelo dono em 28/12/2026
 - Só 1 Reel por dia no Metricool, o das 6h, para não gastar o limite. Não produzir segundo Reel.
