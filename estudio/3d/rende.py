@@ -24,6 +24,8 @@ class Pos:
         if v and os.path.exists(proj+'/short.json'):s.nat=json.load(open(proj+'/short.json')).get('nativo',0)  # Short feito só para a vertical: sem título fixo, legenda maior
         if tit==['']:tit=None
         s.v=v;s.W,s.H=(1080,1920) if v else (1920,1080);s.G=grupos(json.load(open(proj+'/palavras.json')),(15 if s.nat else 21) if v else 25);s.hud=hud;s.cache={};s.tit=tit
+        if s.nat:  # legenda não passa para a cena seguinte depois que a fala acabou
+            K=json.load(open(proj+'/short.json')).get('cortes',[]);s.G=[(A,min([B]+[c for c in K if g[-1][2]-.03<=c<B]),g) for A,B,g in s.G]
         y,x=np.mgrid[0:s.H,0:s.W];s.vin=cv2.merge([np.uint8(255*(1-.26*np.clip(((x-s.W/2)/(s.W*.57))**2+((y-s.H/2)/(s.H*.6))**2,0,1.6)**1.5/2))]*3)
     def txt(s,t,tam,cor,bd):
         k=(t,tam,cor,bd)

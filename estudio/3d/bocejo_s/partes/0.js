@@ -98,8 +98,7 @@ diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*vec3(1.22,.5,.42)+vec3(.0
    const ce=P.cen*mk,sb=.024*a+.038*sus+.036*seg+.03*ri+mal*(s>0?.055:-.022)+Math.abs(ce)*.02-.012*luta,y=.288+sb;const rot=ce*.45-.22*a-.18*sus-.34*seg-.1*ri+mal*(s>0?-.2:.16);E.so.position.set(s*(.195-.006*a),y,mix(.418,.405,cl((y-.29)/.08)));E.so.rotation.set(0,s*.38,PI/2+s*rot,'YXZ');E.so.scale.set(1+.25*sus,1,1)})};
  const cabe=()=>{const{t,k,seg,sus,ri}=P,a=k*k*(3-2*k);h.rotation.x=(o.incl??-.2)*a-.06*sus-ri*(.09+.03*Math.sin(t*15))+.05*seg+.006*Math.sin(t*41)*seg;h.scale.y=1+.045*a+.012*sus;sujo=true;return q};
  const uM=h.updateMatrixWorld;h.updateMatrixWorld=function(f){if(sujo)monta();uM.call(this,f)};
- const vv=q.vive;q.vive=t=>{P.t=t;vv(t);sujo=true};q.pal=v=>{P.pal=cl(v);sujo=true};q.olha=(x,y)=>{P.x=cl(x,-1,1);P.y=cl(y,-1,1);sujo=true};q.cenho=v=>{P.cen=v;sujo=true};q.boca=n=>{P.boca=n;sujo=true};
- const vv=q.vive;q.vive=t=>{h.rotation.z=0;return vv(t)};
+ const vv=q.vive;q.vive=t=>{h.rotation.z=0;P.t=t;vv(t);sujo=true};q.pal=v=>{P.pal=cl(v);sujo=true};q.olha=(x,y)=>{P.x=cl(x,-1,1);P.y=cl(y,-1,1);sujo=true};q.cenho=v=>{P.cen=v;sujo=true};q.boca=n=>{P.boca=n;sujo=true};
  q.boc=(k,t=P.t)=>{P.k=cl(k);P.t=t;q.ab=P.k*P.k*(3-2*P.k);return cabe()};q.segura=(v,t=P.t)=>{P.seg=cl(v);P.t=t;return cabe()};q.malandro=v=>{P.mal=cl(v);return cabe()};q.susto=v=>{P.sus=cl(v);return cabe()};q.ri=v=>{P.ri=cl(v);return cabe()};q.rosto=R;q.sf=sf;q.boc(0);return q};
 /* curva do bocejo no tempo: começa em a, dura d; sobe devagar, segura, fecha rápido */
 const curva_b=(t,a,d=2.4)=>{const u=(t-a)/d;return u<=0||u>=1?0:u<.42?sm(0,.42,u):u<.74?1-.06*Math.sin((u-.42)*20):1-sm(.74,1,u)};
