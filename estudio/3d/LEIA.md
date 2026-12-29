@@ -29,3 +29,9 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - `sobe(S,h,v)` (em semana/partes/0.js): sobe a imagem quando algo fica atrás da legenda.
 - Modelo de divisão da equipe: semana/equipe.md (regras + quadro de tempos + fala com o segundo de cada palavra) e semana/partes/0.js (peças comuns feitas antes de dividir). Quatro agentes fizeram 46 cenas em uns 13 minutos.
 - `vz` MAIOR deixa a câmera mais aberta na vertical. Cada agente usa sua própria pasta temporária.
+
+# O que ajudou no vídeo do GPS (29/12/2026)
+- Peças comuns novas em gps/partes/0.js: satélite com rosto, celular, relógio (com asas), sinal, rua, mapa, alfinete. Divisão da equipe em gps/equipe.md: quatro agentes, uns 9 minutos.
+- short.json: a legenda da frase anterior fica até 0,35 s depois da fala. Começar cada trecho depois disso, senão ela pisca na emenda. Depois de mudar um trecho, apagar só o segv/NN.mp4 dele e rodar rende.py -v --so NN-NN.
+- Geração no GitHub: 30 minutos. Uma máquina ficou 25 minutos parada no "Preparar"; enquanto isso dá para gerar aqui a parte dela (--fatia N/16).
+- O leitor de páginas só abre endereço que veio de uma busca: pesquisar antes de conferir as fontes.

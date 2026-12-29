@@ -9,6 +9,8 @@ Todos os links desta lista foram abertos em 27/12/2026.
 - Sinal de mão única, sem como rastrear quem usa; o receptor só escuta; transmissão de 50 watts ou menos e sinal fraquíssimo na chegada: https://connectsci.au/news/news-parent/6291/How-does-GPS-work-And-can-it-fail
 - Quem calcula a posição é o receptor: https://timeandnavigation.si.edu/multimedia-asset/how-does-gps-work
 
+Reconferido em 29/12/2026: GPS.gov, NIST (31 satélites, 27 em operação), Ohio, ConnectSci e NOAA (https://oceanservice.noaa.gov/education/tutorial_geodesy/geo09_gps.html: bola, círculo, dois pontos, quarto satélite corrige o relógio do aparelho).
+
 ## Contas nossas (a partir das fontes)
 - 1 milésimo de segundo x 300 mil km/s = 300 km. É o erro na distância até um satélite; o erro final no mapa depende da posição dos satélites.
 - 20.200 km / 300 mil km/s = 0,067 s; com o satélite perto do horizonte, uns 0,09 s. Por isso "menos de um décimo de segundo".
