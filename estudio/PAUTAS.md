@@ -26,7 +26,13 @@ Todo Short é COMPLETO: 60 a 80 segundos, com começo, explicação inteira e co
 
 # Instagram (pedido do dono em 28/12/2026)
 O mesmo Short completo do dia sai também como Reel no @ahtacanal, às 6h da manhã, no mesmo dia do vídeo.
-- Ao criar o longo e o Short no Metricool, criar junto um terceiro rascunho: providers [{"network":"instagram"}], instagramData {"type":"REEL","showReelOnFeed":true}, videoCoverMilliseconds num quadro bonito, sem youtubeData. Sai do rascunho com o mesmo ok do dono.
+- A partir dos vídeos de 01/01/2027 o Reel das 6h vai pelo BUFFER, não pelo Metricool (para não gastar o limite de 20/mês):
+  - organização 6b32fe16c1a982f030a128a2; canal Instagram 6b32fff4ff36e1dda21e75de; canal YouTube 6b32ff4bff36e1dda21e6e9b.
+  - upload_asset com url raw.githubusercontent do Short (ou da branch prontos); create_post com schedulingType automatic, mode customScheduled, dueAt às 06:00 -03:00, metadata.instagram {type reel, shouldShareToFeed true}, assets [{video:{id, metadata:{thumbnailOffset ms de um quadro bonito}}}].
+  - Criar com saveToDraft true e só agendar depois do ok do dono. Máximo de 10 agendados por canal ao mesmo tempo. Nunca deixar o mesmo Reel liberado também no Metricool.
+  - Se as ferramentas do Buffer não estiverem na sessão: rascunho no Metricool, como antes (instagramData REEL, showReelOnFeed, videoCoverMilliseconds), e avisar o dono.
+  - O primeiro teste é o Reel do micro-ondas, 01/01 às 6h. Se ele falhar, voltar ao Metricool e avisar.
+- YouTube pelo Buffer: em 28/12/2026 recusou longo e Short ("máximo por dia: 0"). Longos e Shorts do YouTube continuam no Metricool. Não tentar trocar sem o dono.
 - Legenda própria: gancho com 1 emoji, 1 ou 2 frases que explicam, uma pergunta para comentar, "Narração feita com voz de IA." e 5 hashtags. Tema de corpo ou saúde: acrescentar "Vídeo informativo, não substitui orientação médica."
 - Limite grátis do Metricool: 20 publicações por mês, e cada rede conta uma. Com 3 por dia, acaba em uns 6 dias de cada mês. Contar as do mês antes de agendar e avisar o dono quando faltarem 6.
 
