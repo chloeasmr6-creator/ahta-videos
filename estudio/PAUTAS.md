@@ -65,3 +65,8 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 # SÉRIE "DESAFIO" (Shorts/Reels de jogo, começou em 29/12/2026)
 - Desafio 1, bocejo: publicado pelo Zernio em 29/12/2026 às 12h44, com ok do dono. YouTube https://www.youtube.com/watch?v=ZThHzawdXqE (post 6b33d5549f865f42326e7787); Instagram post 6b33d55d6c238c9d77c4b57c. NÃO publicar de novo em nenhuma rede.
 - Desafio 2 foi PROMETIDO no fim do Desafio 1: "uma coisa vai sumir bem na sua frente" (ponto cego do olho). Produzir logo, só com fases, ritmo calmo, e mostrar ao dono antes de publicar.
+- Desafio 1 também enviado ao TikTok @ahtacanal pelo Buffer em 29/12/2026 às 13h10 (post Buffer 6b33db6983506ddaddce2cd6), a pedido do dono.
+
+# TIKTOK (conectado pelo dono em 29/12/2026)
+- Conta @ahtacanal no BUFFER (grátis, 3ª e última vaga): canal 6b33db39ff36e1dda22c1abb, organização 6b32fe16c1a982f030a128a2. upload_asset com o link raw, depois create_post (schedulingType automatic; shareNow ou customScheduled). No máximo 10 agendados por vez. Não conectar o TikTok no Zernio (cobra).
+- O dono só liberou o Desafio do bocejo. Para os outros vídeos, perguntar antes.
