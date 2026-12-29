@@ -42,7 +42,7 @@ Grátis para 2 contas, sem limite de posts. As 2 já estão em uso: NUNCA conect
 4. Conferir com posts_get (status scheduled, horário certo) e mover os rascunhos iguais do Metricool para dezembro de 2028, ainda draft true, para ninguém liberar duas vezes.
 5. No dia seguinte, conferir em posts_list/posts_list_failed se tudo saiu. Falha: posts_retry uma vez, só depois de confirmar que o vídeo não está no canal; se falhar de novo, avisar.
 6. Fila = Metricool + Zernio + Buffer. Antes de agendar, ver nos três se o tema já não está marcado.
-- Sem as ferramentas do Zernio na sessão, ou com erro nele: liberar pelo Metricool (grátis: 20 publicações por mês, cada rede conta uma) e avisar o dono.
+- Se o Zernio faltar ou falhar, não parar (pedido do dono em 28/12/2026). Reserva: YouTube pelo Metricool (grátis: 20 publicações por mês, cada rede conta uma), depois Zapier; Instagram pelo Buffer (organização 6b32fe16c1a982f030a128a2, canal 6b32fff4ff36e1dda21e75de; upload_asset com o link raw, create_post type reel, customScheduled), depois Metricool. Confirmar antes que o primeiro caminho não publicou nem vai publicar. Avisar o dono.
 - O YouTube pelo Buffer recusa tudo ("máximo por dia: 0"). Zapier não é usado para postar no Instagram.
 - Escritório: ainda lê só o Metricool. O que está no Zernio não aparece lá.
 
