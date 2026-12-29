@@ -20,7 +20,10 @@ def grupos(P,mx=25):
 def mola(x): return 0 if x<=0 else 1 if x>=1.6 else 1-np.exp(-5.5*x)*np.cos(x*7.5)
 class Pos:
     def __init__(s,proj,v,hud,tit=None):
-        s.v=v;s.W,s.H=(1080,1920) if v else (1920,1080);s.G=grupos(json.load(open(proj+'/palavras.json')),21 if v else 25);s.hud=hud;s.cache={};s.tit=tit
+        s.nat=0
+        if v and os.path.exists(proj+'/short.json'):s.nat=json.load(open(proj+'/short.json')).get('nativo',0)  # Short feito só para a vertical: sem título fixo, legenda maior
+        if tit==['']:tit=None
+        s.v=v;s.W,s.H=(1080,1920) if v else (1920,1080);s.G=grupos(json.load(open(proj+'/palavras.json')),(15 if s.nat else 21) if v else 25);s.hud=hud;s.cache={};s.tit=tit
         y,x=np.mgrid[0:s.H,0:s.W];s.vin=cv2.merge([np.uint8(255*(1-.26*np.clip(((x-s.W/2)/(s.W*.57))**2+((y-s.H/2)/(s.H*.6))**2,0,1.6)**1.5/2))]*3)
     def txt(s,t,tam,cor,bd):
         k=(t,tam,cor,bd)
@@ -38,20 +41,20 @@ class Pos:
         for A,B,g in s.G:
             if A<=t<B:break
         else:return
-        tam=86 if s.v else 64;bd=11 if s.v else 9;f=fo(tam);sp=f.getlength(' ')*1.2;L=[[]];x=0
+        tam=(112 if s.nat else 86) if s.v else 64;bd=(15 if s.nat else 11) if s.v else 9;f=fo(tam);sp=f.getlength(' ')*1.2;L=[[]];x=0
         for w in g:
             l=f.getlength(w[0])
-            if s.v and L[-1] and x+l>930:L.append([]);x=0
+            if s.v and L[-1] and x+l>(900 if s.nat else 930):L.append([]);x=0
             L[-1].append((w,l));x+=l+sp
         at=0
         for i,w in enumerate(g):
             if t>=w[1]-.04:at=i
-        k=0;y=(1430 if s.v else 958)-(len(L)-1)*54;pz=.86+.14*mola((t-A)/.22)
+        k=0;y=((1390 if s.nat else 1430) if s.v else 958)-(len(L)-1)*(66 if s.nat else 54);pz=.86+.14*mola((t-A)/.22)
         for ln in L:
             X=s.W/2-(sum(l for _,l in ln)+sp*(len(ln)-1))/2
             for w,l in ln:
                 z=pz*(1+.05*max(0,1-(t-w[1])/.2) if k==at else 1);s.cola(a,s.txt(w[0],tam,'#ffc42e' if k==at else '#ffffff',bd),X+l/2,y,z);X+=l+sp;k+=1
-            y+=108
+            y+=132 if s.nat else 108
     def huds(s,a,t):
         for h in s.hud:
             if not h['a']<=t<h['b'] or not h['txt']:continue
