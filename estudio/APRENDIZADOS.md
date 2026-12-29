@@ -43,3 +43,4 @@ Formato: data | o que os números mostram | confiança (pista ou firme) | o que 
 - O dono viu a versão 1 do "Desafio do bocejo" (63 s, com explicação no meio) e pediu: "só fase, nada de explicação aleatória". Em Short de desafio: fases, reação, pergunta do comentário e gancho do próximo. A explicação fica fora.
 - Versão nova: `videos/short_desafio_bocejo_fases.mp4` (50 s, projeto `estudio/3d/bocejo_f`, som em `estudio/bocejo/som_f.py`). Só publicar com o ok dele. O final promete o Desafio 2 (algo some): se publicar, fazer o próximo.
 - Antes de montar, conferir que os DOIS trabalhadores escreveram FIM: montar cedo deixa o vídeo sem uma cena e o som fora de lugar.
+- O dono achou a versão de 50 s "um pouco rápida demais, deixe normal". Ficou com 61 s: fala 13% mais calma e respiros 40% maiores (`estudio/bocejo/ritmo.py` cria `ritmo` no short.json; rende.py e monta.py já entendem). Nos próximos Shorts, gravar a fala em ritmo de conversa e deixar respiro entre as fases.

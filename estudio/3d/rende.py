@@ -80,6 +80,8 @@ if __name__=='__main__':
     so=[int(x) for x in sys.argv[sys.argv.index('--so')+1].split('-')] if '--so' in sys.argv else None  # --so 0-11: só estas cenas
     fat=[int(x) for x in sys.argv[sys.argv.index('--fatia')+1].split('/')] if '--fatia' in sys.argv else None  # --fatia 3/16: cenas i%16==3 (várias máquinas)
     if '-v' in sys.argv: v=1;cf=json.load(open(pj+'/short.json'));fx=cf['trechos'];tit=cf['titulo'].split('|')
+    RI=cf.get('ritmo') if v else None;RA,RB=zip(*RI) if RI else ((0,1),(0,1))  # ritmo: pares [tempo das cenas, tempo do vídeo], para acalmar ou apressar sem mexer nas cenas
+    rit=lambda t:float(np.interp(t,RA,RB)) if RI else t;ti=lambda t:float(np.interp(t,RB,RA))
     d=f"{pj}/seg{'v' if v else ''}";os.makedirs(d,exist_ok=True)
     with sync_playwright() as p:
         g=abre(p,pj,1080 if v else 1920,v,8400+tr+(10 if v else 0)+{'energia':0,'sono':20,'aviao':40}.get(pj,60));C=g.evaluate('CENAS.map(c=>[c.a,c.b])');P=Pos(pj,v,g.evaluate('HUD'),tit)
@@ -94,8 +96,8 @@ if __name__=='__main__':
             if os.path.exists(o):continue
             try:os.close(os.open(f'{d}/{i:02d}.trava',os.O_CREAT|os.O_EXCL))
             except FileExistsError:continue
-            z=time.time();n0,n1=round(a*FPS),round(b*FPS);e=enc(f'{d}/_{i:02d}.mp4',P.W,P.H)
+            z=time.time();n0,n1=round(rit(a)*FPS),round(rit(b)*FPS);e=enc(f'{d}/_{i:02d}.mp4',P.W,P.H)
             for n in range(n0,n1):
-                x=quad(g,min(n/FPS+1e-4,b-1e-3));x=P.fim(x,n/FPS);e.stdin.write(x.tobytes())
+                u=max(a,ti(n/FPS)) if RI else n/FPS;x=quad(g,min(u+1e-4,b-1e-3));x=P.fim(x,u);e.stdin.write(x.tobytes())
             e.stdin.close();assert e.wait()==0;os.rename(f'{d}/_{i:02d}.mp4',o);print(i,f'{a:.2f}-{b:.2f}',n1-n0,'quadros',round((time.time()-z)/max(1,n1-n0),2),'s/quadro',time.strftime('%H:%M:%S'),flush=True)
     print('FIM',flush=True)
