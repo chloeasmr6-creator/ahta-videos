@@ -64,7 +64,8 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 
 # SÉRIE "DESAFIO" (Shorts/Reels de jogo, começou em 29/12/2026)
 - Desafio 1, bocejo: publicado pelo Zernio em 29/12/2026 às 12h44, com ok do dono. YouTube https://www.youtube.com/watch?v=ZThHzawdXqE (post 6b33d5549f865f42326e7787); Instagram post 6b33d55d6c238c9d77c4b57c. NÃO publicar de novo em nenhuma rede.
-- Desafio 2 foi PROMETIDO no fim do Desafio 1: "uma coisa vai sumir bem na sua frente" (ponto cego do olho). Produzir logo, só com fases, ritmo calmo, e mostrar ao dono antes de publicar.
+- Desafio 2, "eu vou sumir da sua tela" (projeto estudio/3d/sumir, vídeo videos/short_desafio_2_sumir.mp4): ok do dono em 29/12/2026. Instagram e TikTok às 18h34 (Zernio 6b34273bf5fff429c4a31dea; Buffer 6b34273f816c717eb7520914); YouTube agendado 20h30 do mesmo dia (Zernio 6b34274af5fff429c4a31e20). NÃO publicar de novo.
+- Desafio 3 foi PROMETIDO no fim do Desafio 2 ("é ainda pior"), sem dizer o tema. Fases só com números; mostrar ao dono antes de publicar.
 - Desafio 1 também enviado ao TikTok @ahtacanal pelo Buffer em 29/12/2026 às 13h10 (post Buffer 6b33db6983506ddaddce2cd6), a pedido do dono.
 
 # TIKTOK (conectado pelo dono em 29/12/2026)
