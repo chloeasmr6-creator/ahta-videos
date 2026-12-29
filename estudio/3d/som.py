@@ -49,6 +49,32 @@ if pj=='semana':
     maquina(124.5,134.3,.065);vento(134.4,137.8,.025);impacto(139.5,.18,100);palmas(142.6,143.8,.12)
     for k in(141.9,142.2,142.5):impacto(k,.14,100)
     vento(148.5,151.6,.03);gente(151.6,156.3,.045);palmas(156.9,158.4,.07)
+if pj=='gps':
+    b*=1.2 # base a -16 LUFS
+    def bipe(a,f=1180,v=.05,n=2): # sinal de satélite
+        for k in range(n):
+            t=np.arange(int(.11*sr))/sr;poe(a+k*.16,a+k*.16+.11,np.sin(2*np.pi*f*t),v,.008,.03)
+    def tique(a,z,p=.5,v=.10): # relógio
+        for i,k in enumerate(np.arange(a,z,p)):
+            t=np.arange(int(.05*sr))/sr;poe(k,k+.05,np.sin(2*np.pi*(2300 if i%2 else 1750)*t)*np.exp(-t*120),v,.001,.01)
+    def sobe_(a,z,f0,f1,v=.05): # assobio que sobe ou desce
+        n=D(a,z);u=np.arange(n)/n;poe(a,z,np.sin(2*np.pi*np.cumsum(f0+(f1-f0)*u)/sr),v,.05,.12)
+    zum(0,2.2,90,.035);vento(2.2,3.7,.16);impacto(2.25,.3,80);bipe(.4,1180,.05,3);motor(5.85,7.05,.02);impacto(7.55,.35,95)
+    zum(8.85,10.9,140,.03);tique(10.9,13.2,.33);vento(13.3,14.9,.08);zum(15.1,24.5,80,.022);vento(24.6,28.5,.03)
+    for k in(27.0,27.35,27.75,28.15):bipe(k,900+(k-27)*420,.05,1)
+    for k in(29.4,30.3,31.3,32.6,33.6):bipe(k)
+    faisca(36.3,37.0,.05);bipe(37.8,760,.04,3);vento(38.3,40.9,.03);sobe_(39.0,39.5,900,420,.04);zum(40.9,43.0,75,.05);tique(41,43,.21,.06);tique(45.0,46.0,.25,.14)
+    sobe_(47.1,48.2,300,1500,.05);vento(47.2,51.2,.11);tique(53.5,54.7,.3,.12);tique(55.2,59.0,.5,.09);sobe_(60.0,60.7,400,900,.05)
+    agua(61.1,64.3,.05);faisca(62.75,63.05,.07);impacto(63.4,.55,45);impacto(63.65,.3,38)
+    zum(64.3,76.8,70,.025);sobe_(66.6,68.6,180,420,.045);sobe_(70.9,72.4,200,470,.045);sobe_(74.8,75.7,220,520,.045);vento(77.7,78.6,.12);bipe(80.4,1250,.05,3)
+    tique(83.1,85.7,.5,.16);impacto(87.3,.3,120);vento(88.3,90.1,.11);zum(91.6,96.4,220,.022);faisca(97.7,98.1,.05);tique(98.8,101.0,.4,.11)
+    vento(101.1,104.5,.13);tique(104.6,106.1,.62,.12);zum(106.2,111.1,65,.04);tique(109.4,111.1,.24,.10);tique(111.2,115.3,.5,.08)
+    agua(118.8,121,.06);impacto(118.9,.25,75);tique(121.1,123.5,.3,.10);tique(123.6,124.5,.5,.10);motor(124.5,126.2,.15);impacto(124.55,.35,50)
+    sobe_(128.9,129.8,500,1200,.03);vento(130,132.4,.035);bipe(131.0,900,.02,2);zum(133,136,100,.03);zum(136.3,138,120,.05);motor(138.1,142.6,.025)
+    zum(142.7,144.6,80,.025);sobe_(143.0,143.9,520,240,.03);vento(144.6,145.8,.03)
+    for k in(146.9,147.1,147.3,147.5):bipe(k,1000+(k-146.9)*500,.045,1)
+    for k in np.arange(151.3,153.5,.17):poe(k,k+.12,banda(D(k,k+.12),200,1400),.07,.03,.05)
+    vento(153.6,155.7,.02)
 import scipy.signal as ss
 m=b.mean(1);env=np.sqrt(np.convolve(m[::48]**2,np.ones(300)/300,'same'));du=np.interp(np.arange(N)/48,np.arange(len(env)),1-.45*np.clip(env/.09,0,1));o*=du
 y=b+o[:,None];y=np.tanh(y*1.0/.97)*.97 if np.abs(y).max()>.97 else y
