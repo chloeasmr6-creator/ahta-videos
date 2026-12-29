@@ -50,3 +50,13 @@ Grátis para 2 contas, sem limite de posts. As 2 já estão em uso: NUNCA conect
 - Só 1 Reel por dia no Metricool, o das 6h, para não gastar o limite. Não produzir segundo Reel.
 - Prontos e guardados em rascunho para as 19h de 29, 30 e 31/12: não liberar pelo Metricool. O dono quer testar o Zapier para o Instagram.
 - Para montar outro Reel do mesmo vídeo: trechos em short2.json; copiar a pasta do projeto com outro nome, usar como short.json, copiar o mix.wav, rende.py -v e monta.py -v.
+
+
+# PAINEL DO DONO: atualizar em toda etapa (pedido do dono em 28/12/2026)
+Artifact d979c6a1-fe93-40bc-8a70-ab4c6e397bdd ("Painel Ah, tá!"). É só leitura para o dono; quem escreve é a produção, com db_write do claude-artifacts (ler antes com db_get e mandar ifVersion). Não travar a produção se falhar. Só gravar o que aconteceu de verdade.
+1. producao/<tema> a cada mudança de etapa: {"titulo", "redes":["youtube","instagram"], "etapa", "quando": ISO com -03:00, "horas": {"<etapa>": ISO em que começou}, "nota": opcional}. Etapas: fila, historia (pesquisa e roteiro), narracao, imagens (cenas), video (renderização, montagem, Short e capa), ok (entregue, esperando o dono), agendamento, pronto. Usar merge. Ao agendar tudo: "pronto". Ao terminar, criar o próximo tema com etapa "fila" e "comeca" (ISO).
+2. agenda/<tema>-<longo|short|reel> só para o que foi para o ZERNIO: {"titulo": título do YouTube ou 1ª linha da legenda do Reel, "rede", "tipo": "video"|"short"|"reel", "quando": ISO, "estado":"agendado"}. Rascunho no Metricool e post no Buffer aparecem sozinhos. Se mudar ou cancelar, corrigir o documento.
+3. Capas: publish_files no artifact, mode patch, base_version de get_artifact, com capas/longo_<tema>.jpg (320x180) e capas/short_<tema>.jpg (180x320, quadro bonito), cada uma com menos de 25 KB. Depois acrescentar em config/capas.itens {"t": título ou 1ª linha, "c": "capas/..."} para os 3 posts.
+4. config/ocultos.uuids: rascunhos do Metricool que não devem aparecer como "Esperando meu ok" (suspensos ou cópias).
+5. Uma vez por dia, na análise, gravar historico/h<horas desde 1970, inteiro>: {"quando": ISO, "v": {"youtube:<id>":[views,curtidas,comentários], "instagram:<platformPostId>":[...]}, "seg": {"youtube":n,"instagram":n}}, com números lidos em analytics_get_analytics e accounts_get_follower_stats do Zernio.
+Código da página: painel/index.html neste repositório. Se mudar a página, testar em 390 px, claro e escuro.
