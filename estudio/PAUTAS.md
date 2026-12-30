@@ -71,3 +71,8 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 # TIKTOK (conectado pelo dono em 29/12/2026)
 - Conta @ahtacanal no BUFFER (grátis, 3ª e última vaga): canal 6b33db39ff36e1dda22c1abb, organização 6b32fe16c1a982f030a128a2. upload_asset com o link raw, depois create_post (schedulingType automatic; shareNow ou customScheduled). No máximo 10 agendados por vez. Não conectar o TikTok no Zernio (cobra).
 - O dono só liberou o Desafio do bocejo. Para os outros vídeos, perguntar antes.
+
+## Desafio 3 e público (pedido do dono em 29/12/2026, 22h30)
+- O dono viu, respondendo comentários, que a maioria do público parece criança ou adolescente, e quer atacar esse lado. Mirar ADOLESCENTE E FAMÍLIA, nunca "feito para crianças": se o vídeo for dirigido a crianças, o YouTube exige marcar assim e perde comentários. Nada de pedir idade, escola, foto, telefone ou conversa no privado.
+- Fórmula: entende em 2 segundos, sem preparo (nada de tampar olho ou medir distância), fases que apertam, comentário só com número.
+- O Desafio 3 é feito por ESTA conversa em 30/12 de manhã (a tarefa das 5h41 NÃO deve fazer, para não sair dobrado). Mostrar ao dono antes. Horário sugerido: Instagram 12h30, TikTok 17h, YouTube 20h30.
