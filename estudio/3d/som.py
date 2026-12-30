@@ -75,6 +75,32 @@ if pj=='gps':
     for k in(146.9,147.1,147.3,147.5):bipe(k,1000+(k-146.9)*500,.045,1)
     for k in np.arange(151.3,153.5,.17):poe(k,k+.12,banda(D(k,k+.12),200,1400),.07,.03,.05)
     vento(153.6,155.7,.02)
+if pj=='bocejar':
+    b*=1.17 # base a -16 LUFS
+    def bocejo(a,v=.05,d=1.5): # sopro de ar que entra e sai, macio
+        n=D(a,a+d);u=np.arange(n)/n;poe(a,a+d,banda(n,300,2600)*(np.exp(-((u-.3)/.17)**2)+.7*np.exp(-((u-.78)/.1)**2)),v,.05,.1)
+    def tum(a,z,v=.12): # coração bem baixinho, dentro da barriga
+        for k in np.arange(a,z-.4,.62):impacto(k,v,48);impacto(k+.17,v*.6,42)
+    def assobio(a,z,f0,f1,v=.04):
+        n=D(a,z);u=np.arange(n)/n;poe(a,z,np.sin(2*np.pi*np.cumsum(f0+(f1-f0)*u)/sr),v,.04,.1)
+    def grilos(a,z,v=.015):
+        t=np.arange(D(a,z))/sr;poe(a,z,np.sin(2*np.pi*4300*t)*np.clip(np.sin(2*np.pi*17*t),0,1)*((t%1.15)<.42),v)
+    def ventoinha(a,z,v=.07):
+        n=D(a,z);t=np.arange(n)/sr;poe(a,z,banda(n,150,2400)*(1+.5*np.sin(2*np.pi*22*t)),v,.4,.4)
+    def piu(a,v=.035):
+        for k in(0,.13):t=np.arange(int(.1*sr))/sr;poe(a+k,a+k+.1,np.sin(2*np.pi*(2600+1500*t/.1)*t),v,.01,.04)
+    tum(0,1.7,.16);bocejo(.05,.07);impacto(1.8,.3,80);tum(3.2,4.8,.12);vento(3.2,4.8,.05);bocejo(5.2,.05);impacto(10.2,.35,75);vento(13.3,17.1,.025);bocejo(16.1,.07,1.3)
+    zum(17.3,20.1,110,.02);agua(20.3,23.1,.035);bocejo(23.4,.06);bocejo(23.9,.06);motor(25.5,30,.025);impacto(31.8,.55,60);impacto(32.05,.35,50)
+    impacto(33.35,.25,95);vento(35.3,37.7,.07);zum(37.8,40.8,85,.04);agua(41,43.7,.04);assobio(43.9,45,300,700);bocejo(47.2,.07,2);agua(49.6,52.7,.05);bocejo(52.9,.09,2.4);vento(55.7,58.1,.07);vento(58.3,60,.06);agua(60.3,62.4,.04);zum(62.6,64.5,100,.035);ventoinha(64.6,66.2,.09)
+    motor(69,72.7,.04);assobio(70,71.1,300,620,.035);bocejo(71.2,.05,1.2);assobio(72.3,72.9,620,280,.035);vento(74.9,77,.05);bocejo(77.4,.06);vento(79.2,80.7,.04);ventoinha(80.9,84.2,.11);impacto(86.9,.5,50)
+    vento(88.4,91.3,.02);bocejo(88.8,.08);bocejo(89.7,.06);bocejo(90.4,.05,1);bocejo(92.3,.05);bocejo(96.8,.07);grilos(99,103.2);bocejo(100,.06);piu(104.1);piu(104.5);zum(105.1,107.7,75,.03);bocejo(106,.05);assobio(107.7,108.2,400,900,.05)
+    for k in np.arange(109.4,111.8,.3):bocejo(k,.035,1)
+    bocejo(112.8,.08,1.9);bocejo(114.4,.05);bocejo(115,.05);assobio(117.6,119.2,220,640,.035);impacto(119.3,.35,90);bocejo(119.3,.08,1);vento(120.1,122,.02);bocejo(120.9,.08,1.2)
+    for k in np.arange(122.3,125.4,.45):bocejo(k,.035,1)
+    for k in(126.3,126.8,127.2,127.6,127.9):piu(k)
+    vento(127.7,128.5,.06);bocejo(129,.05);bocejo(130.3,.05);tum(131.8,133.7,.13);bocejo(132.7,.05);ventoinha(133.8,136.9,.06)
+    for k in(137.6,138.2,138.8,139.4,140):impacto(k,.12,150)
+    vento(141.6,142.2,.12);assobio(144.7,145.4,900,300,.03);ventoinha(147.0,148.3,.10);bocejo(148.9,.08,1.2)
 import scipy.signal as ss
 m=b.mean(1);env=np.sqrt(np.convolve(m[::48]**2,np.ones(300)/300,'same'));du=np.interp(np.arange(N)/48,np.arange(len(env)),1-.45*np.clip(env/.09,0,1));o*=du
 y=b+o[:,None];y=np.tanh(y*1.0/.97)*.97 if np.abs(y).max()>.97 else y

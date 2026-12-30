@@ -6,21 +6,22 @@
 - Quem decidiu que a semana tem 7 dias? (31/12/2026, em 3D)
 - Como o micro-ondas esquenta a comida sem fogo? (1/1/2027, em 3D)
 - Como o GPS sabe onde você está? (2/1/2027, em 3D; rascunhos no Metricool desde 29/12, esperando o ok do dono)
+- Por que a gente boceja? (3/1/2027, em 3D; projeto bocejar; rascunhos no Metricool desde 30/12, esperando o ok do dono)
 
 # Fila (nesta ordem; a tela final de cada vídeo anuncia o seguinte)
 O material de cada um já está em estudio/pautas_prontas/<pasta>/: roteiro.py, texto_voz.txt, fontes.md, e quase todos com cenas.md (storyboard) e short.md. Conferir o roteiro antes de gravar a voz.
-1. Por que a gente boceja? (3/1) - pasta bocejo (reescrever o "inicio" pela regra do GUIA)
-2. Como o código de barras funciona? - pasta codigobarras
-3. Por que o céu é azul e o pôr do sol é laranja? - pasta ceu
-4. Como a geladeira faz frio? - pasta geladeira
-5. Por que o mar é salgado e o rio não? - pasta mar
-6. Por que o dedo enruga na água? - pasta dedo
-7. Como o cinema engana o olho com fotos paradas? - pasta cinema (nunca piscar a tela inteira)
-8. Como o Wi-Fi atravessa a parede? - pasta wifi
-9. Por que a gente arrepia? - pasta arrepio
-10. Por que o gelo boia na água? - sem material pronto
-11. Como a impressão digital destrava o celular? - sem material pronto
-12. Por que o avião deixa um risco branco no céu? - sem material pronto
+1. Como o código de barras funciona? (4/1) - pasta codigobarras (reescrever o "inicio" pela regra do GUIA)
+2. Por que o céu é azul e o pôr do sol é laranja? - pasta ceu
+3. Como a geladeira faz frio? - pasta geladeira
+4. Por que o mar é salgado e o rio não? - pasta mar
+5. Por que o dedo enruga na água? - pasta dedo
+6. Como o cinema engana o olho com fotos paradas? - pasta cinema (nunca piscar a tela inteira)
+7. Como o Wi-Fi atravessa a parede? - pasta wifi
+8. Por que a gente arrepia? - pasta arrepio
+9. Por que o gelo boia na água? - sem material pronto
+10. Como a impressão digital destrava o celular? - sem material pronto
+11. Por que o avião deixa um risco branco no céu? - sem material pronto
+12. Por que a gente soluça? - sem material pronto
 
 # Short (pedido do dono em 27/12/2026)
 Todo Short é COMPLETO: 60 a 80 segundos, com começo, explicação inteira e conclusão, para funcionar sozinho também no Instagram. Nada de "veja no canal" dentro do vídeo. Vários trechos do vídeo longo em short.json. Entregar ao dono o arquivo em 1080x1920.

@@ -35,3 +35,10 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - short.json: a legenda da frase anterior fica até 0,35 s depois da fala. Começar cada trecho depois disso, senão ela pisca na emenda. Depois de mudar um trecho, apagar só o segv/NN.mp4 dele e rodar rende.py -v --so NN-NN.
 - Geração no GitHub: 30 minutos. Uma máquina ficou 25 minutos parada no "Preparar"; enquanto isso dá para gerar aqui a parte dela (--fatia N/16).
 - O leitor de páginas só abre endereço que veio de uma busca: pesquisar antes de conferir as fontes.
+
+# O que ajudou no vídeo do bocejo (30/12/2026)
+- Peças novas em bocejar/partes/0.js: `cerebrim` (cérebro personagem com braços, boca que boceja e cor de calor), `marcador` (placa giratória BOCEJOS: n) e `letras3D`. Em 2.js: cabeça de vidro com vasos. Em 3.js: rato, leão, girafa, coruja, elefante e gato.
+- Cinco agentes fizeram 60 cenas em uns 11 minutos. Cada agente deve usar a sua própria pasta temporária, com nome diferente: uma vez um rodou o arquivo do outro.
+- Conferir se a cena não exagera o número do estudo (na rua eram 6 contra 1; o certo é cerca do dobro).
+- Short: o fim de cada trecho tem de cair no corte da cena ou antes. Se passar 0,1 s, a cena seguinte "pisca" na emenda. Conferir quadro a quadro as emendas do vídeo pronto.
+- O Gemini crítico ficou lotado nas duas tentativas de 30/12 (erro 503) e uma ficou sem resposta: seguimos sem ele.
