@@ -75,4 +75,4 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 ## Desafio 3 e público (pedido do dono em 29/12/2026, 22h30)
 - O dono viu, respondendo comentários, que a maioria do público parece criança ou adolescente, e quer atacar esse lado. Mirar ADOLESCENTE E FAMÍLIA, nunca "feito para crianças": se o vídeo for dirigido a crianças, o YouTube exige marcar assim e perde comentários. Nada de pedir idade, escola, foto, telefone ou conversa no privado.
 - Fórmula: entende em 2 segundos, sem preparo (nada de tampar olho ou medir distância), fases que apertam, comentário só com número.
-- O Desafio 3 é feito por ESTA conversa em 30/12 de manhã (a tarefa das 5h41 NÃO deve fazer, para não sair dobrado). Mostrar ao dono antes. Horário sugerido: Instagram 12h30, TikTok 17h, YouTube 20h30.
+- Desafio 3 "Acha o impostor" PRONTO em 29/12 às 22h55 (videos/short_desafio_3_impostor.mp4, projeto estudio/3d/impostor), esperando o ok do dono. A tarefa das 5h41 NÃO deve fazer outro nem publicar este. Horário sugerido para 30/12: Instagram 12h30, TikTok 17h, YouTube 20h30.
