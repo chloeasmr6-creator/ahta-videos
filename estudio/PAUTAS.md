@@ -63,6 +63,8 @@ Artifact d979c6a1-fe93-40bc-8a70-ab4c6e397bdd ("Painel Ah, tá!"). É só leitur
 5. Uma vez por dia, na análise, gravar historico/h<horas desde 1970, inteiro>: {"quando": ISO, "v": {"youtube:<id>":[views,curtidas,comentários], "instagram:<platformPostId>":[...]}, "seg": {"youtube":n,"instagram":n}}, com números lidos em analytics_get_analytics e accounts_get_follower_stats do Zernio.
 Código da página: painel/index.html neste repositório. Se mudar a página, testar em 390 px, claro e escuro.
 
+# REGRA DE VARIEDADE (dono, 30/12/2026): ler e preencher estudio/VARIEDADE.md antes de cada desafio
+
 # SÉRIE "DESAFIO" (Shorts/Reels de jogo, começou em 29/12/2026)
 - Desafio 1, bocejo: publicado pelo Zernio em 29/12/2026 às 12h44, com ok do dono. YouTube https://www.youtube.com/watch?v=ZThHzawdXqE (post 6b33d5549f865f42326e7787); Instagram post 6b33d55d6c238c9d77c4b57c. NÃO publicar de novo em nenhuma rede.
 - Desafio 2, "eu vou sumir da sua tela" (projeto estudio/3d/sumir, vídeo videos/short_desafio_2_sumir.mp4): ok do dono em 29/12/2026. Instagram e TikTok às 18h34 (Zernio 6b34273bf5fff429c4a31dea; Buffer 6b34273f816c717eb7520914); YouTube agendado 20h30 do mesmo dia (Zernio 6b34274af5fff429c4a31e20). NÃO publicar de novo.
