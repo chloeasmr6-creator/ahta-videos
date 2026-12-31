@@ -1,3 +1,10 @@
+# VALE AGORA (dono, 30/12/2026): ler primeiro. Onde o resto deste arquivo discordar, vale isto
+- Tudo automático: não esperar "ok" antes de publicar. Não vale para gastar dinheiro, conectar ou desconectar contas, apagar posts ou responder pessoas.
+- Só DESAFIOS novos. Explicação parada: a fila de explicações abaixo está SUSPENSA até a comparação de 6/1/2027.
+- 3 verticais por dia em cada rede. Horários: Instagram 6h, 12h30 e 18h30; YouTube 12h30, 18h e 20h30; TikTok 7h, 12h e 19h.
+- YouTube pelo Zernio (conta 6b3304da2af6b81e37f182a4); Instagram e TikTok pelo Buffer. O Instagram que hoje existe no Zernio é de OUTRO projeto: não usar.
+- YouTube dos desafios: categoria 24, containsSyntheticMedia true, madeForKids false. Instagram e TikTok: isAiGenerated true.
+
 # Feitos
 - O que acontece depois que você faz um Pix? (27/12/2026, no ar)
 - Por que dá sono depois do almoço? (28/12/2026, refeito em 3D)
@@ -5,10 +12,10 @@
 - Por que o avião não cai quando o motor para? (30/12/2026, refeito em 3D)
 - Quem decidiu que a semana tem 7 dias? (31/12/2026, em 3D)
 - Como o micro-ondas esquenta a comida sem fogo? (1/1/2027, em 3D)
-- Como o GPS sabe onde você está? (2/1/2027, em 3D; rascunhos no Metricool desde 29/12, esperando o ok do dono)
-- Por que a gente boceja? (3/1/2027, em 3D; projeto bocejar; rascunhos no Metricool desde 30/12, esperando o ok do dono)
+- Como o GPS sabe onde você está? (2/1/2027, em 3D; agendado para 3/1 no Zernio e no Buffer)
+- Por que a gente boceja? (3/1/2027, em 3D; projeto bocejar; agendado para 4/1 no Zernio e no Buffer)
 
-# Fila (nesta ordem; a tela final de cada vídeo anuncia o seguinte)
+# Fila de explicações: SUSPENSA até 6/1/2027
 O material de cada um já está em estudio/pautas_prontas/<pasta>/: roteiro.py, texto_voz.txt, fontes.md, e quase todos com cenas.md (storyboard) e short.md. Conferir o roteiro antes de gravar a voz.
 1. Como o código de barras funciona? (4/1) - pasta codigobarras (reescrever o "inicio" pela regra do GUIA)
 2. Por que o céu é azul e o pôr do sol é laranja? - pasta ceu
@@ -68,14 +75,34 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 # SÉRIE "DESAFIO" (Shorts/Reels de jogo, começou em 29/12/2026)
 - Desafio 1, bocejo: publicado pelo Zernio em 29/12/2026 às 12h44, com ok do dono. YouTube https://www.youtube.com/watch?v=ZThHzawdXqE (post 6b33d5549f865f42326e7787); Instagram post 6b33d55d6c238c9d77c4b57c. NÃO publicar de novo em nenhuma rede.
 - Desafio 2, "eu vou sumir da sua tela" (projeto estudio/3d/sumir, vídeo videos/short_desafio_2_sumir.mp4): ok do dono em 29/12/2026. Instagram e TikTok às 18h34 (Zernio 6b34273bf5fff429c4a31dea; Buffer 6b34273f816c717eb7520914); YouTube agendado 20h30 do mesmo dia (Zernio 6b34274af5fff429c4a31e20). NÃO publicar de novo.
-- Desafio 3 foi PROMETIDO no fim do Desafio 2 ("é ainda pior"), sem dizer o tema. Fases só com números; mostrar ao dono antes de publicar.
+- Desafio 3 foi PROMETIDO no fim do Desafio 2 ("é ainda pior"), sem dizer o tema. Fases só com números.
 - Desafio 1 também enviado ao TikTok @ahtacanal pelo Buffer em 29/12/2026 às 13h10 (post Buffer 6b33db6983506ddaddce2cd6), a pedido do dono.
 
 # TIKTOK (conectado pelo dono em 29/12/2026)
 - Conta @ahtacanal no BUFFER (grátis, 3ª e última vaga): canal 6b33db39ff36e1dda22c1abb, organização 6b32fe16c1a982f030a128a2. upload_asset com o link raw, depois create_post (schedulingType automatic; shareNow ou customScheduled). No máximo 10 agendados por vez. Não conectar o TikTok no Zernio (cobra).
-- O dono só liberou o Desafio do bocejo. Para os outros vídeos, perguntar antes.
+- O dono liberou todos os desafios no TikTok (30/12/2026).
 
 ## Desafio 3 e público (pedido do dono em 29/12/2026, 22h30)
 - O dono viu, respondendo comentários, que a maioria do público parece criança ou adolescente, e quer atacar esse lado. Mirar ADOLESCENTE E FAMÍLIA, nunca "feito para crianças": se o vídeo for dirigido a crianças, o YouTube exige marcar assim e perde comentários. Nada de pedir idade, escola, foto, telefone ou conversa no privado.
 - Fórmula: entende em 2 segundos, sem preparo (nada de tampar olho ou medir distância), fases que apertam, comentário só com número.
 - Desafio 3 "Acha o impostor": ok do dono em 29/12 às 22h57. AGENDADO para 30/12: Instagram 6h (Zernio 6b3465385683fd239562d48c), TikTok 12h (Buffer 6b34653a929979eff78d0001), YouTube 18h (Zernio 6b34653a435be5505252d553). NÃO publicar de novo. A pedido dele, o Reel do avião passou das 6h para 12h30 do mesmo dia (Metricool uuid -4866027736695879133). O Desafio 4 foi prometido no fim, sem tema. O Short do avião no YouTube passou das 18h para 20h30 (Metricool uuid -5507585634353593910).
+
+## Desafios 4 e 5 (31/12/2026), agendados. NÃO publicar de novo
+- Desafio 4, jogo dos copos no parque (projeto 3d/copos, videos/short_desafio_4_copos.mp4, 44,9 s): TikTok 31/12 12h (Buffer 6b36211f066df54c82fc2a7b), Instagram 12h30 (Buffer 6b36211fbb0f54f22dc8369f), YouTube 12h30 (Zernio 6b3621054a575ea598535fc4).
+- Desafio 5, conta os pinguins (projeto 3d/pinguins, videos/short_desafio_5_pinguins.mp4, 44,5 s): Instagram 31/12 18h30 (Buffer 6b362120bb0f54f22dc836a0), TikTok 19h (Buffer 6b3621201ce30ac4b7637c9e), YouTube 20h30 (Zernio 6b36211d4a575ea59853603c).
+- PROMETIDO no fim do 5: "o próximo vai testar a sua memória". O Desafio 6 TEM de ser de memória.
+
+## Ideias de desafio (a 1ª é a próxima; não repetir o tipo em seguida)
+1. Desafio 6, memória: a mala de viagem abre por 3 s e fecha. O que tinha dentro? Fase final: o que estava em cima da mala o tempo todo?
+2. Cor contra palavra: a palavra AZUL pintada de vermelho, em letreiros de neon na chuva; as cores aceleram.
+3. O que mudou na cena: quarto bagunçado, a luz apaga e volta com uma coisa trocada.
+4. Adivinha o som: porta fechada, só o barulho; abre e mostra (pipoca, zíper, bola de basquete, chuva).
+5. Adivinha pela sombra: sombras na parede de um acampamento; o objeto aparece no fim.
+6. Ilusão honesta: qual linha é maior? A régua desce e mede na hora.
+7. Qual chega primeiro: canos de água no fundo do mar, 4 torneiras e 1 cano entupido.
+8. Desenho que vai se formando ponto a ponto: quem descobre com menos pontos?
+9. Repete a sequência: 4 tambores de cores tocam 2, 3, 4, 5, 6 batidas.
+10. Encaixe: qual peça fecha o buraco da nave? As peças giram.
+11. Achar o par: 9 monstrinhos, só 2 são iguais.
+12. Elevador: a turma sobe e desce em cada andar. Quem ficou por último?
+13. Espelho mentiroso: qual reflexo está errado?

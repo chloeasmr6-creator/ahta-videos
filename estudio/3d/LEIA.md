@@ -42,3 +42,11 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - Conferir se a cena não exagera o número do estudo (na rua eram 6 contra 1; o certo é cerca do dobro).
 - Short: o fim de cada trecho tem de cair no corte da cena ou antes. Se passar 0,1 s, a cena seguinte "pisca" na emenda. Conferir quadro a quadro as emendas do vídeo pronto.
 - O Gemini crítico ficou lotado nas duas tentativas de 30/12 (erro 503) e uma ficou sem resposta: seguimos sem ele.
+
+# O que ajudou nos Desafios 4 e 5 (31/12/2026)
+- Uma lista única (partes/ev.js) manda na animação, no som e no conferidor (`node <projeto>/partes/confere_gabarito.js`): o gabarito não tem como discordar do vídeo. Conferir também contando nos quadros do vídeo pronto.
+- Jogo de seguir objeto: nunca cortar a cena entre esconder e perguntar. A câmera abre sem corte.
+- `partes_voz.py <gravação>` mostra onde começa e acaba cada frase; `partes/corta.py` põe cada uma no tempo. Voz mais calma: atempo 0.88.
+- Short com "nativo" no short.json não gera mais a versão deitada. Fotos de dois projetos ao mesmo tempo: usar PORTA=8340 e PORTA=8350.
+- Geração: 8 minutos no 1º pedido. No 2º uma máquina demorou 25 minutos; as peças soltas não podem ser baixadas daqui. Se passar de 15 minutos, começar a gerar aqui também (0,8 s por quadro).
+- `cartao` (cartão de fase) não é mais usado. Peças novas: copo, bolaJ, parque, magico (3d/copos); pinguim, iglu, aurora, flocos (3d/pinguins).

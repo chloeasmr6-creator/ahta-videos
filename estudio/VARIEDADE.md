@@ -8,3 +8,5 @@ Antes de publicar, pôr 6 quadros do novo ao lado de 6 de cada um dos 2 últimos
 | 1 | resistir ao bocejo | ver estudio/3d/bocejo_f | ver projeto | ver projeto | comenta a fase | primeiro desafio |
 | 2 | ponto cego | ver estudio/3d/sumir | ver projeto | ver projeto | comenta a fase | sem cortes |
 | 3 | achar o diferente | ver estudio/3d/impostor | ver projeto | pegadinha | comenta a fase | vários personagens |
+| 4 | seguir o objeto | parque à noite, roda-gigante, mesa redonda | "Olho na bolinha!" | o personagem vira a bolinha, 5 copos e a mesa gira | copos voam e mostram os números; pinguim debaixo da cartola | roupa de apresentador, cartola, fase no escuro, fala sem cartão de fase |
+| 5 | contar quem entra e sai | neve, iglu, aurora | "Conta os pinguins!" | duas portas e o personagem fantasiado no meio | "Errou em qual fase?", neve na cabeça | bichos novos, nevasca, resposta levantando o iglu |

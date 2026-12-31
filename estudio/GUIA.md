@@ -1,5 +1,7 @@
 # Canal "Ah, tá!" — guia de produção
 
+Desde 30/12/2026 só se produzem DESAFIOS, sem esperar aprovação: ver o começo do PAUTAS.md. O que está aqui sobre vídeo longo fica guardado.
+
 Canal de YouTube em português do Brasil, conteúdo geral (tecnologia, corpo humano, dinheiro, história, espaço...). Slogan: "Como funciona isso?". Tom: conversa simples, frases curtas, uma ideia por frase, sem enrolação.
 
 ## Passo a passo de um vídeo longo (2min30 a 4min)
