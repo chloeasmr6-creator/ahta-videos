@@ -1,5 +1,5 @@
 # foto.py <projeto> [-v] t1 t2 ...  -> folha <projeto>/fv.jpg
-import sys,time,base64,http.server,threading
+import os,sys,time,base64,http.server,threading
 from playwright.sync_api import sync_playwright
 import cv2,numpy as np
 def abre(p,proj,w,v=0,porta=8302):
@@ -14,7 +14,7 @@ if __name__=='__main__':
     a=sys.argv[1:]; pj=a.pop(0); v=0
     if a[0]=='-v': v=1;a.pop(0)
     with sync_playwright() as p:
-        g=abre(p,pj,540 if v else 640,v); L=[]
+        g=abre(p,pj,540 if v else 640,v,int(os.environ.get('PORTA',8302))); L=[]
         for t in map(float,a):
             try:
                 z=time.time(); x=quad(g,t); z=time.time()-z

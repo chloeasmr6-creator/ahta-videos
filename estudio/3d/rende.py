@@ -83,8 +83,9 @@ if __name__=='__main__':
     RI=cf.get('ritmo') if v else None;RA,RB=zip(*RI) if RI else ((0,1),(0,1))  # ritmo: pares [tempo das cenas, tempo do vídeo], para acalmar ou apressar sem mexer nas cenas
     rit=lambda t:float(np.interp(t,RA,RB)) if RI else t;ti=lambda t:float(np.interp(t,RB,RA))
     d=f"{pj}/seg{'v' if v else ''}";os.makedirs(d,exist_ok=True)
+    if not v and os.path.exists(pj+'/short.json') and json.load(open(pj+'/short.json')).get('nativo'):print('FIM: Short nascido na vertical, sem versão deitada');sys.exit()
     with sync_playwright() as p:
-        g=abre(p,pj,1080 if v else 1920,v,8400+tr+(10 if v else 0)+{'energia':0,'sono':20,'aviao':40}.get(pj,60));C=g.evaluate('CENAS.map(c=>[c.a,c.b])');P=Pos(pj,v,g.evaluate('HUD'),tit)
+        g=abre(p,pj,1080 if v else 1920,v,8400+tr+(10 if v else 0)+{'energia':0,'sono':20,'aviao':40,'copos':80,'pinguins':100}.get(pj,60));C=g.evaluate('CENAS.map(c=>[c.a,c.b])');P=Pos(pj,v,g.evaluate('HUD'),tit)
         T=[]
         for a,b in C:
             if fx:T+=[(max(a,x),min(b,y)) for x,y in fx if min(b,y)-max(a,x)>.03]
