@@ -1,0 +1,77 @@
+# Grava vídeos do Bento em várias máquinas. O pacote chega cifrado; a chave está nos segredos do repositório.
+name: bento
+on:
+  push:
+    branches: ["bento-pedido-*"]
+permissions:
+  contents: read
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs: {m: "${{ steps.p.outputs.m }}", l: "${{ steps.p.outputs.l }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: p
+        run: |
+          python3 - <<'X' >> "$GITHUB_OUTPUT"
+          import json,re
+          L=[re.sub(r'[^a-z0-9_-]','',x) for x in open('pedido.txt').read().split()][:3];n=18//len(L)
+          print('l='+json.dumps(L));print('m='+json.dumps([{'p':p,'n':i,'t':n} for p in L for i in range(n)]))
+          X
+  gravar:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: {x: "${{ fromJSON(needs.plano.outputs.m) }}"}
+    env: {P: "${{ matrix.x.p }}", BT: /tmp/bento}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - name: Abrir pacote
+        env: {K: "${{ secrets.BENTO_CHAVE }}"}
+        run: openssl enc -d -aes-256-cbc -pbkdf2 -pass env:K -in pacote.enc | tar xz
+      - name: Preparar
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null
+          pip install -q bpy==5.3.1 numpy scikit-image
+      - name: Gravar
+        run: nproc; time python3 nucleo/anima.py fatia ${{ matrix.x.n }} ${{ matrix.x.t }} | grep -E "^Q|rror" ; ls /tmp/bento/$P/fr | wc -l
+      - name: Fechar pacote
+        env: {K: "${{ secrets.BENTO_CHAVE }}"}
+        run: tar c -C /tmp/bento/$P fr | openssl enc -aes-256-cbc -pbkdf2 -pass env:K -out q.enc
+      - uses: actions/upload-artifact@v4
+        with: {name: "q-${{ matrix.x.p }}-${{ matrix.x.n }}", path: q.enc, retention-days: 1, compression-level: 0}
+  montar:
+    needs: [plano, gravar]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: {p: "${{ fromJSON(needs.plano.outputs.l) }}"}
+    permissions: {contents: write}
+    env: {P: "${{ matrix.p }}", BT: /tmp/bento}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - uses: actions/download-artifact@v4
+        with: {path: q, pattern: "q-${{ matrix.p }}-*"}
+      - name: Montar
+        env: {K: "${{ secrets.BENTO_CHAVE }}"}
+        run: |
+          openssl enc -d -aes-256-cbc -pbkdf2 -pass env:K -in pacote.enc | tar xz
+          mkdir -p /tmp/bento/$P; for f in q/*/q.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -pass env:K -in $f | tar x -C /tmp/bento/$P; done
+          which ffmpeg || (sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null)
+          pip install -q numpy opencv-python-headless playwright==1.63.0; python3 -m playwright install --with-deps chromium >/dev/null
+          python3 nucleo/tela.py; mkdir -p fim; time python3 nucleo/monta.py $PWD/fim/$P.mp4; ls -la fim
+      - name: Enviar
+        env: {TK: "${{ github.token }}"}
+        run: |
+          cd fim; git init -q -b "bento-pronto-$P"; git add -A; git -c user.name=bento -c user.email=noreply@github.com commit -qm "$P"
+          git push -q -f "https://x-access-token:$TK@github.com/$GITHUB_REPOSITORY" "bento-pronto-$P"
