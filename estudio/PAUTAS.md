@@ -94,7 +94,7 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 - PROMETIDO no fim do 5: "o próximo vai testar a sua memória". O Desafio 6 cumpre.
 
 ## Desafio 6 (31/12/2026, à tarde), agendado para 1/1/2027. NÃO publicar de novo
-- Desafio 6, decora a mala, no aeroporto (projeto 3d/mala, videos/short_desafio_6_mala.mp4, 42,5 s): @@IDS@@
+- Desafio 6, decora a mala, no aeroporto (projeto 3d/mala, videos/short_desafio_6_mala.mp4, 42,5 s): TikTok 1/1 12h (Buffer 6b36b8d9897ea2906642f720), Instagram 12h30 (Buffer 6b36b8d85871fb99d50f03bd), YouTube 20h30 (Zernio 6b36b8ce2566c14d3c38cb37)
 - PROMETIDO no fim do 6: "o próximo vai dar um nó na sua cabeça". O Desafio 7 TEM de ser cor contra palavra (ou outro de confundir a cabeça).
 
 ## Ideias de desafio (a 1ª é a próxima; não repetir o tipo em seguida)
