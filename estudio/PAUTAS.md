@@ -1,7 +1,8 @@
 # VALE AGORA (dono, 30/12/2026): ler primeiro. Onde o resto deste arquivo discordar, vale isto
 - Tudo automático: não esperar "ok" antes de publicar. Não vale para gastar dinheiro, conectar ou desconectar contas, apagar posts ou responder pessoas.
 - Só DESAFIOS novos. Explicação parada: a fila de explicações abaixo está SUSPENSA até a comparação de 6/1/2027.
-- 3 verticais por dia em cada rede. Horários: Instagram 6h, 12h30 e 18h30; YouTube 12h30, 18h e 20h30; TikTok 7h, 12h e 19h.
+- 2 verticais por dia em cada rede (o dono diminuiu de 3 para 2 em 31/12/2026), contando as explicações já agendadas. Horários: Instagram 12h30 e 18h30; YouTube 12h30 e 20h30; TikTok 12h e 19h. No máximo 3 gravações de voz por dia neste canal.
+- As pastas e branches "ese" (canal E se) e "bento" (Obra-Prima) são de outros projetos: não mexer.
 - YouTube pelo Zernio (conta 6b3304da2af6b81e37f182a4); Instagram e TikTok pelo Buffer. O Instagram que hoje existe no Zernio é de OUTRO projeto: não usar.
 - YouTube dos desafios: categoria 24, containsSyntheticMedia true, madeForKids false. Instagram e TikTok: isAiGenerated true.
 
@@ -90,19 +91,23 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 ## Desafios 4 e 5 (31/12/2026), agendados. NÃO publicar de novo
 - Desafio 4, jogo dos copos no parque (projeto 3d/copos, videos/short_desafio_4_copos.mp4, 44,9 s): TikTok 31/12 12h (Buffer 6b36211f066df54c82fc2a7b), Instagram 12h30 (Buffer 6b36211fbb0f54f22dc8369f), YouTube 12h30 (Zernio 6b3621054a575ea598535fc4).
 - Desafio 5, conta os pinguins (projeto 3d/pinguins, videos/short_desafio_5_pinguins.mp4, 44,5 s): Instagram 31/12 18h30 (Buffer 6b362120bb0f54f22dc836a0), TikTok 19h (Buffer 6b3621201ce30ac4b7637c9e), YouTube 20h30 (Zernio 6b36211d4a575ea59853603c).
-- PROMETIDO no fim do 5: "o próximo vai testar a sua memória". O Desafio 6 TEM de ser de memória.
+- PROMETIDO no fim do 5: "o próximo vai testar a sua memória". O Desafio 6 cumpre.
+
+## Desafio 6 (31/12/2026, à tarde), agendado para 1/1/2027. NÃO publicar de novo
+- Desafio 6, decora a mala, no aeroporto (projeto 3d/mala, videos/short_desafio_6_mala.mp4, 42,5 s): @@IDS@@
+- PROMETIDO no fim do 6: "o próximo vai dar um nó na sua cabeça". O Desafio 7 TEM de ser cor contra palavra (ou outro de confundir a cabeça).
 
 ## Ideias de desafio (a 1ª é a próxima; não repetir o tipo em seguida)
-1. Desafio 6, memória: a mala de viagem abre por 3 s e fecha. O que tinha dentro? Fase final: o que estava em cima da mala o tempo todo?
-2. Cor contra palavra: a palavra AZUL pintada de vermelho, em letreiros de neon na chuva; as cores aceleram.
-3. O que mudou na cena: quarto bagunçado, a luz apaga e volta com uma coisa trocada.
-4. Adivinha o som: porta fechada, só o barulho; abre e mostra (pipoca, zíper, bola de basquete, chuva).
-5. Adivinha pela sombra: sombras na parede de um acampamento; o objeto aparece no fim.
-6. Ilusão honesta: qual linha é maior? A régua desce e mede na hora.
-7. Qual chega primeiro: canos de água no fundo do mar, 4 torneiras e 1 cano entupido.
-8. Desenho que vai se formando ponto a ponto: quem descobre com menos pontos?
-9. Repete a sequência: 4 tambores de cores tocam 2, 3, 4, 5, 6 batidas.
-10. Encaixe: qual peça fecha o buraco da nave? As peças giram.
-11. Achar o par: 9 monstrinhos, só 2 são iguais.
-12. Elevador: a turma sobe e desce em cada andar. Quem ficou por último?
-13. Espelho mentiroso: qual reflexo está errado?
+1. Desafio 7, cor contra palavra: a palavra AZUL pintada de vermelho, em letreiros de neon na chuva; fala a COR, não a palavra. Final: quantas vezes apareceu o verde de verdade?
+2. Adivinha pela sombra: sombras na parede de um acampamento; o objeto aparece no fim.
+3. Adivinha o som: porta fechada, só o barulho; abre e mostra (pipoca, zíper, bola de basquete, chuva). Precisa funcionar sem som também: a porta balança de um jeito diferente.
+4. Ilusão honesta: qual linha é maior? A régua desce e mede na hora.
+5. Qual chega primeiro: canos de água no fundo do mar, 4 torneiras e 1 cano entupido.
+6. O que mudou na cena: quarto bagunçado, a luz apaga e volta com uma coisa trocada (esperar uns dias: a fase 2 da mala já troca objeto).
+7. Desenho que vai se formando ponto a ponto no céu: quem descobre com menos pontos?
+8. Repete a sequência: 4 tambores de cores tocam 2, 3, 4, 5, 6 batidas.
+9. Encaixe: qual peça fecha o buraco da nave? As peças giram.
+10. Achar o par: 9 monstrinhos, só 2 são iguais.
+11. Elevador: a turma sobe e desce em cada andar. Quem ficou por último?
+12. Espelho mentiroso: qual reflexo está errado?
+13. Segue o caminho: fios embolados de 4 pipas; qual pipa é a dele?

@@ -50,3 +50,8 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - Short com "nativo" no short.json não gera mais a versão deitada. Fotos de dois projetos ao mesmo tempo: usar PORTA=8340 e PORTA=8350.
 - Geração: 8 minutos no 1º pedido. No 2º uma máquina demorou 25 minutos; as peças soltas não podem ser baixadas daqui. Se passar de 15 minutos, começar a gerar aqui também (0,8 s por quadro).
 - `cartao` (cartão de fase) não é mais usado. Peças novas: copo, bolaJ, parque, magico (3d/copos); pinguim, iglu, aurora, flocos (3d/pinguins).
+
+# O que ajudou no Desafio 6 (31/12/2026)
+- Um Short "nativo" de 42 s dá para gerar aqui mesmo: cenas de saguão levam uns 1 s por quadro com 2 trabalhadores, uns 11 minutos no total. Bom quando as máquinas do GitHub estão ocupadas com outro canal.
+- Peças novas em mala/partes/1.js: OBJ (16 objetos: pato, bola, câmera, cacto, urso, foguete, banana, telefone, relógio, bota, xícara, chapéu, balde, peixe, sorvete, coroa), mala que abre, papagaio, gato, macaco, avião, saguão com 5 horas do dia, esteira. `pinta(g, material)` deixa qualquer objeto branco, em silhueta ou em raio X. `zo(câmera, k)` aproxima a câmera inteira.
+- Não rodar fotos nem comando longo com sleep junto com a geração.
