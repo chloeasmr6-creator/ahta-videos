@@ -1,0 +1,4 @@
+# pede.sh nome : manda o pedido de geração num ramo próprio
+set -e;cd /home/claude/ahta-videos;git fetch -q origin main;rm -rf /tmp/wt;git worktree prune;git worktree add -q --detach /tmp/wt origin/main;cd /tmp/wt
+mkdir -p estudio/cinema/tex;cp /home/claude/cinema/{sala,cenas,filme,texturas}.py /home/claude/cinema/pedido.json estudio/cinema/;cp /home/claude/cinema/tex/*.png estudio/cinema/tex/;rm -f .github/workflows/*;cp /tmp/ese.yml .github/workflows/ese.yml
+git checkout -q -b ese-pedido-$1;git add -A;git commit -qm "Mundo E Se: pedido $1";git push -q -f origin ese-pedido-$1;git log --oneline -1

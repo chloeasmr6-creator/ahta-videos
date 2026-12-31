@@ -1,0 +1,50 @@
+# Mundo E Se: gera o filme em 3D realista em várias máquinas (dispara por ramo ese-pedido-*)
+name: ese-cinema
+on:
+  push:
+    branches: ["ese-pedido-*"]
+permissions:
+  contents: read
+jobs:
+  gravar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix: {n: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - name: Preparar
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null
+          pip install -q bpy==5.3.1 numpy
+      - name: Gravar
+        working-directory: estudio/cinema
+        run: |
+          nproc; set -o pipefail; time python3 filme.py ${{ matrix.n }} 18 2>&1 | grep -E "^Q|^[0-9]+ [0-9]+ |rror|File"; ls fr | wc -l
+      - uses: actions/upload-artifact@v4
+        with: {name: "q-${{ matrix.n }}", path: estudio/cinema/fr, retention-days: 3, compression-level: 0}
+  juntar:
+    needs: gravar
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {path: fr, pattern: "q-*", merge-multiple: true}
+      - name: Um arquivo por cena
+        run: |
+          which ffmpeg >/dev/null || (sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null)
+          mkdir fim; P=$(python3 -c "import json;print(json.load(open('estudio/cinema/pedido.json')).get('passo',1))"); ls fr | wc -l
+          for c in $(ls fr | cut -d_ -f1 | sort -u); do ls fr/${c}_*.png | sort | sed "s|.*|file '$PWD/&'\nduration 0.0416667|" > l.txt; ffmpeg -loglevel error -f concat -safe 0 -i l.txt -fps_mode passthrough -c:v libx264 -crf 9 -preset medium -pix_fmt yuv444p10le fim/$c.mkv; echo $c $(ls fr/${c}_*.png | wc -l); done; ls -la fim
+      - name: Enviar
+        env: {TK: "${{ github.token }}"}
+        run: |
+          B=$(echo "$GITHUB_REF_NAME" | sed 's/pedido/pronto/'); cd fim; git init -q -b "$B"; git add -A; git -c user.name=ese -c user.email=noreply@github.com commit -qm "$B"
+          git push -q -f "https://x-access-token:$TK@github.com/$GITHUB_REPOSITORY" "$B"
