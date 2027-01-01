@@ -62,3 +62,9 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - Legenda colorida: 6º item da palavra em palavras.json (a cor). Em jogo de cor, contagem, letreiro e frases que não são resposta ficam brancos.
 - Na gravação da voz, NÃO escrever instrução de estilo no pedido: a voz leu a instrução em voz alta. Mandar só as frases, uma por linha.
 - confere.py com 21 fotos leva poucos segundos: dá para acertar tudo antes de gerar.
+
+# O que ajudou no Desafio 8 (1/1/2027)
+- Peças novas em sombra/partes/1.js: `cactoG`, `violaoG`, `buleG` (bico, alça e tampa mudam), `dinoG`, `fogo` (fogueira), `mato` (5 cores de noite), `lencol` (ondula e cai: f(cai, t, força)), `sombraDe` (qualquer objeto vira sombra no lençol), `toco`, `campista` (ele de gorro), `monstro`. Em som.py: `corda` (violão), `ronco`, `lencolcai`.
+- A sombra fica 0,2 na frente do lençol: mais perto que isso ela some em alguns pontos. O objeto de verdade fica escondido (visible) até o lençol cair, senão atravessa o pano.
+- Quem usa worldToLocal para prender uma coisa na mão dele precisa de updateWorldMatrix(true,true) antes, senão o 1º quadro da cena sai errado. Conferir sempre o 1º quadro de cada cena.
+- Comando com sleep acima de 2 minutos é cortado: esperar em pedaços curtos.
