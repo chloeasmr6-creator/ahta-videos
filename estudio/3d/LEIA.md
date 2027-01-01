@@ -55,3 +55,10 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - Um Short "nativo" de 42 s dá para gerar aqui mesmo: cenas de saguão levam uns 1 s por quadro com 2 trabalhadores, uns 11 minutos no total. Bom quando as máquinas do GitHub estão ocupadas com outro canal.
 - Peças novas em mala/partes/1.js: OBJ (16 objetos: pato, bola, câmera, cacto, urso, foguete, banana, telefone, relógio, bota, xícara, chapéu, balde, peixe, sorvete, coroa), mala que abre, papagaio, gato, macaco, avião, saguão com 5 horas do dia, esteira. `pinta(g, material)` deixa qualquer objeto branco, em silhueta ou em raio X. `zo(câmera, k)` aproxima a câmera inteira.
 - Não rodar fotos nem comando longo com sleep junto com a geração.
+
+# O que ajudou no Desafio 7 (1/1/2027)
+- Peças novas em neon/partes/1.js: `luminoso` (placa de neon que gira e troca a palavra; só usa a tabela TOM de ev.js), `rua` (fachada, vitrine, toldo, chão molhado), `chuva`, `sombrinha`, `capa`, `contaB` (contagem branca), `barra` (barra de tempo), `camera7` (câmera por função). Em 2.js: `mega` (megafone).
+- O reflexo no chão é uma cópia das placas num grupo com altura -0,42: o espelho de verdade ficaria fora do quadro.
+- Legenda colorida: 6º item da palavra em palavras.json (a cor). Em jogo de cor, contagem, letreiro e frases que não são resposta ficam brancos.
+- Na gravação da voz, NÃO escrever instrução de estilo no pedido: a voz leu a instrução em voz alta. Mandar só as frases, uma por linha.
+- confere.py com 21 fotos leva poucos segundos: dá para acertar tudo antes de gerar.

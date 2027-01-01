@@ -97,17 +97,21 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 - Desafio 6, decora a mala, no aeroporto (projeto 3d/mala, videos/short_desafio_6_mala.mp4, 42,5 s): TikTok 1/1 12h (Buffer 6b36b8d9897ea2906642f720), Instagram 12h30 (Buffer 6b36b8d85871fb99d50f03bd), YouTube 20h30 (Zernio 6b36b8ce2566c14d3c38cb37)
 - PROMETIDO no fim do 6: "o próximo vai dar um nó na sua cabeça". O Desafio 7 TEM de ser cor contra palavra (ou outro de confundir a cabeça).
 
+## Desafio 7 (1/1/2027, de manhã), agendado para 2/1/2027. NÃO publicar de novo
+- Desafio 7, cor contra palavra, na rua de neon (projeto 3d/neon, videos/short_desafio_7_neon.mp4, 40,9 s): @@IDS@@
+- PROMETIDO no fim do 7: "no próximo, só vai sobrar a sombra!". O Desafio 8 TEM de ser adivinhar pela sombra.
+
 ## Ideias de desafio (a 1ª é a próxima; não repetir o tipo em seguida)
-1. Desafio 7, cor contra palavra: a palavra AZUL pintada de vermelho, em letreiros de neon na chuva; fala a COR, não a palavra. Final: quantas vezes apareceu o verde de verdade?
-2. Adivinha pela sombra: sombras na parede de um acampamento; o objeto aparece no fim.
-3. Adivinha o som: porta fechada, só o barulho; abre e mostra (pipoca, zíper, bola de basquete, chuva). Precisa funcionar sem som também: a porta balança de um jeito diferente.
-4. Ilusão honesta: qual linha é maior? A régua desce e mede na hora.
-5. Qual chega primeiro: canos de água no fundo do mar, 4 torneiras e 1 cano entupido.
-6. O que mudou na cena: quarto bagunçado, a luz apaga e volta com uma coisa trocada (esperar uns dias: a fase 2 da mala já troca objeto).
-7. Desenho que vai se formando ponto a ponto no céu: quem descobre com menos pontos?
-8. Repete a sequência: 4 tambores de cores tocam 2, 3, 4, 5, 6 batidas.
-9. Encaixe: qual peça fecha o buraco da nave? As peças giram.
-10. Achar o par: 9 monstrinhos, só 2 são iguais.
-11. Elevador: a turma sobe e desce em cada andar. Quem ficou por último?
-12. Espelho mentiroso: qual reflexo está errado?
-13. Segue o caminho: fios embolados de 4 pipas; qual pipa é a dele?
+1. Desafio 8, adivinha pela sombra: sombras na parede de um acampamento; o objeto aparece no fim. Última fase: uma sombra feita por várias coisas empilhadas, ou pelo próprio personagem.
+2. Adivinha o som: porta fechada, só o barulho; abre e mostra (pipoca, zíper, bola de basquete, chuva). Precisa funcionar sem som também: a porta balança de um jeito diferente.
+3. Ilusão honesta: qual linha é maior? A régua desce e mede na hora.
+4. Qual chega primeiro: canos de água no fundo do mar, 4 torneiras e 1 cano entupido.
+5. O que mudou na cena: quarto bagunçado, a luz apaga e volta com uma coisa trocada (esperar uns dias: a fase 2 da mala já troca objeto).
+6. Desenho que vai se formando ponto a ponto no céu: quem descobre com menos pontos?
+7. Repete a sequência: 4 tambores de cores tocam 2, 3, 4, 5, 6 batidas.
+8. Encaixe: qual peça fecha o buraco da nave? As peças giram.
+9. Achar o par: 9 monstrinhos, só 2 são iguais.
+10. Elevador: a turma sobe e desce em cada andar. Quem ficou por último?
+11. Espelho mentiroso: qual reflexo está errado?
+12. Segue o caminho: fios embolados de 4 pipas; qual pipa é a dele?
+13. Faz o contrário: ele manda levantar a mão esquerda e mostra a direita; a pessoa segue a voz ou o gesto?

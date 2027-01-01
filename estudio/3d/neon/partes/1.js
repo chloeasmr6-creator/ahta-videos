@@ -1,0 +1,41 @@
+/* ===== DESAFIO 7: rua de neon na chuva — peças ===== */
+/* letreiro: frente com a palavra que engana; atrás, a palavra certa da mesma luz */
+const texN=(s,cor,w,h)=>pin(1024,Math.round(1024*h/w),(x,W1,H1)=>{const c=new T.Color(cor),r=H1*.13;x.fillStyle='#0b0c18';x.fillRect(0,0,W1,H1);x.lineJoin='round';
+ x.shadowColor=cor;x.shadowBlur=H1*.09;x.strokeStyle=cor;x.lineWidth=H1*.05;x.beginPath();x.roundRect(H1*.1,H1*.1,W1-H1*.2,H1*.8,r);x.stroke();x.stroke();
+ let f=H1*.72;x.font=f+'px Archivo';const m=x.measureText(s).width;f*=Math.min(1,(W1-H1*.5)/m);x.font=f+'px Archivo';x.textAlign='center';x.textBaseline='alphabetic';const y=H1/2+f*.35;x.fillStyle=cor;x.shadowBlur=H1*.13;x.fillText(s,W1/2,y);x.fillText(s,W1/2,y);x.shadowBlur=0;x.lineWidth=f*.03;x.strokeStyle='#'+c.clone().lerp(new T.Color('#fff'),.45).getHexString();x.strokeText(s,W1/2,y)});
+/* placa giratória. faces: lista de [texto, nome da cor]; par = frente, ímpar = verso */
+const luminoso=(p,mir,w,h,faces,o={})=>{const K=faces.map(([s,c])=>({t:texN(s,TOM[c]||c,w,h),c:TOM[c]||c})),L=[p,mir].filter(Boolean).map((pp,mi)=>{const g=gr(pp),q=gr(g),cx=M('#5d618c',.5,.2);add(q,bx(w+.12,h+.12,.2,.06),cx);const G=new T.PlaneGeometry(w,h),a=add(q,G,LUZ('#fff',{map:K[0].t,toneMapped:false,side:mi?2:0}),0,0,.125),b=add(q,G,LUZ('#fff',{map:(K[1]||K[0]).t,toneMapped:false,side:mi?2:0}),0,0,-.125,{rx:PI});const hl=brilho(g,0,0,-.16,1,'#fff',.5);hl.scale.set(w*1.75,h*2.7,1);
+  if(!mi&&o.pe!==0)for(const k of[-1,1])add(g,cy(.045,.045,.5,8),M('#3a3d55',.5,.5),k*w*.36,0,-.32,{rx:PI/2});return{g,q,a,b,hl}});
+ return{L,w,h,K,pos(x,y,z=0){L.forEach(e=>e.g.position.set(x,y,z))},esc(s){L.forEach(e=>e.g.scale.setScalar(s))},/* l luz 0..1; i face atual; gira 0..1 até a próxima */
+  f(l,i=0,gira=0){const a=i%2?i+1:i,b=i%2?i:i+1,cor=K[gira>.5?Math.min(i+1,K.length-1):i].c;L.forEach((e,mi)=>{e.a.material.map=(K[a]||K[i]).t;e.b.material.map=(K[b]||K[i]).t;const v=l<=0?0:.07+.93*l;e.a.material.color.setScalar(v);e.b.material.color.setScalar(v);e.q.rotation.x=(i+gira)*PI;e.hl.material.color.set(cor);e.hl.material.opacity=(mi?.3:.42)*l})}}};
+/* chuva e respingos */
+const chuva=(S,n=170,o={})=>{const G=cap(.011,.34,3,5),m=new T.InstancedMesh(G,LUZ('#c4d2ff',{transparent:true,opacity:o.op||.34,depthWrite:false}),n),q=new T.Matrix4;m.frustumCulled=false;S.s.add(m);const H0=12,v=o.v||15,R=[];for(let i=0;i<9;i++){const a=add(S.s,ro(.2,.012,PI*2,24),LUZ('#b9c8ff',{transparent:true,opacity:.5,depthWrite:false}),0,.02,0,{rx:PI/2});R.push(a)}
+ return(t,y0=0)=>{for(let i=0;i<n;i++){const k=((hs(i,1)*H0-t*v*(.85+.3*hs(i,2)))%H0+H0)%H0;q.makeTranslation(-5+10*hs(i,3),k+y0-.5,.5+4.6*hs(i,4));m.setMatrixAt(i,q)}m.instanceMatrix.needsUpdate=true;R.forEach((a,i)=>{const u=t*1.7+i*.37,k=Math.floor(u),f=u-k;a.position.set(-3+6*hs(k,i+7),.02,1+4.2*hs(k,i+19));a.scale.setScalar(.2+1.3*f);a.material.opacity=.45*(1-f);a.visible=!y0})}};
+/* rua: fachada de tijolo, janelas apagadas, toldo, canos, chão molhado que espelha */
+const RUA={roxo:['#3b2c63','#2a1f4a'],azul:['#25365f','#1a2747'],vinho:['#57294a','#3d1c36'],verde:['#1f4450','#14303a'],indigo:['#30306e','#22224f']};
+const rua=(S,k,o={})=>{const[c1,c2]=RUA[k],p=S.s;S.amb('noite',{a:'#0a0a24',b:'#171338',c:'#2a1c50',si:.9,hi:.9,x:1.05,e:.3,sol:'#b8c0ff',hc:'#8c86d8',hg:'#3a2a50',d:[-20,40,60],raio:8,n:0});
+ const tj=pin(512,512,(x,w)=>{x.fillStyle=c2;x.fillRect(0,0,w,w);for(let j=0;j<16;j++)for(let i=-1;i<8;i++){x.fillStyle='#'+C(c1,i+j&1?'#000':'#fff',.05+.09*hs(i,j)).getHexString();x.fillRect(i*64+(j%2)*32+2,j*32+2,60,28)}});tj.wrapS=tj.wrapT=T.RepeatWrapping;tj.repeat.set(3.2,5.2);
+ add(p,new T.PlaneGeometry(16,26),M('#fff',.85,0,{map:tj}),0,13,-.55).castShadow=false;add(p,new T.PlaneGeometry(40,30),LUZ(C(c2,'#05051a',.72)),0,-15,-.55);add(p,bx(16,.22,.5,.03),M('#4a4670',.7),0,.1,-.3);
+ const ja=(x,y,ac)=>{const g=gr(p,x,y,-.5);add(g,bx(1.15,1.6,.12,.03),M('#15132c',.5));add(g,bx(.98,1.42,.14,.02),ac?emis('#ffe3b0',.35):M('#232450',.15,.4));add(g,bx(.06,1.42,.18),M('#15132c',.5));add(g,bx(1.35,.12,.34,.03),M('#4a4670',.7),0,-.86,.08)};
+ (o.jan||[]).forEach(q=>ja(...q));
+ for(const s of[-1,1]){add(p,cy(.07,.07,40,10),M('#56527a',.4,.5),s*3.75,5,-.38);for(let i=0;i<6;i++)add(p,bo(.13,12,10),M('#56527a',.4,.5),s*3.75,1.5+i*3.2,-.38)}
+ /* poço de luz morna e vitrine no térreo */
+ if(o.loja!==0){add(p,bx(5.6,2.35,.2,.05),M('#1a1834',.5),0,1.17,-.42);add(p,bx(5.2,1.95,.22,.04),M('#8a6a50',.6,0,{emissive:'#ffb870',emissiveIntensity:.22}),0,1.17,-.42);for(let i=0;i<6;i++){const x=-2.2+i*.88,h=.35+.5*hs(i,41),m=M(['#2f2a52','#3c3564'][i%2],.7);if(i%3==0){add(p,tor([[0,0],[.2,0],[.27,h*.5],[.14,h*.9],[.17,h],[0,h]],24),m,x,.28,-.12)}else if(i%3==1){add(p,bx(.55,h,.25,.05),m,x,.28+h/2,-.12);add(p,bo(.07,12,8),LUZ('#ffe9c0'),x+.14,.28+h*.6,.02)}else{add(p,cy(.03,.03,.8,8),m,x,.68,-.12);add(p,con(.27,.3,20),M('#ffe2b0',.6,0,{emissive:'#ffd08a',emissiveIntensity:.5}),x,1.15,-.12)}brilho(p,x,1.75,-.05,1.1,'#ffc98a',.28)};for(const x of[-1.75,0,1.75])add(p,bx(.1,2.1,.28,.02),M('#1a1834',.5),x,1.17,-.4);for(let i=0;i<9;i++)add(p,bx(.66,.09,1.15,.03),M(i%2?'#e9e4f4':'#4b4570',.8),-2.64+i*.66,2.62,.12,{rx:.42})}
+ /* fio de lâmpadas */
+ const f=[];for(let i=0;i<=16;i++){const u=i/16;f.push([-4.2+8.4*u,(o.fio||3.25)-.35*Math.sin(PI*u),.55]);if(i%2)add(p,bo(.075,12,8),LUZ('#fff1cf'),-4.2+8.4*u,(o.fio||3.25)-.35*Math.sin(PI*u)-.1,.55)}tubo(p,f,.014,M('#0d0c1c',.8),40,5);
+ /* chão */
+ add(p,new T.PlaneGeometry(40,30),M('#1c1d40',.16,.35,{transparent:true,opacity:.5,depthWrite:false}),0,0,14.4,{rx:-PI/2}).renderOrder=2;
+ const mir=gr(p);mir.scale.set(1,-.42,1);{const q=add(p,new T.PlaneGeometry(5.2,.9),LUZ('#a8703c',{transparent:true,opacity:o.loja===0?0:.22}),0,-.62,-.4)}
+ for(let i=0;i<5;i++){const q=add(p,new T.CircleGeometry(.5+.5*hs(i,5),30),M('#59619c',.05,.6,{transparent:true,opacity:.22,depthWrite:false}),-2.8+hs(i,6)*5.6,.008,1.6+i*.9,{rx:-PI/2});q.scale.x=1.8;q.renderOrder=3}
+ const v=[0,1,2,3].map(i=>fumo(p,0,0,0,1,'#9a90d8',.12));S.anim.push((l,t)=>v.forEach((q,i)=>{const u=(t*.16+i*.25)%1;q.position.set((i%2?3.1:-3.1)+.3*Math.sin(t+i),.2+3.4*u,.7);q.scale.setScalar(.7+2*u);q.material.opacity=.17*Math.sin(PI*u)}));
+ const lz=new T.PointLight('#fff',0,14,1.3);p.add(lz);return{mir,lz,luz(c,i,x=0,y=4,z=1.9){lz.color.set(c);lz.intensity=i;lz.position.set(x,y,z)}}};
+/* ele: capa de chuva clara e guarda-chuva transparente */
+const sombrinha=p=>{const g=gr(p),m=new T.MeshStandardMaterial({color:'#eef3ff',roughness:.1,transparent:true,opacity:.42,side:2,depthWrite:false});add(g,new T.SphereGeometry(.95,16,10,0,PI*2,0,PI*.42),m,0,-.3,0,{s:[1,.8,1]}).renderOrder=4;for(let i=0;i<8;i++){const a=i*PI/4,c=[];for(let j=0;j<=6;j++){const b=j/6*PI*.42;c.push([Math.sin(b)*Math.cos(a)*.955,Math.cos(b)*.765-.3,Math.sin(b)*Math.sin(a)*.955])}tubo(g,c,.014,M('#ffffff',.4),14,5)}add(g,cy(.022,.022,1.5,10),M('#e8ebf5',.3,.5),0,-.3,0);add(g,bo(.05,10,8),M('#fff',.3),0,.5,0);add(g,ro(.09,.025,PI,14),M('#2a2c44',.5),.09,-1.05,0,{rz:PI});return g};
+const sombraP=(p,z)=>{const q=add(p,new T.PlaneGeometry(1.9,1.1),new T.MeshBasicMaterial({map:FU,color:'#02020a',transparent:true,opacity:.75,depthWrite:false}),0,.02,z,{rx:-PI/2});q.renderOrder=5;return q};
+const capa=(p,o={})=>{if(o.z)p.sb=sombraP(p,o.z);const q=heroi(p,{roupa:'#dfe6f5',calca:'#3a3f63',gola:'#ffffff',tenis:'#f6f7ff',...o});for(let i=0;i<4;i++)add(q.tor,bo(.035,10,8),M('#8f99c0',.5),0,.2+i*.16,.3);return q};
+/* contagem sempre branca, para não confundir com as cores do jogo */
+const contaB=(p,x,y,z,s,A)=>{const N=['3','2','1'].map(c=>{const o=letraN(p,c,'#ffffff');o.position.set(x,y,z);o.traverse(q=>{q.renderOrder=25;if(q.material)q.material.depthTest=false});return o});return t=>N.forEach((o,i)=>{const a=A+i*PS,k=mola(t,a,.3)*(t<a+PS-.03?1:0);pop(o,s*k);o.rotation.z=.08*Math.sin(t*9)})};
+/* barra de tempo branca */
+const barra=(p,w)=>{const g=gr(p),f=add(g,bx(w,.17,.1,.05),M('#14142a',.5)),b=add(g,bx(w-.06,.11,.12,.04),LUZ('#ffffff',{toneMapped:false}),0,0,.02);return{g,f(u){g.visible=u>0&&u<1;b.scale.x=Math.max(.001,1-u);b.position.x=-(w-.06)/2*u}}};
+const camera7=(S,f)=>{S.cam([[0,[0,3,9],[0,3,0]],[1,[0,3,9],[0,3,0]]]);return g=>{const[p,l]=f(g);S.k=[[0,p,l],[1,p,l]]}};
+const pinta=(g,m)=>{g.traverse(o=>{if(o.isMesh)o.material=m});return g};

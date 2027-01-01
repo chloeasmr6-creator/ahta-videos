@@ -55,7 +55,7 @@ class Pos:
         for ln in L:
             X=s.W/2-(sum(l for _,l in ln)+sp*(len(ln)-1))/2
             for w,l in ln:
-                z=pz*(1+.05*max(0,1-(t-w[1])/.2) if k==at else 1);s.cola(a,s.txt(w[0],tam,'#ffc42e' if k==at else '#ffffff',bd),X+l/2,y,z);X+=l+sp;k+=1
+                z=pz*(1+.05*max(0,1-(t-w[1])/.2) if k==at else 1);s.cola(a,s.txt(w[0],tam,(g[k][5] if len(g[k])>5 and g[k][5] else '#ffc42e') if k==at else '#ffffff',bd),X+l/2,y,z);X+=l+sp;k+=1
             y+=132 if s.nat else 108
     def huds(s,a,t):
         for h in s.hud:
@@ -85,7 +85,7 @@ if __name__=='__main__':
     d=f"{pj}/seg{'v' if v else ''}";os.makedirs(d,exist_ok=True)
     if not v and os.path.exists(pj+'/short.json') and json.load(open(pj+'/short.json')).get('nativo'):print('FIM: Short nascido na vertical, sem versão deitada');sys.exit()
     with sync_playwright() as p:
-        g=abre(p,pj,1080 if v else 1920,v,8400+tr+(10 if v else 0)+{'energia':0,'sono':20,'aviao':40,'copos':80,'pinguins':100,'mala':120}.get(pj,60));C=g.evaluate('CENAS.map(c=>[c.a,c.b])');P=Pos(pj,v,g.evaluate('HUD'),tit)
+        g=abre(p,pj,1080 if v else 1920,v,8400+tr+(10 if v else 0)+{'energia':0,'sono':20,'aviao':40,'copos':80,'pinguins':100,'mala':120,'neon':140}.get(pj,60));C=g.evaluate('CENAS.map(c=>[c.a,c.b])');P=Pos(pj,v,g.evaluate('HUD'),tit)
         T=[]
         for a,b in C:
             if fx:T+=[(max(a,x),min(b,y)) for x,y in fx if min(b,y)-max(a,x)>.03]
