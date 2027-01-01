@@ -101,11 +101,15 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 - Desafio 7, cor contra palavra, na rua de neon (projeto 3d/neon, videos/short_desafio_7_neon.mp4, 40,9 s): TikTok 2/1 12h (Buffer 6b376ee41ce30ac4b7ef067f), Instagram 12h30 (Buffer 6b376ee3bb0f54f22d568ce4), YouTube 20h30 (Zernio 6b376ed707fa356e64b50c76)
 - PROMETIDO no fim do 7: "no próximo, só vai sobrar a sombra!". O Desafio 8 TEM de ser adivinhar pela sombra.
 
+## Desafio 8 (1/1/2027, à tarde), agendado para 2 e 3/1/2027. NÃO publicar de novo
+- Desafio 8, adivinha pela sombra, no acampamento (projeto 3d/sombra, videos/short_desafio_8_sombra.mp4, 43,9 s): Instagram 2/1 18h30 (Buffer 6b3805e25871fb99d599b390), TikTok 2/1 19h (Buffer 6b3805e37dc5efb2736a2047), YouTube 3/1 20h30 (Zernio 6b3805d8260416474f0a16c1)
+- PROMETIDO no fim do 8: "no próximo, só um caminho está certo!" (a tela mostra três linhas emboladas e uma estrela). O Desafio 9 TEM de ser seguir o caminho.
+
 ## Ideias de desafio (a 1ª é a próxima; não repetir o tipo em seguida)
-1. Desafio 8, adivinha pela sombra: sombras na parede de um acampamento; o objeto aparece no fim. Última fase: uma sombra feita por várias coisas empilhadas, ou pelo próprio personagem.
+1. Desafio 9, segue o caminho: fios embolados de 4 pipas; qual pipa é a dele? Variar por fase: pipas, canos de água, escorregadores de um parque aquático, trilhos. Última fase: os fios se mexem ou o caminho some e a pessoa segue de memória. Primeira resposta antes dos 3 s.
 2. Adivinha o som: porta fechada, só o barulho; abre e mostra (pipoca, zíper, bola de basquete, chuva). Precisa funcionar sem som também: a porta balança de um jeito diferente.
 3. Ilusão honesta: qual linha é maior? A régua desce e mede na hora.
-4. Qual chega primeiro: canos de água no fundo do mar, 4 torneiras e 1 cano entupido.
+4. Qual chega primeiro: bolinhas em 4 rampas diferentes, uma entupida.
 5. O que mudou na cena: quarto bagunçado, a luz apaga e volta com uma coisa trocada (esperar uns dias: a fase 2 da mala já troca objeto).
 6. Desenho que vai se formando ponto a ponto no céu: quem descobre com menos pontos?
 7. Repete a sequência: 4 tambores de cores tocam 2, 3, 4, 5, 6 batidas.
@@ -113,5 +117,4 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 9. Achar o par: 9 monstrinhos, só 2 são iguais.
 10. Elevador: a turma sobe e desce em cada andar. Quem ficou por último?
 11. Espelho mentiroso: qual reflexo está errado?
-12. Segue o caminho: fios embolados de 4 pipas; qual pipa é a dele?
-13. Faz o contrário: ele manda levantar a mão esquerda e mostra a direita; a pessoa segue a voz ou o gesto?
+12. Faz o contrário: ele manda levantar a mão esquerda e mostra a direita; a pessoa segue a voz ou o gesto?
