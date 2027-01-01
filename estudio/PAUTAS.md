@@ -98,7 +98,7 @@ Código da página: painel/index.html neste repositório. Se mudar a página, te
 - PROMETIDO no fim do 6: "o próximo vai dar um nó na sua cabeça". O Desafio 7 TEM de ser cor contra palavra (ou outro de confundir a cabeça).
 
 ## Desafio 7 (1/1/2027, de manhã), agendado para 2/1/2027. NÃO publicar de novo
-- Desafio 7, cor contra palavra, na rua de neon (projeto 3d/neon, videos/short_desafio_7_neon.mp4, 40,9 s): @@IDS@@
+- Desafio 7, cor contra palavra, na rua de neon (projeto 3d/neon, videos/short_desafio_7_neon.mp4, 40,9 s): TikTok 2/1 12h (Buffer 6b376ee41ce30ac4b7ef067f), Instagram 12h30 (Buffer 6b376ee3bb0f54f22d568ce4), YouTube 20h30 (Zernio 6b376ed707fa356e64b50c76)
 - PROMETIDO no fim do 7: "no próximo, só vai sobrar a sombra!". O Desafio 8 TEM de ser adivinhar pela sombra.
 
 ## Ideias de desafio (a 1ª é a próxima; não repetir o tipo em seguida)
