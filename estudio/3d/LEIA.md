@@ -68,3 +68,9 @@ Rodar tudo de dentro desta pasta (estudio/3d).
 - A sombra fica 0,2 na frente do lençol: mais perto que isso ela some em alguns pontos. O objeto de verdade fica escondido (visible) até o lençol cair, senão atravessa o pano.
 - Quem usa worldToLocal para prender uma coisa na mão dele precisa de updateWorldMatrix(true,true) antes, senão o 1º quadro da cena sai errado. Conferir sempre o 1º quadro de cada cena.
 - Comando com sleep acima de 2 minutos é cortado: esperar em pedaços curtos.
+
+# O que ajudou no Desafio 9 (2/1/2027)
+- Peças novas em tobogas/partes/1.js: `traj` (caminho tirado da lista `rows` de ev.js), `cano` (tubo com contorno escuro e anéis: dá para ver quem passa na frente), `aceso` (caminho que acende aos poucos), `perto` (põe uma peça na frente de tudo sem mudar o lugar dela na tela), `parque`, `palmeira`, `guardaSol`, `piscina`, `respingo`, `patoG`, `boiaG`, `banhista` (óculos e boia), `baldeG` (enche; pode ter furo), `pipaG`. Em som.py: `splash`, `desliza`, `quac`, `borbulha`, `marimba`.
+- `node tobogas/partes/busca.js N andares entrada saída` acha um emaranhado sem três canos no mesmo ponto; o conferidor segue cada caminho.
+- Caminho justo: o cano sai e chega reto, e nada (pato, cabeça, legenda) tapa o começo nem o fim dele.
+- Folha grande (quatro quadros de 486 de largura) mostra o que a folha pequena esconde.
